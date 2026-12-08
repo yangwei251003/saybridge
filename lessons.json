@@ -1,0 +1,3132 @@
+[
+  {
+    "id": "save-time",
+    "topic": "城市交通",
+    "target": "save time",
+    "hint": "想想“节省”这个动作，英文动词以 s 开头。",
+    "items": [
+      {
+        "zh": "我坐地铁上学能省时间。",
+        "en": "I save time by taking the subway to school.",
+        "points": [
+          "节省时间",
+          "乘地铁",
+          "去上学"
+        ],
+        "alternatives": [
+          "Taking the metro helps me get to school faster."
+        ],
+        "keywords": [
+          [
+            "save time",
+            "saves time",
+            "faster",
+            "takes less time"
+          ],
+          [
+            "subway",
+            "metro"
+          ],
+          [
+            "to school",
+            "school commute"
+          ]
+        ]
+      },
+      {
+        "zh": "乘客坐高铁去上海能省时间。",
+        "en": "Passengers can save time by taking a high-speed train to Shanghai.",
+        "points": [
+          "乘客省时间",
+          "乘高铁",
+          "去上海"
+        ],
+        "alternatives": [
+          "Passengers can get to Shanghai faster by high-speed rail."
+        ],
+        "keywords": [
+          [
+            "save time",
+            "faster",
+            "takes less time"
+          ],
+          [
+            "high-speed train",
+            "high-speed rail",
+            "bullet train"
+          ],
+          [
+            "to Shanghai",
+            "reach Shanghai"
+          ]
+        ]
+      },
+      {
+        "zh": "我在网上买票省了时间。",
+        "en": "I bought my ticket online to save time.",
+        "points": [
+          "买票",
+          "在网上",
+          "省时间"
+        ],
+        "alternatives": [
+          "Buying my ticket online saved me time."
+        ],
+        "keywords": [
+          [
+            "bought my ticket",
+            "buying my ticket",
+            "bought a ticket",
+            "bought tickets"
+          ],
+          [
+            "online",
+            "on the internet"
+          ],
+          [
+            "save time",
+            "saved me time",
+            "saved time",
+            "took less time"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "put-off",
+    "topic": "节庆活动",
+    "target": "put off",
+    "hint": "这是两个短词组成的“推迟”；第一个词以 p 开头。",
+    "items": [
+      {
+        "zh": "我们决定把讨论推迟到周五。",
+        "en": "We decided to put off the discussion until Friday.",
+        "points": [
+          "决定推迟",
+          "讨论",
+          "到周五"
+        ],
+        "alternatives": [
+          "We decided to postpone the discussion until Friday."
+        ],
+        "keywords": [
+          [
+            "decided to put off",
+            "decided to postpone",
+            "decided to delay"
+          ],
+          [
+            "discussion",
+            "discussing it"
+          ],
+          [
+            "until Friday",
+            "till Friday",
+            "to Friday"
+          ]
+        ]
+      },
+      {
+        "zh": "因为大雨，小镇决定把灯会推迟一天。",
+        "en": "Because of heavy rain, the town decided to put off the lantern festival for a day.",
+        "points": [
+          "因为大雨",
+          "小镇决定推迟",
+          "灯会",
+          "延后一天"
+        ],
+        "alternatives": [
+          "The town decided to delay the lantern festival by one day because it was raining heavily."
+        ],
+        "keywords": [
+          [
+            "heavy rain",
+            "raining heavily",
+            "downpour"
+          ],
+          [
+            "the town decided to put off",
+            "the town decided to delay",
+            "the town decided to postpone"
+          ],
+          [
+            "lantern festival",
+            "lantern fair"
+          ],
+          [
+            "for a day",
+            "by one day",
+            "by a day"
+          ]
+        ]
+      },
+      {
+        "zh": "我们不想再推迟这次看望了。",
+        "en": "We don't want to put off the visit again.",
+        "points": [
+          "不想推迟",
+          "这次看望",
+          "又一次"
+        ],
+        "alternatives": [
+          "We don't want to delay the visit again."
+        ],
+        "keywords": [
+          [
+            "don't want to put off",
+            "don't want to delay",
+            "do not want to postpone"
+          ],
+          [
+            "the visit",
+            "this visit",
+            "visiting"
+          ],
+          [
+            "again",
+            "once more"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "take-part",
+    "topic": "校园活动",
+    "target": "take part in",
+    "hint": "用三个短词说“参加”，以 t 开头。",
+    "items": [
+      {
+        "zh": "我想参加学校的跑步活动。",
+        "en": "I want to take part in the school run.",
+        "points": [
+          "想参加",
+          "学校的跑步活动"
+        ],
+        "alternatives": [
+          "I'd like to join the school running event."
+        ],
+        "keywords": [
+          [
+            "want to take part",
+            "would like to join",
+            "want to join",
+            "like to join"
+          ],
+          [
+            "school run",
+            "school running event",
+            "school's running event"
+          ]
+        ]
+      },
+      {
+        "zh": "附近的居民也可以参加文化节。",
+        "en": "Local residents can take part in the cultural festival too.",
+        "points": [
+          "附近居民",
+          "也能参加",
+          "文化节"
+        ],
+        "alternatives": [
+          "People who live nearby can also join the cultural festival."
+        ],
+        "keywords": [
+          [
+            "local residents",
+            "live nearby",
+            "people from the area"
+          ],
+          [
+            "take part",
+            "can also join",
+            "can join"
+          ],
+          [
+            "cultural festival",
+            "culture festival"
+          ]
+        ]
+      },
+      {
+        "zh": "下个月我弟弟会参加游泳比赛。",
+        "en": "My younger brother will take part in a swimming race next month.",
+        "points": [
+          "弟弟参加",
+          "游泳比赛",
+          "下个月"
+        ],
+        "alternatives": [
+          "My younger brother is entering a swimming competition next month."
+        ],
+        "keywords": [
+          [
+            "my younger brother",
+            "my little brother"
+          ],
+          [
+            "swimming race",
+            "swimming competition",
+            "swim meet"
+          ],
+          [
+            "next month",
+            "in the coming month"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "get-together",
+    "topic": "传统节日",
+    "target": "get together",
+    "hint": "用一个 g 开头的动词，加上表示“一起”的词。",
+    "items": [
+      {
+        "zh": "我们每周五聚在一起做饭。",
+        "en": "We get together to cook every Friday.",
+        "points": [
+          "聚在一起",
+          "做饭",
+          "每周五"
+        ],
+        "alternatives": [
+          "Every Friday we meet up and cook together."
+        ],
+        "keywords": [
+          [
+            "get together",
+            "meet up",
+            "gather"
+          ],
+          [
+            "cook",
+            "make dinner"
+          ],
+          [
+            "every Friday",
+            "on Fridays"
+          ]
+        ]
+      },
+      {
+        "zh": "许多家庭在春节聚在一起吃饭。",
+        "en": "Many families get together for a meal during the Spring Festival.",
+        "points": [
+          "许多家庭",
+          "团聚",
+          "春节期间",
+          "一起吃饭"
+        ],
+        "alternatives": [
+          "Lots of families gather for a meal at Chinese New Year."
+        ],
+        "keywords": [
+          [
+            "many families",
+            "lots of families"
+          ],
+          [
+            "get together",
+            "gather",
+            "come together"
+          ],
+          [
+            "Spring Festival",
+            "Chinese New Year",
+            "Lunar New Year"
+          ],
+          [
+            "for a meal",
+            "eat together",
+            "have dinner"
+          ]
+        ]
+      },
+      {
+        "zh": "我们明早聚在一起打扫教室。",
+        "en": "We'll get together tomorrow morning to clean the classroom.",
+        "points": [
+          "聚在一起",
+          "明天早晨",
+          "打扫教室"
+        ],
+        "alternatives": [
+          "We're meeting up tomorrow morning to clean our classroom."
+        ],
+        "keywords": [
+          [
+            "get together",
+            "meeting up",
+            "meet up"
+          ],
+          [
+            "tomorrow morning",
+            "in the morning tomorrow"
+          ],
+          [
+            "clean the classroom",
+            "clean our classroom"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "take-care",
+    "topic": "社区生活",
+    "target": "take care of",
+    "hint": "“照顾”可以用三个短词，开头是 t。",
+    "items": [
+      {
+        "zh": "我周末帮姐姐照顾她的猫。",
+        "en": "I help my older sister take care of her cat on weekends.",
+        "points": [
+          "帮姐姐",
+          "照顾她的猫",
+          "周末"
+        ],
+        "alternatives": [
+          "I help my older sister look after her cat at weekends."
+        ],
+        "keywords": [
+          [
+            "help my older sister",
+            "help my elder sister"
+          ],
+          [
+            "take care of her cat",
+            "look after her cat",
+            "care for her cat"
+          ],
+          [
+            "on weekends",
+            "at weekends",
+            "at the weekend"
+          ]
+        ]
+      },
+      {
+        "zh": "志愿者帮忙照顾社区里的老人。",
+        "en": "Volunteers help take care of older people in the community.",
+        "points": [
+          "志愿者帮忙",
+          "照顾老人",
+          "在社区里"
+        ],
+        "alternatives": [
+          "Volunteers help look after elderly people in the neighborhood."
+        ],
+        "keywords": [
+          [
+            "volunteers help",
+            "volunteers assist"
+          ],
+          [
+            "older people",
+            "elderly people",
+            "older residents"
+          ],
+          [
+            "in the community",
+            "in the neighborhood",
+            "in the neighbourhood"
+          ]
+        ]
+      },
+      {
+        "zh": "我不在家时，请帮我照顾这些植物。",
+        "en": "Please take care of these plants while I'm away.",
+        "points": [
+          "请帮忙照顾",
+          "这些植物",
+          "我不在家时"
+        ],
+        "alternatives": [
+          "Please look after these plants for me while I'm away from home."
+        ],
+        "keywords": [
+          [
+            "please take care",
+            "please look after",
+            "could you look after"
+          ],
+          [
+            "these plants",
+            "my plants"
+          ],
+          [
+            "while I'm away",
+            "when I'm not home",
+            "while I am away"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keep-in-touch",
+    "topic": "社会生活",
+    "target": "keep in touch",
+    "hint": "“保持联系”里的“保持”以 k 开头。",
+    "items": [
+      {
+        "zh": "我和以前的同学还保持着联系。",
+        "en": "I still keep in touch with my old classmates.",
+        "points": [
+          "仍然保持联系",
+          "以前的同学"
+        ],
+        "alternatives": [
+          "I'm still in contact with my former classmates."
+        ],
+        "keywords": [
+          [
+            "still keep in touch",
+            "still in contact",
+            "still stay in touch"
+          ],
+          [
+            "old classmates",
+            "former classmates"
+          ]
+        ]
+      },
+      {
+        "zh": "视频通话帮助许多家庭保持联系。",
+        "en": "Video calls help many families keep in touch.",
+        "points": [
+          "视频通话",
+          "许多家庭",
+          "保持联系"
+        ],
+        "alternatives": [
+          "Video calls help lots of families stay in contact."
+        ],
+        "keywords": [
+          [
+            "video calls",
+            "video chats"
+          ],
+          [
+            "many families",
+            "lots of families"
+          ],
+          [
+            "keep in touch",
+            "stay in contact",
+            "stay connected"
+          ]
+        ]
+      },
+      {
+        "zh": "搬家后，我们通过邮件保持联系。",
+        "en": "After we moved, we used email to keep in touch.",
+        "points": [
+          "搬家后",
+          "用邮件",
+          "保持联系"
+        ],
+        "alternatives": [
+          "We stayed in contact by email after moving."
+        ],
+        "keywords": [
+          [
+            "after we moved",
+            "after moving"
+          ],
+          [
+            "used email",
+            "by email",
+            "through email"
+          ],
+          [
+            "keep in touch",
+            "stayed in contact",
+            "stayed in touch"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "on-foot",
+    "topic": "城市出行",
+    "target": "on foot",
+    "hint": "表达“步行”时，可以用一个介词加表示“脚”的词。",
+    "items": [
+      {
+        "zh": "我每天步行去图书馆。",
+        "en": "I go to the library on foot every day.",
+        "points": [
+          "步行",
+          "到图书馆",
+          "每天"
+        ],
+        "alternatives": [
+          "I walk to the library every day."
+        ],
+        "keywords": [
+          [
+            "on foot",
+            "walk"
+          ],
+          [
+            "to the library",
+            "to our library"
+          ],
+          [
+            "every day",
+            "each day"
+          ]
+        ]
+      },
+      {
+        "zh": "游客可以步行游览这座古镇。",
+        "en": "Visitors can explore this old town on foot.",
+        "points": [
+          "游客",
+          "古镇",
+          "步行游览"
+        ],
+        "alternatives": [
+          "Tourists can walk around this ancient town."
+        ],
+        "keywords": [
+          [
+            "visitors",
+            "tourists"
+          ],
+          [
+            "old town",
+            "ancient town",
+            "historic town"
+          ],
+          [
+            "on foot",
+            "walk around",
+            "walk through"
+          ]
+        ]
+      },
+      {
+        "zh": "从车站步行到市场大约需要十分钟。",
+        "en": "It takes about ten minutes to get from the station to the market on foot.",
+        "points": [
+          "步行约十分钟",
+          "从车站",
+          "到市场"
+        ],
+        "alternatives": [
+          "It's about a ten-minute walk from the station to the market."
+        ],
+        "keywords": [
+          [
+            "about ten minutes",
+            "ten-minute walk",
+            "around ten minutes"
+          ],
+          [
+            "from the station",
+            "from the train station"
+          ],
+          [
+            "to the market",
+            "to the marketplace"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "instead-of",
+    "topic": "绿色生活",
+    "target": "instead of",
+    "hint": "试试 i 开头的词组，后面接被替代的选择。",
+    "items": [
+      {
+        "zh": "我今天喝茶，不喝咖啡。",
+        "en": "I'm having tea instead of coffee today.",
+        "points": [
+          "选茶",
+          "替代咖啡",
+          "今天"
+        ],
+        "alternatives": [
+          "Today I'm choosing tea rather than coffee."
+        ],
+        "keywords": [
+          [
+            "having tea",
+            "choosing tea",
+            "drinking tea"
+          ],
+          [
+            "instead of coffee",
+            "rather than coffee",
+            "not coffee"
+          ],
+          [
+            "today",
+            "this day"
+          ]
+        ]
+      },
+      {
+        "zh": "一些超市用纸袋代替塑料袋。",
+        "en": "Some supermarkets use paper bags instead of plastic bags.",
+        "points": [
+          "一些超市",
+          "用纸袋",
+          "代替塑料袋"
+        ],
+        "alternatives": [
+          "Some supermarkets use paper bags rather than plastic ones."
+        ],
+        "keywords": [
+          [
+            "some supermarkets",
+            "some grocery stores"
+          ],
+          [
+            "paper bags",
+            "paper shopping bags"
+          ],
+          [
+            "instead of plastic bags",
+            "rather than plastic ones",
+            "rather than plastic bags"
+          ]
+        ]
+      },
+      {
+        "zh": "我们打算坐公交车去，不开车。",
+        "en": "We plan to take the bus instead of driving.",
+        "points": [
+          "我们打算",
+          "坐公交车",
+          "不开车"
+        ],
+        "alternatives": [
+          "We're going to go by bus rather than drive."
+        ],
+        "keywords": [
+          [
+            "we plan",
+            "we're going to",
+            "we intend"
+          ],
+          [
+            "take the bus",
+            "by bus"
+          ],
+          [
+            "instead of driving",
+            "rather than drive",
+            "leave the car"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "for-free",
+    "topic": "公共文化",
+    "target": "for free",
+    "hint": "想想收费的反面，用介词和 f 开头的形容词。",
+    "items": [
+      {
+        "zh": "学生可以免费听这场音乐会。",
+        "en": "Students can go to this concert for free.",
+        "points": [
+          "学生可以",
+          "听这场音乐会",
+          "免费"
+        ],
+        "alternatives": [
+          "Students can attend this concert at no cost."
+        ],
+        "keywords": [
+          [
+            "students can",
+            "students may"
+          ],
+          [
+            "this concert",
+            "the concert"
+          ],
+          [
+            "for free",
+            "at no cost",
+            "free of charge"
+          ]
+        ]
+      },
+      {
+        "zh": "人们周三可以免费参观这座美术馆。",
+        "en": "People can visit this art museum for free on Wednesdays.",
+        "points": [
+          "参观美术馆",
+          "每周三",
+          "免费"
+        ],
+        "alternatives": [
+          "Visitors can enter this art gallery at no cost every Wednesday."
+        ],
+        "keywords": [
+          [
+            "art museum",
+            "art gallery"
+          ],
+          [
+            "on Wednesdays",
+            "every Wednesday"
+          ],
+          [
+            "for free",
+            "at no cost",
+            "free of charge"
+          ]
+        ]
+      },
+      {
+        "zh": "你可以免费试骑这辆自行车。",
+        "en": "You can try this bike for free.",
+        "points": [
+          "试骑这辆自行车",
+          "免费"
+        ],
+        "alternatives": [
+          "You can take this bicycle for a test ride at no cost."
+        ],
+        "keywords": [
+          [
+            "try this bike",
+            "this bicycle for a test ride",
+            "try out this bike"
+          ],
+          [
+            "for free",
+            "at no cost",
+            "free of charge"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-made-of",
+    "topic": "传统工艺",
+    "target": "be made of",
+    "hint": "想想 make 的过去分词；这里介绍物品的材质。",
+    "items": [
+      {
+        "zh": "我的书架是木头做的。",
+        "en": "My bookshelf is made of wood.",
+        "points": [
+          "我的书架",
+          "木头做的"
+        ],
+        "alternatives": [
+          "My bookcase is wooden."
+        ],
+        "keywords": [
+          [
+            "my bookshelf",
+            "my bookcase"
+          ],
+          [
+            "made of wood",
+            "wooden",
+            "made from wood"
+          ]
+        ]
+      },
+      {
+        "zh": "这些传统篮子是用竹子做的。",
+        "en": "These traditional baskets are made of bamboo.",
+        "points": [
+          "这些传统篮子",
+          "竹子为材料"
+        ],
+        "alternatives": [
+          "Bamboo is the material used to make these traditional baskets."
+        ],
+        "keywords": [
+          [
+            "these traditional baskets",
+            "the traditional baskets"
+          ],
+          [
+            "made of bamboo",
+            "bamboo is the material",
+            "made from bamboo"
+          ]
+        ]
+      },
+      {
+        "zh": "桌上那个杯子是不锈钢做的。",
+        "en": "The cup on the table is made of stainless steel.",
+        "points": [
+          "桌上",
+          "杯子",
+          "不锈钢"
+        ],
+        "alternatives": [
+          "There's a stainless steel cup on the table."
+        ],
+        "keywords": [
+          [
+            "on the table",
+            "on top of the table"
+          ],
+          [
+            "cup",
+            "mug"
+          ],
+          [
+            "stainless steel",
+            "stainless-steel"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pass-down",
+    "topic": "文化传承",
+    "target": "pass down",
+    "hint": "“传下来”可以用 p 开头的动词，加一个表示“向下”的词。",
+    "items": [
+      {
+        "zh": "我想把奶奶的菜谱传给女儿。",
+        "en": "I want to pass down my grandmother's recipes to my daughter.",
+        "points": [
+          "想传给",
+          "奶奶的菜谱",
+          "给女儿"
+        ],
+        "alternatives": [
+          "I want my daughter to inherit my grandma's recipes."
+        ],
+        "keywords": [
+          [
+            "want to pass down",
+            "want my daughter to inherit",
+            "would like to pass"
+          ],
+          [
+            "grandmother's recipes",
+            "grandma's recipes"
+          ],
+          [
+            "my daughter",
+            "our daughter"
+          ]
+        ]
+      },
+      {
+        "zh": "村里的家庭把这些歌传给下一代。",
+        "en": "Families in the village pass down these songs to the next generation.",
+        "points": [
+          "村里的家庭",
+          "传这些歌",
+          "给下一代"
+        ],
+        "alternatives": [
+          "Village families teach these songs to the next generation."
+        ],
+        "keywords": [
+          [
+            "families in the village",
+            "village families"
+          ],
+          [
+            "pass down these songs",
+            "teach these songs",
+            "pass these songs on"
+          ],
+          [
+            "next generation",
+            "younger generation"
+          ]
+        ]
+      },
+      {
+        "zh": "爸爸希望把他的手艺传给我。",
+        "en": "Dad hopes to pass down his skills to me.",
+        "points": [
+          "父亲希望",
+          "把手艺传给我"
+        ],
+        "alternatives": [
+          "My father hopes to teach me his craft."
+        ],
+        "keywords": [
+          [
+            "dad hopes",
+            "my father hopes"
+          ],
+          [
+            "pass down his skills to me",
+            "teach me his craft",
+            "pass his craft on to me"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "used-to",
+    "topic": "今昔变化",
+    "target": "used to",
+    "hint": "用 u 开头的短语说明“以前常常这样”。",
+    "items": [
+      {
+        "zh": "我以前常常和室友一起跑步。",
+        "en": "I used to go running with my roommate.",
+        "points": [
+          "以前常常",
+          "和室友跑步"
+        ],
+        "alternatives": [
+          "My roommate and I often went running together in the past."
+        ],
+        "keywords": [
+          [
+            "used to",
+            "often went",
+            "in the past"
+          ],
+          [
+            "running with my roommate",
+            "my roommate and I",
+            "running with my flatmate"
+          ]
+        ]
+      },
+      {
+        "zh": "以前，村民常常坐船去市场。",
+        "en": "Villagers used to go to the market by boat.",
+        "points": [
+          "以前的村民",
+          "坐船",
+          "去市场"
+        ],
+        "alternatives": [
+          "In the past, people in the village often took a boat to the market."
+        ],
+        "keywords": [
+          [
+            "villagers used to",
+            "in the past",
+            "people in the village used to"
+          ],
+          [
+            "by boat",
+            "took a boat",
+            "take a boat"
+          ],
+          [
+            "to the market",
+            "to market"
+          ]
+        ]
+      },
+      {
+        "zh": "以前这条街上常有夜市。",
+        "en": "There used to be a night market on this street.",
+        "points": [
+          "以前常有",
+          "夜市",
+          "这条街"
+        ],
+        "alternatives": [
+          "In the past, a night market was often held on this street."
+        ],
+        "keywords": [
+          [
+            "used to be",
+            "in the past",
+            "once had"
+          ],
+          [
+            "night market",
+            "evening market"
+          ],
+          [
+            "this street",
+            "along this street"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "change-into",
+    "topic": "城市更新",
+    "target": "turn into",
+    "hint": "用 t 开头的动词短语表达“把旧东西变成新的用途”。",
+    "items": [
+      {
+        "zh": "我们想把空房间变成书房。",
+        "en": "We want to turn the empty room into a study.",
+        "points": [
+          "我们想改造",
+          "空房间",
+          "变成书房"
+        ],
+        "alternatives": [
+          "We'd like to make the empty room into a study."
+        ],
+        "keywords": [
+          [
+            "we want",
+            "we'd like",
+            "we would like"
+          ],
+          [
+            "empty room",
+            "spare room"
+          ],
+          [
+            "into a study",
+            "into a reading room"
+          ]
+        ]
+      },
+      {
+        "zh": "这座城市计划把旧工厂变成公园。",
+        "en": "The city plans to turn the old factory into a park.",
+        "points": [
+          "城市的计划",
+          "旧工厂",
+          "改成公园"
+        ],
+        "alternatives": [
+          "The city wants to convert the old factory into a park."
+        ],
+        "keywords": [
+          [
+            "the city plans",
+            "the city wants",
+            "the city's plan"
+          ],
+          [
+            "old factory",
+            "former factory"
+          ],
+          [
+            "into a park",
+            "into a public park"
+          ]
+        ]
+      },
+      {
+        "zh": "我打算把这些旧衣服改成购物袋。",
+        "en": "I plan to turn these old clothes into shopping bags.",
+        "points": [
+          "我打算",
+          "这些旧衣服",
+          "改成购物袋"
+        ],
+        "alternatives": [
+          "I'm going to make shopping bags out of these old clothes."
+        ],
+        "keywords": [
+          [
+            "I plan",
+            "I'm going to",
+            "I intend"
+          ],
+          [
+            "these old clothes",
+            "these old garments"
+          ],
+          [
+            "into shopping bags",
+            "make shopping bags"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "depend-on",
+    "topic": "生产生活",
+    "target": "depend on",
+    "hint": "表达“依靠”时，可以用 d 开头的动词再加一个介词。",
+    "items": [
+      {
+        "zh": "没有自行车时，我靠公交车去上课。",
+        "en": "When I don't have my bike, I depend on the bus to get to class.",
+        "points": [
+          "没有自行车时",
+          "靠公交车",
+          "去上课"
+        ],
+        "alternatives": [
+          "Without my bicycle, I rely on the bus to get to class."
+        ],
+        "keywords": [
+          [
+            "don't have my bike",
+            "without my bicycle",
+            "without my bike"
+          ],
+          [
+            "depend on the bus",
+            "rely on the bus"
+          ],
+          [
+            "get to class",
+            "go to class"
+          ]
+        ]
+      },
+      {
+        "zh": "一些沿海村庄依靠捕鱼为生。",
+        "en": "Some coastal villages depend on fishing for a living.",
+        "points": [
+          "一些沿海村庄",
+          "靠捕鱼为生"
+        ],
+        "alternatives": [
+          "Some villages by the sea make their living by fishing."
+        ],
+        "keywords": [
+          [
+            "some coastal villages",
+            "some villages by the sea"
+          ],
+          [
+            "depend on fishing",
+            "by fishing",
+            "rely on fishing"
+          ]
+        ]
+      },
+      {
+        "zh": "我们能不能野餐要看天气。",
+        "en": "Whether we can have a picnic will depend on the weather.",
+        "points": [
+          "能否野餐",
+          "取决于天气"
+        ],
+        "alternatives": [
+          "The weather will decide whether we can have a picnic."
+        ],
+        "keywords": [
+          [
+            "whether we can have a picnic",
+            "whether we can go on a picnic"
+          ],
+          [
+            "depend on the weather",
+            "the weather will decide",
+            "depends on the weather"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "at-least",
+    "topic": "公共服务",
+    "target": "at least",
+    "hint": "想想“最少”的说法，用一个介词开头。",
+    "items": [
+      {
+        "zh": "我每天至少读十分钟英语。",
+        "en": "I read English for at least ten minutes every day.",
+        "points": [
+          "读英语",
+          "至少十分钟",
+          "每天"
+        ],
+        "alternatives": [
+          "I spend no less than ten minutes reading English each day."
+        ],
+        "keywords": [
+          [
+            "read English",
+            "reading English"
+          ],
+          [
+            "at least ten minutes",
+            "no less than ten minutes"
+          ],
+          [
+            "every day",
+            "each day"
+          ]
+        ]
+      },
+      {
+        "zh": "每个村子至少有一个公交站。",
+        "en": "Each village has at least one bus stop.",
+        "points": [
+          "每个村子",
+          "至少一个",
+          "公交站"
+        ],
+        "alternatives": [
+          "There is a minimum of one bus stop in every village."
+        ],
+        "keywords": [
+          [
+            "each village",
+            "every village"
+          ],
+          [
+            "at least one",
+            "a minimum of one"
+          ],
+          [
+            "bus stop",
+            "bus station"
+          ]
+        ]
+      },
+      {
+        "zh": "我们至少需要三个人来搬这张桌子。",
+        "en": "We need at least three people to move this table.",
+        "points": [
+          "至少三个人",
+          "搬这张桌子"
+        ],
+        "alternatives": [
+          "It will take a minimum of three people to move this table."
+        ],
+        "keywords": [
+          [
+            "at least three people",
+            "a minimum of three people",
+            "no fewer than three people"
+          ],
+          [
+            "move this table",
+            "carry this table"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cut-down-on",
+    "topic": "环境保护",
+    "target": "cut down on",
+    "hint": "表达“少用一点”，可以用 c 开头的三词短语。",
+    "items": [
+      {
+        "zh": "我想少用手机。",
+        "en": "I want to cut down on my phone use.",
+        "points": [
+          "我想减少",
+          "使用手机"
+        ],
+        "alternatives": [
+          "I'd like to spend less time on my phone."
+        ],
+        "keywords": [
+          [
+            "want to cut down",
+            "would like to spend less",
+            "like to spend less"
+          ],
+          [
+            "phone use",
+            "on my phone",
+            "using my phone"
+          ]
+        ]
+      },
+      {
+        "zh": "这些商店正努力减少塑料的使用。",
+        "en": "These shops are trying to cut down on their use of plastic.",
+        "points": [
+          "这些商店在努力",
+          "减少塑料使用"
+        ],
+        "alternatives": [
+          "These stores are trying to use less plastic."
+        ],
+        "keywords": [
+          [
+            "these shops are trying",
+            "these stores are trying"
+          ],
+          [
+            "use of plastic",
+            "use less plastic",
+            "reduce plastic use"
+          ]
+        ]
+      },
+      {
+        "zh": "我们开始少买外卖了。",
+        "en": "We've started to cut down on takeout meals.",
+        "points": [
+          "已经开始",
+          "少买外卖"
+        ],
+        "alternatives": [
+          "We've started ordering takeout less often."
+        ],
+        "keywords": [
+          [
+            "we've started",
+            "we have started",
+            "we began"
+          ],
+          [
+            "cut down on takeout",
+            "ordering takeout less often",
+            "order less takeaway"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "provide",
+    "topic": "公共设施",
+    "target": "provide",
+    "hint": "“提供”是一个 p 开头的动词，后面可以直接接物品。",
+    "items": [
+      {
+        "zh": "学校给新生提供地图。",
+        "en": "The school provides maps for new students.",
+        "points": [
+          "来自学校",
+          "地图",
+          "给新生"
+        ],
+        "alternatives": [
+          "New students get maps from the school."
+        ],
+        "keywords": [
+          [
+            "the school provides",
+            "from the school"
+          ],
+          [
+            "maps",
+            "a map"
+          ],
+          [
+            "new students",
+            "newcomers"
+          ]
+        ]
+      },
+      {
+        "zh": "社区中心为居民提供阅读空间。",
+        "en": "The community center provides a place for residents to read.",
+        "points": [
+          "社区中心",
+          "给居民",
+          "阅读空间"
+        ],
+        "alternatives": [
+          "Residents have a place to read at the community centre."
+        ],
+        "keywords": [
+          [
+            "community center",
+            "community centre"
+          ],
+          [
+            "residents",
+            "local people"
+          ],
+          [
+            "place for residents to read",
+            "place to read",
+            "reading space"
+          ]
+        ]
+      },
+      {
+        "zh": "这家酒店为骑车的人提供饮用水。",
+        "en": "This hotel provides drinking water for cyclists.",
+        "points": [
+          "这家酒店",
+          "饮用水",
+          "给骑车的人"
+        ],
+        "alternatives": [
+          "People riding bikes can get drinking water at this hotel."
+        ],
+        "keywords": [
+          [
+            "this hotel",
+            "the hotel"
+          ],
+          [
+            "drinking water",
+            "water to drink"
+          ],
+          [
+            "cyclists",
+            "people riding bikes",
+            "bike riders"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "take-turns",
+    "topic": "社区协作",
+    "target": "take turns",
+    "hint": "两个人换着做一件事，用 t 开头的两个词。",
+    "items": [
+      {
+        "zh": "我和室友轮流洗碗。",
+        "en": "My roommate and I take turns washing the dishes.",
+        "points": [
+          "我和室友",
+          "轮流",
+          "洗碗"
+        ],
+        "alternatives": [
+          "My roommate and I alternate doing the dishes."
+        ],
+        "keywords": [
+          [
+            "my roommate and I",
+            "my flatmate and I"
+          ],
+          [
+            "take turns",
+            "alternate"
+          ],
+          [
+            "washing the dishes",
+            "doing the dishes",
+            "washing up"
+          ]
+        ]
+      },
+      {
+        "zh": "村民们轮流打扫广场。",
+        "en": "The villagers take turns cleaning the square.",
+        "points": [
+          "村民们",
+          "轮流",
+          "打扫广场"
+        ],
+        "alternatives": [
+          "People in the village clean the square in turn."
+        ],
+        "keywords": [
+          [
+            "the villagers",
+            "people in the village"
+          ],
+          [
+            "take turns",
+            "in turn"
+          ],
+          [
+            "cleaning the square",
+            "clean the square"
+          ]
+        ]
+      },
+      {
+        "zh": "我们轮流给小组做笔记。",
+        "en": "We take turns taking notes for the group.",
+        "points": [
+          "轮流",
+          "给小组做笔记"
+        ],
+        "alternatives": [
+          "We alternate as the group's note taker."
+        ],
+        "keywords": [
+          [
+            "take turns",
+            "alternate"
+          ],
+          [
+            "taking notes for the group",
+            "group's note taker",
+            "take notes for our group"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "look-forward",
+    "topic": "节日习俗",
+    "target": "look forward to",
+    "hint": "用 l 开头的短语说“期待”；后面可以接一件事。",
+    "items": [
+      {
+        "zh": "我很期待周末和你见面。",
+        "en": "I look forward to seeing you this weekend.",
+        "points": [
+          "期待见你",
+          "这个周末"
+        ],
+        "alternatives": [
+          "I can't wait to see you this weekend."
+        ],
+        "keywords": [
+          [
+            "look forward to seeing you",
+            "can't wait to see you",
+            "looking forward to seeing you"
+          ],
+          [
+            "this weekend",
+            "at the weekend"
+          ]
+        ]
+      },
+      {
+        "zh": "孩子们很期待元宵节的灯会。",
+        "en": "The children look forward to the lantern show at the Lantern Festival.",
+        "points": [
+          "孩子们期待",
+          "灯会",
+          "元宵节"
+        ],
+        "alternatives": [
+          "The children are excited about the light show during the Lantern Festival."
+        ],
+        "keywords": [
+          [
+            "children look forward",
+            "children are excited",
+            "kids are looking forward"
+          ],
+          [
+            "lantern show",
+            "light show",
+            "lantern display"
+          ],
+          [
+            "Lantern Festival",
+            "Yuanxiao Festival"
+          ]
+        ]
+      },
+      {
+        "zh": "我们很期待新图书馆开馆。",
+        "en": "We look forward to the opening of the new library.",
+        "points": [
+          "我们期待",
+          "新图书馆开馆"
+        ],
+        "alternatives": [
+          "We can't wait for the new library to open."
+        ],
+        "keywords": [
+          [
+            "we look forward",
+            "we can't wait",
+            "we're looking forward"
+          ],
+          [
+            "opening of the new library",
+            "new library to open",
+            "new library opening"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "make-room",
+    "topic": "空间利用",
+    "target": "make room for",
+    "hint": "给新东西腾位置，用 m 开头的动词和“空间”。",
+    "items": [
+      {
+        "zh": "我把书移开，给电脑腾出地方。",
+        "en": "I moved my books to make room for my laptop.",
+        "points": [
+          "移开书",
+          "给电脑腾地方"
+        ],
+        "alternatives": [
+          "I made space for my laptop by moving my books."
+        ],
+        "keywords": [
+          [
+            "moved my books",
+            "moving my books"
+          ],
+          [
+            "make room for my laptop",
+            "space for my laptop",
+            "room for my computer"
+          ]
+        ]
+      },
+      {
+        "zh": "这座城市加宽了人行道，给行人腾出更多空间。",
+        "en": "The city widened the sidewalks to make more room for pedestrians.",
+        "points": [
+          "城市加宽人行道",
+          "给行人更多空间"
+        ],
+        "alternatives": [
+          "The city made the pavements wider to give people on foot more space."
+        ],
+        "keywords": [
+          [
+            "widened the sidewalks",
+            "made the pavements wider",
+            "widened its pavements"
+          ],
+          [
+            "room for pedestrians",
+            "people on foot more space",
+            "space for pedestrians"
+          ]
+        ]
+      },
+      {
+        "zh": "请往旁边挪一点，给轮椅腾出地方。",
+        "en": "Please move over a little to make room for the wheelchair.",
+        "points": [
+          "请挪一点",
+          "给轮椅腾地方"
+        ],
+        "alternatives": [
+          "Could you shift over a bit to leave space for the wheelchair?"
+        ],
+        "keywords": [
+          [
+            "move over a little",
+            "shift over a bit",
+            "move aside a little"
+          ],
+          [
+            "room for the wheelchair",
+            "space for the wheelchair"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-known-for",
+    "topic": "地方特色",
+    "target": "be known for",
+    "hint": "想想 know 的过去分词，后面的介词引出特色。",
+    "items": [
+      {
+        "zh": "我们学校以它的合唱团闻名。",
+        "en": "Our school is known for its choir.",
+        "points": [
+          "我们学校",
+          "以合唱团闻名"
+        ],
+        "alternatives": [
+          "Our school is famous for its choir."
+        ],
+        "keywords": [
+          [
+            "our school",
+            "our school's"
+          ],
+          [
+            "known for its choir",
+            "famous for its choir",
+            "well-known for its choir"
+          ]
+        ]
+      },
+      {
+        "zh": "这座小镇以手工陶器闻名。",
+        "en": "This town is known for its handmade pottery.",
+        "points": [
+          "这座小镇",
+          "以此闻名",
+          "手工陶器"
+        ],
+        "alternatives": [
+          "This town is famous for its handcrafted pottery."
+        ],
+        "keywords": [
+          [
+            "this town",
+            "this small town"
+          ],
+          [
+            "known for",
+            "famous for"
+          ],
+          [
+            "handmade pottery",
+            "handcrafted pottery",
+            "pottery made by hand"
+          ]
+        ]
+      },
+      {
+        "zh": "这家餐馆以新鲜的鱼闻名。",
+        "en": "This restaurant is known for its fresh fish.",
+        "points": [
+          "这家餐馆",
+          "以鲜鱼闻名"
+        ],
+        "alternatives": [
+          "This restaurant is famous for serving fresh fish."
+        ],
+        "keywords": [
+          [
+            "this restaurant",
+            "this place to eat"
+          ],
+          [
+            "known for its fresh fish",
+            "famous for serving fresh fish",
+            "famous for its fresh fish"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pay-for",
+    "topic": "移动支付",
+    "target": "pay for",
+    "hint": "从表示“付钱”的 p 开头动词想起。",
+    "items": [
+      {
+        "zh": "我可以用手机付午餐的钱吗？",
+        "en": "Can I pay for lunch with my phone?",
+        "points": [
+          "询问能否",
+          "付午餐的钱",
+          "用手机"
+        ],
+        "alternatives": [
+          "Can I use my phone to pay for lunch?"
+        ],
+        "keywords": [
+          [
+            "can I",
+            "could I",
+            "is it possible"
+          ],
+          [
+            "pay for lunch",
+            "pay for my lunch"
+          ],
+          [
+            "with my phone",
+            "use my phone",
+            "by phone"
+          ]
+        ]
+      },
+      {
+        "zh": "乘客可以用手机支付公交车费。",
+        "en": "Passengers can pay for bus rides with their phones.",
+        "points": [
+          "乘客",
+          "支付公交费",
+          "用手机"
+        ],
+        "alternatives": [
+          "Passengers can use their phones to pay their bus fares."
+        ],
+        "keywords": [
+          [
+            "passengers",
+            "bus riders"
+          ],
+          [
+            "pay for bus rides",
+            "pay their bus fares",
+            "pay for bus fares"
+          ],
+          [
+            "with their phones",
+            "use their phones",
+            "by phone"
+          ]
+        ]
+      },
+      {
+        "zh": "我和朋友各自付自己的晚饭钱。",
+        "en": "My friend and I each pay for our own dinner.",
+        "points": [
+          "我和朋友",
+          "晚饭",
+          "各付各的"
+        ],
+        "alternatives": [
+          "When we have dinner, my friend and I each pay our own way."
+        ],
+        "keywords": [
+          [
+            "my friend and I",
+            "a friend and I"
+          ],
+          [
+            "dinner",
+            "evening meal"
+          ],
+          [
+            "each pay for our own",
+            "each pay our own way",
+            "pay separately"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "borrow-from",
+    "topic": "公共阅读",
+    "target": "borrow",
+    "hint": "“借进来”用 b 开头的动词，来自谁可用 from。",
+    "items": [
+      {
+        "zh": "我能借用一下你的充电器吗？",
+        "en": "Can I borrow your charger for a moment?",
+        "points": [
+          "请求借用",
+          "你的充电器",
+          "一小会儿"
+        ],
+        "alternatives": [
+          "Could I use your charger for a minute?"
+        ],
+        "keywords": [
+          [
+            "can I borrow",
+            "could I use",
+            "may I borrow"
+          ],
+          [
+            "your charger",
+            "your phone charger"
+          ],
+          [
+            "for a moment",
+            "for a minute",
+            "for a bit"
+          ]
+        ]
+      },
+      {
+        "zh": "居民可以从社区图书馆借书。",
+        "en": "Residents can borrow books from the community library.",
+        "points": [
+          "居民",
+          "借书",
+          "社区图书馆"
+        ],
+        "alternatives": [
+          "Local people can check books out of the neighborhood library."
+        ],
+        "keywords": [
+          [
+            "residents",
+            "local people"
+          ],
+          [
+            "borrow books",
+            "check books out",
+            "check out books"
+          ],
+          [
+            "community library",
+            "neighborhood library",
+            "neighbourhood library"
+          ]
+        ]
+      },
+      {
+        "zh": "昨天我向邻居借了一把梯子。",
+        "en": "I borrowed a ladder from my neighbor yesterday.",
+        "points": [
+          "向邻居借",
+          "一把梯子",
+          "昨天"
+        ],
+        "alternatives": [
+          "My neighbour lent me a ladder yesterday."
+        ],
+        "keywords": [
+          [
+            "borrowed a ladder from my neighbor",
+            "neighbour lent me",
+            "neighbor lent me"
+          ],
+          [
+            "a ladder",
+            "their ladder"
+          ],
+          [
+            "yesterday",
+            "the day before today"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "open-to",
+    "topic": "公共空间",
+    "target": "open to",
+    "hint": "“向某些人开放”时，用 o 开头的形容词加一个介词。",
+    "items": [
+      {
+        "zh": "这个读书会对所有学生开放。",
+        "en": "This book club is open to all students.",
+        "points": [
+          "读书会",
+          "所有学生都可参加"
+        ],
+        "alternatives": [
+          "Any student can join this book club."
+        ],
+        "keywords": [
+          [
+            "book club",
+            "reading club"
+          ],
+          [
+            "open to all students",
+            "any student can join",
+            "every student can join"
+          ]
+        ]
+      },
+      {
+        "zh": "博物馆的花园全年向公众开放。",
+        "en": "The museum garden is open to the public all year.",
+        "points": [
+          "博物馆花园",
+          "向公众开放",
+          "全年"
+        ],
+        "alternatives": [
+          "Anyone can visit the museum's garden year-round."
+        ],
+        "keywords": [
+          [
+            "museum garden",
+            "museum's garden"
+          ],
+          [
+            "open to the public",
+            "anyone can visit",
+            "open to everyone"
+          ],
+          [
+            "all year",
+            "year-round",
+            "year round"
+          ]
+        ]
+      },
+      {
+        "zh": "这门课对零基础的人开放。",
+        "en": "This course is open to complete beginners.",
+        "points": [
+          "这门课",
+          "零基础的人可参加"
+        ],
+        "alternatives": [
+          "People with no experience can take this course."
+        ],
+        "keywords": [
+          [
+            "this course",
+            "this class"
+          ],
+          [
+            "open to complete beginners",
+            "no experience can take",
+            "open to absolute beginners"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "protect",
+    "topic": "文化保护",
+    "target": "protect",
+    "hint": "“保护”这个动作以 p 开头。",
+    "items": [
+      {
+        "zh": "这个盒子能保护我的眼镜。",
+        "en": "This case can protect my glasses.",
+        "points": [
+          "这个盒子",
+          "保护我的眼镜"
+        ],
+        "alternatives": [
+          "This case can keep my glasses safe."
+        ],
+        "keywords": [
+          [
+            "this case",
+            "this box"
+          ],
+          [
+            "protect my glasses",
+            "keep my glasses safe",
+            "protect my eyeglasses"
+          ]
+        ]
+      },
+      {
+        "zh": "当地人在一起保护这座古桥。",
+        "en": "Local people are working together to protect this old bridge.",
+        "points": [
+          "当地人一起",
+          "保护古桥"
+        ],
+        "alternatives": [
+          "Residents are working together to keep this ancient bridge safe."
+        ],
+        "keywords": [
+          [
+            "local people are working together",
+            "residents are working together"
+          ],
+          [
+            "protect this old bridge",
+            "keep this ancient bridge safe",
+            "preserve this old bridge"
+          ]
+        ]
+      },
+      {
+        "zh": "我们在河边种树来保护土壤。",
+        "en": "We plant trees by the river to protect the soil.",
+        "points": [
+          "种树",
+          "在河边",
+          "保护土壤"
+        ],
+        "alternatives": [
+          "We protect the soil by planting trees along the riverbank."
+        ],
+        "keywords": [
+          [
+            "plant trees",
+            "planting trees"
+          ],
+          [
+            "by the river",
+            "along the riverbank",
+            "beside the river"
+          ],
+          [
+            "protect the soil",
+            "protect soil",
+            "preserve the soil"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "learn-from",
+    "topic": "手艺传习",
+    "target": "learn from",
+    "hint": "“向某人学习”可以用 l 开头的动词，再说明知识来自谁。",
+    "items": [
+      {
+        "zh": "我叔叔会修自行车，我想向他学。",
+        "en": "My uncle fixes bikes, and I want to learn from him.",
+        "points": [
+          "叔叔会修自行车",
+          "我想向他学"
+        ],
+        "alternatives": [
+          "My uncle repairs bicycles. I'd like him to teach me how."
+        ],
+        "keywords": [
+          [
+            "my uncle fixes bikes",
+            "my uncle repairs bicycles",
+            "my uncle can fix bikes"
+          ],
+          [
+            "want to learn from him",
+            "like him to teach me",
+            "want him to teach me"
+          ]
+        ]
+      },
+      {
+        "zh": "年轻的陶工向村里的老师傅学习。",
+        "en": "Young potters learn from experienced craftspeople in the village.",
+        "points": [
+          "年轻陶工",
+          "向老师傅学习",
+          "村里"
+        ],
+        "alternatives": [
+          "Skilled craft workers in the village teach the young potters."
+        ],
+        "keywords": [
+          [
+            "young potters",
+            "young pottery makers"
+          ],
+          [
+            "learn from experienced craftspeople",
+            "skilled craft workers",
+            "learn from master craftspeople"
+          ],
+          [
+            "in the village",
+            "in their village"
+          ]
+        ]
+      },
+      {
+        "zh": "每次练习后，我们都能从错误中学习。",
+        "en": "We can learn from our mistakes after each practice session.",
+        "points": [
+          "每次练习后",
+          "从错误中学到东西"
+        ],
+        "alternatives": [
+          "After every practice session, our mistakes can teach us something."
+        ],
+        "keywords": [
+          [
+            "after each practice session",
+            "after every practice session"
+          ],
+          [
+            "learn from our mistakes",
+            "our mistakes can teach us",
+            "learn from the mistakes"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thanks-to",
+    "topic": "生活变化",
+    "target": "thanks to",
+    "hint": "“多亏了”可以从表示感谢的 t 开头的词想起。",
+    "items": [
+      {
+        "zh": "多亏你的地图，我找到了那家店。",
+        "en": "Thanks to your map, I found the shop.",
+        "points": [
+          "多亏你的地图",
+          "找到商店"
+        ],
+        "alternatives": [
+          "Your map helped me find the store."
+        ],
+        "keywords": [
+          [
+            "thanks to your map",
+            "your map helped"
+          ],
+          [
+            "found the shop",
+            "find the store",
+            "found the store"
+          ]
+        ]
+      },
+      {
+        "zh": "多亏这座新桥，村民去镇上更快了。",
+        "en": "Thanks to the new bridge, villagers can get to town faster.",
+        "points": [
+          "多亏新桥",
+          "村民去镇上",
+          "更快"
+        ],
+        "alternatives": [
+          "The new bridge helps people in the village reach town more quickly."
+        ],
+        "keywords": [
+          [
+            "thanks to the new bridge",
+            "the new bridge helps"
+          ],
+          [
+            "villagers can get to town",
+            "people in the village reach town"
+          ],
+          [
+            "faster",
+            "more quickly"
+          ]
+        ]
+      },
+      {
+        "zh": "多亏那盏灯，我能在晚上读书了。",
+        "en": "Thanks to that lamp, I can read at night now.",
+        "points": [
+          "多亏那盏灯",
+          "现在能读书",
+          "在晚上"
+        ],
+        "alternatives": [
+          "That lamp makes it possible for me to read at night now."
+        ],
+        "keywords": [
+          [
+            "thanks to that lamp",
+            "that lamp makes it possible"
+          ],
+          [
+            "I can read",
+            "possible for me to read"
+          ],
+          [
+            "at night",
+            "in the evening"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "in-advance",
+    "topic": "出行安排",
+    "target": "in advance",
+    "hint": "“提前”可以用介词加上一个 a 开头的词。",
+    "items": [
+      {
+        "zh": "我通常提前买电影票。",
+        "en": "I usually buy movie tickets in advance.",
+        "points": [
+          "我通常",
+          "买电影票",
+          "提前"
+        ],
+        "alternatives": [
+          "I normally get my cinema tickets ahead of time."
+        ],
+        "keywords": [
+          [
+            "I usually",
+            "I normally"
+          ],
+          [
+            "buy movie tickets",
+            "get my cinema tickets"
+          ],
+          [
+            "in advance",
+            "ahead of time"
+          ]
+        ]
+      },
+      {
+        "zh": "游客需要提前预订博物馆的门票。",
+        "en": "Visitors need to book museum tickets in advance.",
+        "points": [
+          "游客需要",
+          "订博物馆门票",
+          "提前"
+        ],
+        "alternatives": [
+          "Tourists have to reserve tickets for the museum ahead of time."
+        ],
+        "keywords": [
+          [
+            "visitors need",
+            "tourists have to"
+          ],
+          [
+            "book museum tickets",
+            "reserve tickets for the museum"
+          ],
+          [
+            "in advance",
+            "ahead of time"
+          ]
+        ]
+      },
+      {
+        "zh": "如果你不能来，请提前告诉我。",
+        "en": "If you can't come, please let me know in advance.",
+        "points": [
+          "如果不能来",
+          "请告诉我",
+          "提前"
+        ],
+        "alternatives": [
+          "Please tell me ahead of time if you won't be able to come."
+        ],
+        "keywords": [
+          [
+            "if you can't come",
+            "if you won't be able to come"
+          ],
+          [
+            "please let me know",
+            "please tell me"
+          ],
+          [
+            "in advance",
+            "ahead of time"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prefer",
+    "topic": "消费生活",
+    "target": "prefer",
+    "hint": "比较两个选择时，可以用 p 开头的动词说“更喜欢”。",
+    "items": [
+      {
+        "zh": "我更喜欢咸味零食，不太喜欢甜食。",
+        "en": "I prefer salty snacks to sweet ones.",
+        "points": [
+          "更喜欢咸味零食",
+          "相比甜食"
+        ],
+        "alternatives": [
+          "I like salty snacks better than sweet snacks."
+        ],
+        "keywords": [
+          [
+            "prefer salty snacks",
+            "like salty snacks better"
+          ],
+          [
+            "to sweet ones",
+            "than sweet snacks",
+            "to sweet snacks"
+          ]
+        ]
+      },
+      {
+        "zh": "一些游客更喜欢在小镇过夜，而不是在城里过夜。",
+        "en": "Some visitors prefer staying overnight in a small town to spending the night in the city.",
+        "points": [
+          "一些游客更喜欢",
+          "在小镇过夜",
+          "相比城里"
+        ],
+        "alternatives": [
+          "Some tourists would rather stay overnight in a small town than in the city."
+        ],
+        "keywords": [
+          [
+            "some visitors prefer",
+            "some tourists would rather"
+          ],
+          [
+            "staying overnight in a small town",
+            "stay overnight in a small town"
+          ],
+          [
+            "to spending the night in the city",
+            "than in the city"
+          ]
+        ]
+      },
+      {
+        "zh": "我哥哥更喜欢早班火车，不喜欢晚班火车。",
+        "en": "My older brother prefers early trains to late ones.",
+        "points": [
+          "哥哥更喜欢",
+          "早班火车",
+          "相比晚班"
+        ],
+        "alternatives": [
+          "My older brother likes early trains better than late trains."
+        ],
+        "keywords": [
+          [
+            "my older brother prefers",
+            "my older brother likes",
+            "my elder brother prefers"
+          ],
+          [
+            "early trains",
+            "early train"
+          ],
+          [
+            "to late ones",
+            "than late trains",
+            "to late trains"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "offer",
+    "topic": "志愿服务",
+    "target": "offer",
+    "hint": "表示“提供、主动给出”的动词以 o 开头。",
+    "items": [
+      {
+        "zh": "我们可以给新同学提供帮助。",
+        "en": "We can offer help to new students.",
+        "points": [
+          "可以帮助",
+          "新同学"
+        ],
+        "alternatives": [
+          "We can give new classmates a hand."
+        ],
+        "keywords": [
+          [
+            "can offer help",
+            "can give"
+          ],
+          [
+            "new students",
+            "new classmates"
+          ]
+        ]
+      },
+      {
+        "zh": "一些博物馆周末提供免费导览。",
+        "en": "Some museums offer free guided tours on weekends.",
+        "points": [
+          "一些博物馆",
+          "免费导览",
+          "周末"
+        ],
+        "alternatives": [
+          "At some museums, visitors can join guided tours at no cost on weekends."
+        ],
+        "keywords": [
+          [
+            "some museums",
+            "some galleries"
+          ],
+          [
+            "free tours",
+            "guided tours at no cost",
+            "free guided tours"
+          ],
+          [
+            "on weekends",
+            "at weekends"
+          ]
+        ]
+      },
+      {
+        "zh": "这家书店给学生打九折。",
+        "en": "This bookstore offers students a ten percent discount.",
+        "points": [
+          "这家书店",
+          "给学生",
+          "九折"
+        ],
+        "alternatives": [
+          "Students get ten percent off at this bookshop."
+        ],
+        "keywords": [
+          [
+            "this bookstore",
+            "this bookshop"
+          ],
+          [
+            "offers students",
+            "students get"
+          ],
+          [
+            "ten percent discount",
+            "ten percent off",
+            "10 percent off"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "last",
+    "topic": "节庆时间",
+    "target": "last",
+    "hint": "要说“持续多久”，可以试试 l 开头的动词。",
+    "items": [
+      {
+        "zh": "我们的小组会一般持续半小时。",
+        "en": "Our group meetings usually last half an hour.",
+        "points": [
+          "小组会",
+          "一般持续",
+          "半小时"
+        ],
+        "alternatives": [
+          "Our group meetings normally run for thirty minutes."
+        ],
+        "keywords": [
+          [
+            "our group meetings",
+            "our group sessions"
+          ],
+          [
+            "usually last",
+            "normally run for"
+          ],
+          [
+            "half an hour",
+            "thirty minutes",
+            "30 minutes"
+          ]
+        ]
+      },
+      {
+        "zh": "今年的艺术节将持续一周。",
+        "en": "This year's arts festival will last a week.",
+        "points": [
+          "今年的艺术节",
+          "持续",
+          "一周"
+        ],
+        "alternatives": [
+          "The arts festival will run for seven days this year."
+        ],
+        "keywords": [
+          [
+            "this year's arts festival",
+            "arts festival"
+          ],
+          [
+            "will last",
+            "will run for"
+          ],
+          [
+            "a week",
+            "seven days"
+          ]
+        ]
+      },
+      {
+        "zh": "这趟船程大约持续两小时。",
+        "en": "The boat trip lasts about two hours.",
+        "points": [
+          "这趟船程",
+          "约两小时"
+        ],
+        "alternatives": [
+          "The journey by boat takes roughly two hours."
+        ],
+        "keywords": [
+          [
+            "the boat trip",
+            "the journey by boat"
+          ],
+          [
+            "about two hours",
+            "roughly two hours",
+            "around two hours"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "remind",
+    "topic": "生活记忆",
+    "target": "remind",
+    "hint": "“让人想起”可以用 r 开头的动词，后面接人和 of。",
+    "items": [
+      {
+        "zh": "这张照片让我想起了室友。",
+        "en": "This photo reminds me of my roommate.",
+        "points": [
+          "这张照片",
+          "让我想起室友"
+        ],
+        "alternatives": [
+          "This picture makes me think of my roommate."
+        ],
+        "keywords": [
+          [
+            "this photo",
+            "this picture"
+          ],
+          [
+            "reminds me of my roommate",
+            "makes me think of my roommate"
+          ]
+        ]
+      },
+      {
+        "zh": "这种月饼的味道让人想起中秋节。",
+        "en": "The taste of this kind of mooncake reminds people of the Mid-Autumn Festival.",
+        "points": [
+          "这种月饼的味道",
+          "让人想起",
+          "中秋节"
+        ],
+        "alternatives": [
+          "The flavor of these mooncakes makes people think of the Mid-Autumn Festival."
+        ],
+        "keywords": [
+          [
+            "taste of this kind of mooncake",
+            "flavor of these mooncakes",
+            "flavour of these mooncakes"
+          ],
+          [
+            "reminds people of",
+            "makes people think of"
+          ],
+          [
+            "Mid-Autumn Festival",
+            "Mid Autumn Festival"
+          ]
+        ]
+      },
+      {
+        "zh": "这首歌让我想起第一次旅行。",
+        "en": "This song reminds me of my first trip.",
+        "points": [
+          "这首歌",
+          "让我想起",
+          "第一次旅行"
+        ],
+        "alternatives": [
+          "This song brings back memories of my first trip."
+        ],
+        "keywords": [
+          [
+            "this song",
+            "this tune"
+          ],
+          [
+            "reminds me of",
+            "brings back memories of"
+          ],
+          [
+            "my first trip",
+            "my first journey"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "reach",
+    "topic": "城乡交通",
+    "target": "reach",
+    "hint": "想用一个动词说“到达”，可以从 r 开头的词想起。",
+    "items": [
+      {
+        "zh": "我希望能在天黑前到家。",
+        "en": "I hope to reach home before dark.",
+        "points": [
+          "希望到家",
+          "天黑前"
+        ],
+        "alternatives": [
+          "I hope I can get home before it gets dark."
+        ],
+        "keywords": [
+          [
+            "hope to reach home",
+            "hope I can get home"
+          ],
+          [
+            "before dark",
+            "before it gets dark"
+          ]
+        ]
+      },
+      {
+        "zh": "乘坐这班公交车，村民不换车就能到医院。",
+        "en": "Villagers can reach the hospital on this bus without changing buses.",
+        "points": [
+          "村民",
+          "坐这班公交车",
+          "到医院",
+          "不用换车"
+        ],
+        "alternatives": [
+          "This bus takes people from the village straight to the hospital without a transfer."
+        ],
+        "keywords": [
+          [
+            "villagers",
+            "people from the village"
+          ],
+          [
+            "this bus",
+            "this bus service"
+          ],
+          [
+            "the hospital",
+            "a hospital"
+          ],
+          [
+            "without changing buses",
+            "without a transfer",
+            "without changing lines"
+          ]
+        ]
+      },
+      {
+        "zh": "这趟火车将在中午到达海边。",
+        "en": "This train will reach the coast at noon.",
+        "points": [
+          "这趟火车",
+          "到海边",
+          "中午"
+        ],
+        "alternatives": [
+          "This train will arrive at the coast at midday."
+        ],
+        "keywords": [
+          [
+            "this train",
+            "the train"
+          ],
+          [
+            "reach the coast",
+            "arrive at the coast",
+            "get to the coast"
+          ],
+          [
+            "at noon",
+            "at midday"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "grow",
+    "topic": "乡村农业",
+    "target": "grow",
+    "hint": "种花种菜可以用一个 g 开头的短动词。",
+    "items": [
+      {
+        "zh": "我想在阳台上种薄荷。",
+        "en": "I want to grow mint on my balcony.",
+        "points": [
+          "想种薄荷",
+          "在阳台"
+        ],
+        "alternatives": [
+          "I'd like to plant mint on my balcony."
+        ],
+        "keywords": [
+          [
+            "want to grow mint",
+            "like to plant mint"
+          ],
+          [
+            "on my balcony",
+            "on the balcony"
+          ]
+        ]
+      },
+      {
+        "zh": "这个村子里的农民在山上种茶。",
+        "en": "Farmers in this village grow tea in the hills.",
+        "points": [
+          "村里的农民",
+          "种茶",
+          "在山上"
+        ],
+        "alternatives": [
+          "In this village, farmers cultivate tea on the hillsides."
+        ],
+        "keywords": [
+          [
+            "farmers in this village",
+            "in this village, farmers",
+            "farmers here"
+          ],
+          [
+            "grow tea",
+            "cultivate tea"
+          ],
+          [
+            "in the hills",
+            "on the hillsides",
+            "on the hills"
+          ]
+        ]
+      },
+      {
+        "zh": "我们可以在学校食堂后面种蔬菜。",
+        "en": "We can grow vegetables behind the school cafeteria.",
+        "points": [
+          "可以种蔬菜",
+          "食堂后面"
+        ],
+        "alternatives": [
+          "We can plant vegetables behind the school canteen."
+        ],
+        "keywords": [
+          [
+            "can grow vegetables",
+            "can plant vegetables"
+          ],
+          [
+            "behind the school cafeteria",
+            "behind the school canteen"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "by-hand",
+    "topic": "传统工艺",
+    "target": "by hand",
+    "hint": "要说明“用手工”，想想表示方式的介词，后面接身体部位。",
+    "items": [
+      {
+        "zh": "我亲手给朋友写了一张贺卡。",
+        "en": "I wrote a greeting card for my friend by hand.",
+        "points": [
+          "给朋友写贺卡",
+          "手写"
+        ],
+        "alternatives": [
+          "I wrote my friend a handwritten greeting card."
+        ],
+        "keywords": [
+          [
+            "greeting card for my friend",
+            "wrote my friend a handwritten greeting card",
+            "card for my friend"
+          ],
+          [
+            "by hand",
+            "handwritten"
+          ]
+        ]
+      },
+      {
+        "zh": "当地人仍然手工制作这些风筝。",
+        "en": "Local people still make these kites by hand.",
+        "points": [
+          "当地人",
+          "这些风筝",
+          "仍然手工制作"
+        ],
+        "alternatives": [
+          "These kites are still handmade by local people."
+        ],
+        "keywords": [
+          [
+            "local people",
+            "local residents"
+          ],
+          [
+            "these kites",
+            "the kites"
+          ],
+          [
+            "still make these kites by hand",
+            "still handmade",
+            "still handcraft"
+          ]
+        ]
+      },
+      {
+        "zh": "这条围巾需要手洗。",
+        "en": "You need to wash this scarf by hand.",
+        "points": [
+          "这条围巾",
+          "需要手洗"
+        ],
+        "alternatives": [
+          "This scarf needs to be hand-washed."
+        ],
+        "keywords": [
+          [
+            "this scarf",
+            "the scarf"
+          ],
+          [
+            "need to wash this scarf by hand",
+            "needs to be hand-washed",
+            "needs washing by hand"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bring",
+    "topic": "节日饮食",
+    "target": "bring",
+    "hint": "说“带来”时，想一想 b 开头的动词。",
+    "items": [
+      {
+        "zh": "明天请把你的水杯带来上课。",
+        "en": "Please bring your water bottle to class tomorrow.",
+        "points": [
+          "请带水杯",
+          "上课",
+          "明天"
+        ],
+        "alternatives": [
+          "Please take your water bottle with you to class tomorrow."
+        ],
+        "keywords": [
+          [
+            "bring your water bottle",
+            "take your water bottle"
+          ],
+          [
+            "to class",
+            "to the lesson"
+          ],
+          [
+            "tomorrow",
+            "the next day"
+          ]
+        ]
+      },
+      {
+        "zh": "春节拜访亲友时，有些人会带上水果。",
+        "en": "Some people bring fruit when they visit relatives and friends during the Spring Festival.",
+        "points": [
+          "春节期间",
+          "带水果",
+          "拜访亲友"
+        ],
+        "alternatives": [
+          "At Chinese New Year, some people take fruit with them when visiting family and friends."
+        ],
+        "keywords": [
+          [
+            "Spring Festival",
+            "Chinese New Year",
+            "Lunar New Year"
+          ],
+          [
+            "bring fruit",
+            "take fruit with them"
+          ],
+          [
+            "visit relatives and friends",
+            "visiting family and friends"
+          ]
+        ]
+      },
+      {
+        "zh": "请带件外套来，晚上会冷。",
+        "en": "Please bring a coat because it'll be cold tonight.",
+        "points": [
+          "请带外套",
+          "晚上会冷"
+        ],
+        "alternatives": [
+          "It's going to be cold this evening, so please take a coat with you."
+        ],
+        "keywords": [
+          [
+            "please bring a coat",
+            "please take a coat"
+          ],
+          [
+            "cold tonight",
+            "cold this evening",
+            "cold in the evening"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "take-place",
+    "topic": "文化演出",
+    "target": "take place",
+    "hint": "描述活动“举行”，可以用 t 开头的两个词。",
+    "items": [
+      {
+        "zh": "我们的班会将在午饭后举行。",
+        "en": "Our class meeting will take place after lunch.",
+        "points": [
+          "班会举行",
+          "午饭后"
+        ],
+        "alternatives": [
+          "We'll have our class meeting after lunch."
+        ],
+        "keywords": [
+          [
+            "our class meeting will take place",
+            "have our class meeting"
+          ],
+          [
+            "after lunch",
+            "after our midday meal"
+          ]
+        ]
+      },
+      {
+        "zh": "龙舟比赛每年都在这条河上举行。",
+        "en": "Dragon boat races take place on this river every year.",
+        "points": [
+          "龙舟比赛",
+          "这条河上",
+          "每年"
+        ],
+        "alternatives": [
+          "This river hosts dragon boat races each year."
+        ],
+        "keywords": [
+          [
+            "dragon boat races",
+            "dragon boat competitions"
+          ],
+          [
+            "on this river",
+            "this river hosts"
+          ],
+          [
+            "every year",
+            "each year"
+          ]
+        ]
+      },
+      {
+        "zh": "因为下雨，今晚的演出将在室内举行。",
+        "en": "Tonight's show will take place indoors because of the rain.",
+        "points": [
+          "因下雨",
+          "今晚演出",
+          "室内举行"
+        ],
+        "alternatives": [
+          "Because it's raining, tonight's performance will be held inside."
+        ],
+        "keywords": [
+          [
+            "because of the rain",
+            "because it's raining",
+            "due to rain"
+          ],
+          [
+            "tonight's show",
+            "tonight's performance"
+          ],
+          [
+            "take place indoors",
+            "be held inside",
+            "be held indoors"
+          ]
+        ]
+      }
+    ]
+  }
+]
