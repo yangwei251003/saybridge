@@ -6,166 +6,311 @@
       name="viewport"
       content="width=device-width, initial-scale=1, viewport-fit=cover"
     />
-    <meta name="theme-color" content="#f7f6ef" />
+    <meta name="theme-color" content="#f7f5ed" />
     <meta
       name="description"
-      content="用日常与四六级配对短句，练习从中文想起英文，开口表达。"
+      content="用分层词汇、生活短句与四六级题材练习中译英。每天开口、默想和复习。"
     />
     <title>开口练 · SayBridge</title>
-    <link rel="icon" href="./mark.svg" type="image/svg+xml" />
+    <link rel="icon" type="image/svg+xml" href="./mark.svg" />
     <link rel="stylesheet" href="./ui.css" />
   </head>
   <body>
-    <a class="skip" href="#main">跳到当前练习</a>
-    <header class="topbar">
-      <div class="shell top-inner">
-        <a class="brand" href="#practice" aria-label="开口练，返回今日训练">
-          <span class="mark" aria-hidden="true"
-            ><i></i><i></i><i></i><i></i
-          ></span>
-          <span class="brand-cn">开口练</span
-          ><span class="brand-en" lang="en">SayBridge</span>
-        </a>
-        <nav class="main-nav" aria-label="主导航">
-          <button type="button" data-view="practice" aria-current="page">
-            今日训练
-          </button>
-          <button type="button" data-view="library">表达题库</button>
-          <button type="button" data-view="review">复习计划</button>
+    <a class="skip" href="#main">跳至主要内容</a>
+    <header class="mast">
+      <div class="frame mast-inner">
+        <a class="brand" href="#home" aria-label="开口练，返回今日计划"
+          ><img src="./mark.svg" alt="" width="37" height="37" /><span
+            >开口练</span
+          ><small>SayBridge</small></a
+        >
+        <nav aria-label="主导航">
+          <button data-page="home" aria-current="page">今日计划</button
+          ><button data-page="practice">训练台</button
+          ><button data-page="library">分层题库</button
+          ><button data-page="focus">重点库</button>
         </nav>
-        <button type="button" class="device-button" data-action="sync">
-          <span data-icon="devices"></span><span>关联设备</span>
+        <button class="device quiet" data-act="pair">
+          <i data-icon="devices"></i>关联设备
         </button>
       </div>
     </header>
-    <main id="main" class="shell" tabindex="-1">
-      <header class="view-heading">
-        <div>
-          <div class="date-line" id="today-date"></div>
-          <h1 id="view-title">今日训练</h1>
+    <main class="frame" id="main" tabindex="-1">
+      <div id="notice" class="notice" role="status" hidden></div>
+      <section id="page-home" class="page">
+        <div class="page-head">
+          <div>
+            <p class="dateline" id="home-date"></p>
+            <h1>今日计划</h1>
+          </div>
+          <span class="meta" id="home-level"></span>
         </div>
-        <div class="heading-aside" id="heading-aside"></div>
-      </header>
-      <div id="global-message" role="status" aria-live="polite"></div>
-      <section id="practice-view" aria-label="今日训练">
-        <div class="practice-grid">
-          <article class="exercise sheet" id="exercise" aria-label="当前题目">
-            <div class="exercise-head">
-              <div class="exercise-badge">
-                <i></i><span id="exercise-kind">日常开口</span>
-              </div>
-              <div class="scene-steps" aria-label="配对练习进度">
-                <span class="active">1</span><b></b><span>2</span>
+        <div class="dashboard">
+          <article class="hero">
+            <div class="hero-copy">
+              <p class="hero-label"><i data-icon="layers"></i> 每日混合训练</p>
+              <h2 id="plan-heading">准备今天的练习</h2>
+              <p class="hero-detail" id="plan-detail">正在准备词汇与句子…</p>
+              <button
+                class="primary accent"
+                data-act="daily"
+                id="start-plan"
+                disabled
+              >
+                开始今日训练 <i data-icon="arrow"></i>
+              </button>
+            </div>
+            <div class="hero-art" aria-hidden="true">
+              <div class="back-card"><span>中</span></div>
+              <div class="front-card">
+                <div class="art-line"></div>
+                <span>Aa</span><b>↗</b>
               </div>
             </div>
-            <div class="question-body">
-              <p class="question-label" id="question-label">试着用英语说</p>
-              <h2 id="prompt">正在准备练习…</h2>
-              <div id="hint-panel"></div>
-            </div>
-            <div id="practice-controls" aria-live="polite"></div>
           </article>
-          <aside class="right-rail" aria-label="训练进度">
-            <section class="score-card">
-              <div class="score-label">
-                <span data-icon="wave"></span>今日已练
+          <aside class="paper goal">
+            <div class="section-row">
+              <h2>完成进度</h2>
+              <i data-icon="flag"></i>
+            </div>
+            <div class="goal-value">
+              <strong id="goal-done">0</strong
+              ><small id="goal-total">/ — 项</small>
+            </div>
+            <div class="meter"><i id="meter-fill"></i></div>
+            <p id="goal-note" class="muted">正在读取学习进度</p>
+          </aside>
+        </div>
+        <div class="section-row section-title"><h2>按自己的节奏练</h2></div>
+        <div class="entry-grid">
+          <button data-act="quick" class="entry">
+            <i class="tile-icon sage" data-icon="cards"></i
+            ><span
+              ><strong>词句快刷</strong
+              ><small>默想英文，展开后自评</small></span
+            ><i class="trail" data-icon="arrow"></i>
+          </button>
+          <button data-page="library" class="entry">
+            <i class="tile-icon peach" data-icon="book"></i
+            ><span
+              ><strong>分层题库</strong
+              ><small id="bank-summary">按词句、主题与难度选练</small></span
+            ><i class="trail" data-icon="arrow"></i>
+          </button>
+          <button data-page="focus" class="entry">
+            <i class="tile-icon lilac" data-icon="bookmark"></i
+            ><span
+              ><strong>重点学习库</strong
+              ><small id="focus-summary">复习标为不熟的表达</small></span
+            ><i class="trail" data-icon="arrow"></i>
+          </button>
+        </div>
+        <section class="agenda">
+          <div class="section-row section-title">
+            <h2>今日任务</h2>
+            <span class="meta" id="agenda-count"></span>
+          </div>
+          <div id="agenda-list" class="agenda-list"></div>
+        </section>
+      </section>
+      <section id="page-practice" class="page" hidden>
+        <div class="page-head">
+          <div>
+            <p class="dateline" id="practice-context">中译英</p>
+            <h1>训练台</h1>
+          </div>
+          <button class="quiet" data-page="home">
+            <i data-icon="back"></i> 今日计划
+          </button>
+        </div>
+        <div class="practice-layout">
+          <article class="paper exercise" id="exercise">
+            <div class="section-row">
+              <div class="badges">
+                <span class="tag" id="type-tag"></span
+                ><span class="plain-tag" id="difficulty-tag"></span>
               </div>
-              <div class="score-num">
-                <strong id="today-count">—</strong><span>句</span>
-              </div>
-              <div class="audio-art" aria-hidden="true"></div>
-            </section>
-            <section class="sheet progress-sheet">
-              <h2>我的进度</h2>
-              <div class="progress-line">
-                <span>练过的表达</span><strong id="seen-count">—</strong>
-              </div>
-              <div class="meter"><i id="seen-bar"></i></div>
-              <div class="review-row">
-                <span><i></i>到期复习</span
-                ><button
-                  class="text-button"
-                  type="button"
-                  data-view="review"
-                  id="due-button"
+              <span class="meta" id="scene-tag"></span>
+            </div>
+            <div class="question-area">
+              <p class="eyeline" id="question-label">试着用英语表达</p>
+              <h2 id="prompt">正在准备练习…</h2>
+            </div>
+            <div class="mode-tabs" role="group" aria-label="练习方式">
+              <button id="mode-write" data-mode="write" aria-pressed="true">
+                <i data-icon="edit"></i>表达练习</button
+              ><button id="mode-recall" data-mode="recall" aria-pressed="false">
+                <i data-icon="cards"></i>默想自评
+              </button>
+            </div>
+            <div id="write-pane" class="pane">
+              <label for="answer-text">你的英文回答</label
+              ><textarea
+                id="answer-text"
+                rows="3"
+                lang="en"
+                maxlength="1000"
+                placeholder="在这里输入你想到的英文…"
+                dir="auto"
+                spellcheck="false"
+                autocapitalize="sentences"
+              ></textarea>
+              <p class="input-tip">
+                <i data-icon="keyboard"></i
+                ><span
+                  >手机可用微信或系统输入法语音；Windows 可按 <kbd>Win</kbd> +
+                  <kbd>H</kbd>。也可以直接键入或粘贴。</span
                 >
-                  查看 <span data-icon="chevron"></span>
+              </p>
+              <div id="hint" hidden></div>
+              <div class="action-row" id="write-actions">
+                <button data-act="assess" class="primary" id="assess">
+                  查看表达反馈 <i data-icon="arrow"></i></button
+                ><button data-act="hint" class="quiet" id="hint-button">
+                  <i data-icon="bulb"></i>给我提示
                 </button>
               </div>
-              <div class="due-text" id="due-text">正在读取进度</div>
+            </div>
+            <div id="recall-pane" class="pane" hidden>
+              <div class="recall-cover" id="recall-cover">
+                <p>先在脑中说出英文，再对照参考表达。</p>
+                <button class="primary" data-act="reveal">
+                  显示答案 <i data-icon="eye"></i>
+                </button>
+              </div>
+              <div id="recall-answer" hidden></div>
+            </div>
+            <p class="error" id="practice-error" role="alert" hidden></p>
+            <div id="result" aria-live="polite"></div>
+          </article>
+          <aside class="practice-side">
+            <section class="paper side-section">
+              <p class="eyeline">这次练习</p>
+              <h2 id="side-topic"></h2>
+              <div class="detail-row">
+                <span>题型</span><strong id="side-type"></strong>
+              </div>
+              <div class="detail-row">
+                <span>难度</span><strong id="side-level"></strong>
+              </div>
+              <div class="detail-row">
+                <span>今日计划</span><strong id="side-goal">—</strong>
+              </div>
+            </section>
+            <section class="side-note">
+              <i data-icon="info"></i>
+              <p id="mode-tip"></p>
             </section>
           </aside>
         </div>
-        <section class="shelf">
-          <div class="section-heading">
-            <h2>题库选练</h2>
-            <button type="button" data-view="library" class="text-button">
-              全部题库 <span data-icon="arrowRight"></span>
-            </button>
+      </section>
+      <section id="page-library" class="page" hidden>
+        <div class="page-head">
+          <div>
+            <p class="dateline">选题训练</p>
+            <h1>分层题库</h1>
           </div>
-          <div class="shelf-grid" id="topic-preview"></div>
-        </section>
-      </section>
-      <section id="library-view" aria-labelledby="view-title" hidden>
-        <div class="catalogue-tools">
-          <label class="search"
-            ><span data-icon="search"></span
-            ><input
-              id="library-search"
-              type="search"
-              placeholder="搜索中文题目、英文表达或主题"
-              autocomplete="off"
-              aria-label="搜索题库" /></label
-          ><select id="topic-filter" aria-label="按主题筛选">
-            <option value="">所有主题</option>
-          </select>
+          <span class="meta" id="lib-count"></span>
         </div>
-        <div class="catalogue-meta" id="library-count"></div>
-        <div class="catalogue-grid" id="library-list"></div>
+        <div class="paper filters">
+          <label class="search"
+            ><i data-icon="search"></i
+            ><input
+              type="search"
+              id="query"
+              autocomplete="off"
+              placeholder="搜索中文、英文或主题"
+              aria-label="搜索题库"
+          /></label>
+          <div class="filter-row">
+            <div class="chips" id="kind-chips" role="group" aria-label="题型">
+              <button data-kind="all" aria-pressed="true">全部</button
+              ><button data-kind="word" aria-pressed="false">核心词汇</button
+              ><button data-kind="sentence" aria-pressed="false">
+                配对句子
+              </button>
+            </div>
+            <label
+              >难度<select id="level">
+                <option value="">所有难度</option>
+                <option value="1">L1 基础</option>
+                <option value="2">L2 进阶</option>
+                <option value="3">L3 挑战</option>
+              </select></label
+            ><label
+              >主题<select id="topic">
+                <option value="">所有主题</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <div id="catalogue" class="catalogue"></div>
+        <button id="more-items" class="quiet more-btn" data-act="more" hidden>
+          加载更多
+        </button>
       </section>
-      <section id="review-view" aria-labelledby="view-title" hidden>
-        <div id="review-list"></div>
+      <section id="page-focus" class="page" hidden>
+        <div class="page-head">
+          <div>
+            <p class="dateline">间隔复习</p>
+            <h1>重点学习库</h1>
+          </div>
+          <span class="meta" id="focus-count"></span>
+        </div>
+        <div class="focus-strip">
+          <div>
+            <strong>优先巩固不熟的表达</strong>
+            <p>默想时标为「表达不熟」的题目会出现在这里。</p>
+          </div>
+          <button class="primary" data-act="focus-train" id="focus-start">
+            开始重点复习 <i data-icon="arrow"></i>
+          </button>
+        </div>
+        <div id="focus-list" class="agenda-list"></div>
       </section>
-    </main>
-    <dialog id="pair-dialog" aria-labelledby="pair-title">
-      <div class="dialog-head">
-        <span class="small-icon"><span data-icon="devices"></span></span
-        ><button
-          type="button"
-          class="icon-button"
-          data-action="close-sync"
-          aria-label="关闭"
+      <footer>
+        <span>开口练 · SayBridge</span
+        ><a
+          href="https://github.com/yangwei251003/saybridge/releases/latest/download/SayBridge.apk"
+          download
+          ><i data-icon="download"></i> 安卓安装包</a
         >
-          <span data-icon="close"></span>
+      </footer>
+    </main>
+    <dialog id="sync" aria-labelledby="sync-title">
+      <div class="section-row">
+        <i class="tile-icon peach" data-icon="devices"></i
+        ><button class="icon-btn" data-act="close" aria-label="关闭">
+          <i data-icon="close"></i>
         </button>
       </div>
-      <h2 id="pair-title">关联另一台设备</h2>
-      <p class="dialog-intro">
-        在已有进度的设备上复制关联码，再到另一台设备输入，两边就能接着练。
+      <h2 id="sync-title">关联另一台设备</h2>
+      <p class="muted">
+        在已有进度的设备上复制关联码，再到另一台设备输入，就能接着练。
       </p>
-      <section class="pair-section">
+      <div class="keybox">
         <h3>这台设备的关联码</h3>
-        <div id="pair-own"></div>
-        <small>持码的人可以访问这份学习进度，请只在自己的设备间使用。</small>
-      </section>
+        <div id="own-key"></div>
+        <small>请只在自己的设备间使用，持码可访问这份进度。</small>
+      </div>
       <form id="pair-form">
         <label for="pair-input">接入已有进度</label
         ><input
           id="pair-input"
           type="text"
-          placeholder="粘贴另一台设备的关联码"
           autocomplete="off"
           autocapitalize="none"
           spellcheck="false"
           required
-        /><small>接入后，这台设备将使用关联码对应的进度。</small
-        ><button class="primary" type="submit" id="pair-submit">
-          关联并读取进度 <span data-icon="arrowRight"></span>
+          placeholder="粘贴另一台设备的关联码"
+        /><small>接入后将使用该关联码对应的学习进度。</small
+        ><button class="primary" id="pair-submit" type="submit">
+          关联并读取进度 <i data-icon="arrow"></i>
         </button>
       </form>
-      <p class="dialog-status" id="pair-status" role="status"></p>
+      <p id="pair-msg" role="status" class="muted"></p>
     </dialog>
-    <template id="icon-template"></template>
+    <div id="toast" class="toast" role="status" hidden></div>
     <script type="module" src="./ui.js"></script>
   </body>
 </html>
