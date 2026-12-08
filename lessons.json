@@ -1,6 +1,8 @@
 [
   {
     "id": "save-time",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "城市交通",
     "target": "save time",
     "hint": "想想“节省”这个动作，英文动词以 s 开头。",
@@ -96,6 +98,8 @@
   },
   {
     "id": "put-off",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "节庆活动",
     "target": "put off",
     "hint": "这是两个短词组成的“推迟”；第一个词以 p 开头。",
@@ -195,6 +199,8 @@
   },
   {
     "id": "take-part",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "校园活动",
     "target": "take part in",
     "hint": "用三个短词说“参加”，以 t 开头。",
@@ -283,6 +289,8 @@
   },
   {
     "id": "get-together",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "传统节日",
     "target": "get together",
     "hint": "用一个 g 开头的动词，加上表示“一起”的词。",
@@ -380,6 +388,8 @@
   },
   {
     "id": "take-care",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "社区生活",
     "target": "take care of",
     "hint": "“照顾”可以用三个短词，开头是 t。",
@@ -473,6 +483,8 @@
   },
   {
     "id": "keep-in-touch",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "社会生活",
     "target": "keep in touch",
     "hint": "“保持联系”里的“保持”以 k 开头。",
@@ -559,6 +571,8 @@
   },
   {
     "id": "on-foot",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "城市出行",
     "target": "on foot",
     "hint": "表达“步行”时，可以用一个介词加表示“脚”的词。",
@@ -649,6 +663,8 @@
   },
   {
     "id": "instead-of",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "绿色生活",
     "target": "instead of",
     "hint": "试试 i 开头的词组，后面接被替代的选择。",
@@ -741,6 +757,8 @@
   },
   {
     "id": "for-free",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "公共文化",
     "target": "for free",
     "hint": "想想收费的反面，用介词和 f 开头的形容词。",
@@ -827,6 +845,8 @@
   },
   {
     "id": "be-made-of",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "传统工艺",
     "target": "be made of",
     "hint": "想想 make 的过去分词；这里介绍物品的材质。",
@@ -906,6 +926,8 @@
   },
   {
     "id": "pass-down",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "文化传承",
     "target": "pass down",
     "hint": "“传下来”可以用 p 开头的动词，加一个表示“向下”的词。",
@@ -991,6 +1013,8 @@
   },
   {
     "id": "used-to",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "今昔变化",
     "target": "used to",
     "hint": "用 u 开头的短语说明“以前常常这样”。",
@@ -1078,6 +1102,8 @@
   },
   {
     "id": "change-into",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "城市更新",
     "target": "turn into",
     "hint": "用 t 开头的动词短语表达“把旧东西变成新的用途”。",
@@ -1168,6 +1194,8 @@
   },
   {
     "id": "depend-on",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "生产生活",
     "target": "depend on",
     "hint": "表达“依靠”时，可以用 d 开头的动词再加一个介词。",
@@ -1248,6 +1276,8 @@
   },
   {
     "id": "at-least",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "公共服务",
     "target": "at least",
     "hint": "想想“最少”的说法，用一个介词开头。",
@@ -1331,6 +1361,8 @@
   },
   {
     "id": "cut-down-on",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "环境保护",
     "target": "cut down on",
     "hint": "表达“少用一点”，可以用 c 开头的三词短语。",
@@ -1408,6 +1440,8 @@
   },
   {
     "id": "provide",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "公共设施",
     "target": "provide",
     "hint": "“提供”是一个 p 开头的动词，后面可以直接接物品。",
@@ -1497,6 +1531,8 @@
   },
   {
     "id": "take-turns",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "社区协作",
     "target": "take turns",
     "hint": "两个人换着做一件事，用 t 开头的两个词。",
@@ -1581,6 +1617,8 @@
   },
   {
     "id": "look-forward",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "节日习俗",
     "target": "look forward to",
     "hint": "用 l 开头的短语说“期待”；后面可以接一件事。",
@@ -1663,6 +1701,8 @@
   },
   {
     "id": "make-room",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "空间利用",
     "target": "make room for",
     "hint": "给新东西腾位置，用 m 开头的动词和“空间”。",
@@ -1739,6 +1779,8 @@
   },
   {
     "id": "be-known-for",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "地方特色",
     "target": "be known for",
     "hint": "想想 know 的过去分词，后面的介词引出特色。",
@@ -1819,6 +1861,8 @@
   },
   {
     "id": "pay-for",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "移动支付",
     "target": "pay for",
     "hint": "从表示“付钱”的 p 开头动词想起。",
@@ -1911,6 +1955,8 @@
   },
   {
     "id": "borrow-from",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "公共阅读",
     "target": "borrow",
     "hint": "“借进来”用 b 开头的动词，来自谁可用 from。",
@@ -2003,6 +2049,8 @@
   },
   {
     "id": "open-to",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "公共空间",
     "target": "open to",
     "hint": "“向某些人开放”时，用 o 开头的形容词加一个介词。",
@@ -2084,6 +2132,8 @@
   },
   {
     "id": "protect",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "文化保护",
     "target": "protect",
     "hint": "“保护”这个动作以 p 开头。",
@@ -2165,6 +2215,8 @@
   },
   {
     "id": "learn-from",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "手艺传习",
     "target": "learn from",
     "hint": "“向某人学习”可以用 l 开头的动词，再说明知识来自谁。",
@@ -2246,6 +2298,8 @@
   },
   {
     "id": "thanks-to",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "生活变化",
     "target": "thanks to",
     "hint": "“多亏了”可以从表示感谢的 t 开头的词想起。",
@@ -2329,6 +2383,8 @@
   },
   {
     "id": "in-advance",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "出行安排",
     "target": "in advance",
     "hint": "“提前”可以用介词加上一个 a 开头的词。",
@@ -2416,6 +2472,8 @@
   },
   {
     "id": "prefer",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "消费生活",
     "target": "prefer",
     "hint": "比较两个选择时，可以用 p 开头的动词说“更喜欢”。",
@@ -2501,6 +2559,8 @@
   },
   {
     "id": "offer",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "志愿服务",
     "target": "offer",
     "hint": "表示“提供、主动给出”的动词以 o 开头。",
@@ -2585,6 +2645,8 @@
   },
   {
     "id": "last",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "节庆时间",
     "target": "last",
     "hint": "要说“持续多久”，可以试试 l 开头的动词。",
@@ -2669,6 +2731,8 @@
   },
   {
     "id": "remind",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "生活记忆",
     "target": "remind",
     "hint": "“让人想起”可以用 r 开头的动词，后面接人和 of。",
@@ -2752,6 +2816,8 @@
   },
   {
     "id": "reach",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "城乡交通",
     "target": "reach",
     "hint": "想用一个动词说“到达”，可以从 r 开头的词想起。",
@@ -2841,6 +2907,8 @@
   },
   {
     "id": "grow",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "乡村农业",
     "target": "grow",
     "hint": "种花种菜可以用一个 g 开头的短动词。",
@@ -2920,6 +2988,8 @@
   },
   {
     "id": "by-hand",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "传统工艺",
     "target": "by hand",
     "hint": "要说明“用手工”，想想表示方式的介词，后面接身体部位。",
@@ -3000,6 +3070,8 @@
   },
   {
     "id": "bring",
+    "kind": "sentence",
+    "difficulty": 1,
     "topic": "节日饮食",
     "target": "bring",
     "hint": "说“带来”时，想一想 b 开头的动词。",
@@ -3084,6 +3156,8 @@
   },
   {
     "id": "take-place",
+    "kind": "sentence",
+    "difficulty": 2,
     "topic": "文化演出",
     "target": "take place",
     "hint": "描述活动“举行”，可以用 t 开头的两个词。",
@@ -3165,5 +3239,7042 @@
       }
     ],
     "category": "节日与文化"
+  },
+  {
+    "id": "on-time",
+    "target": "on time",
+    "topic": "准时出行",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "用 o 开头的介词加上“时间”，表达准点。",
+    "items": [
+      {
+        "zh": "我的公交车今天准时到了。",
+        "en": "My bus arrived on time today.",
+        "points": [
+          "公交车",
+          "今天准时到了"
+        ],
+        "alternatives": [
+          "My bus was on time today."
+        ],
+        "keywords": [
+          [
+            "bus",
+            "my bus"
+          ],
+          [
+            "arrived on time today",
+            "was on time today"
+          ]
+        ]
+      },
+      {
+        "zh": "这趟高铁每天准点发车。",
+        "en": "This high-speed train leaves on time every day.",
+        "points": [
+          "高铁",
+          "每天准点发车"
+        ],
+        "alternatives": [
+          "This bullet train departs on schedule every day."
+        ],
+        "keywords": [
+          [
+            "high-speed train",
+            "bullet train"
+          ],
+          [
+            "leaves on time every day",
+            "departs on schedule every day"
+          ]
+        ]
+      },
+      {
+        "zh": "请准时到，我们九点出发。",
+        "en": "Please be on time. We leave at nine.",
+        "points": [
+          "准时到",
+          "九点"
+        ],
+        "alternatives": [
+          "Please arrive on schedule. We set off at nine o'clock."
+        ],
+        "keywords": [
+          [
+            "be on time",
+            "arrive on schedule"
+          ],
+          [
+            "at nine",
+            "at nine o'clock"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "next-to",
+    "target": "next to",
+    "topic": "街区方位",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "距离很近、就在隔壁，用 n 开头的短语。",
+    "items": [
+      {
+        "zh": "邮局就在我家旁边。",
+        "en": "The post office is right next to my house.",
+        "points": [
+          "邮局",
+          "我家旁边"
+        ],
+        "alternatives": [
+          "The post office is right beside my home."
+        ],
+        "keywords": [
+          [
+            "the post office",
+            "post office"
+          ],
+          [
+            "right next to my house",
+            "right beside my home"
+          ]
+        ]
+      },
+      {
+        "zh": "镇上的诊所在社区食堂旁边。",
+        "en": "The town clinic is next to the community canteen.",
+        "points": [
+          "诊所",
+          "社区食堂旁边",
+          "镇上的设施"
+        ],
+        "alternatives": [
+          "The town's health clinic is beside the community cafeteria."
+        ],
+        "keywords": [
+          [
+            "clinic",
+            "health clinic"
+          ],
+          [
+            "next to the community canteen",
+            "beside the community cafeteria"
+          ],
+          [
+            "town clinic",
+            "town's health clinic"
+          ]
+        ]
+      },
+      {
+        "zh": "请把伞放在门边。",
+        "en": "Please put the umbrella next to the door.",
+        "points": [
+          "伞",
+          "门边"
+        ],
+        "alternatives": [
+          "Please leave the umbrella beside the door."
+        ],
+        "keywords": [
+          [
+            "the umbrella",
+            "your umbrella"
+          ],
+          [
+            "next to the door",
+            "beside the door"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "full-of",
+    "target": "full of",
+    "topic": "生活场景",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "用 f 开头的形容词说装满了什么。",
+    "items": [
+      {
+        "zh": "我的背包里装满了书。",
+        "en": "My backpack is full of books.",
+        "points": [
+          "背包",
+          "装满了书"
+        ],
+        "alternatives": [
+          "My bag is filled with books."
+        ],
+        "keywords": [
+          [
+            "backpack",
+            "bag"
+          ],
+          [
+            "full of books",
+            "filled with books"
+          ]
+        ]
+      },
+      {
+        "zh": "市场里到处都是当地的小吃。",
+        "en": "The market is full of local snacks.",
+        "points": [
+          "市场",
+          "市场里到处都是当地小吃"
+        ],
+        "alternatives": [
+          "The marketplace is filled with snacks from the area."
+        ],
+        "keywords": [
+          [
+            "market",
+            "marketplace"
+          ],
+          [
+            "full of local snacks",
+            "filled with snacks from the area"
+          ]
+        ]
+      },
+      {
+        "zh": "那个广场上挤满了游客。",
+        "en": "The square is full of tourists.",
+        "points": [
+          "广场",
+          "挤满了游客"
+        ],
+        "alternatives": [
+          "The plaza is packed with visitors."
+        ],
+        "keywords": [
+          [
+            "square",
+            "plaza"
+          ],
+          [
+            "full of tourists",
+            "packed with visitors"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "need-to",
+    "target": "need to",
+    "topic": "乘车准备",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "表示有必要做，用 n 开头的动词。",
+    "items": [
+      {
+        "zh": "我得带上学生证。",
+        "en": "I need to bring my student ID.",
+        "points": [
+          "得带上",
+          "学生证"
+        ],
+        "alternatives": [
+          "I have to take my student card with me."
+        ],
+        "keywords": [
+          [
+            "need to bring",
+            "have to take"
+          ],
+          [
+            "student id",
+            "student card"
+          ]
+        ]
+      },
+      {
+        "zh": "乘客需要在这里换车。",
+        "en": "Passengers need to change buses here.",
+        "points": [
+          "乘客",
+          "在这里换车"
+        ],
+        "alternatives": [
+          "Riders have to switch buses here."
+        ],
+        "keywords": [
+          [
+            "passengers",
+            "riders"
+          ],
+          [
+            "change buses here",
+            "switch buses here"
+          ]
+        ]
+      },
+      {
+        "zh": "你不用再买一张票。",
+        "en": "You don't need to buy another ticket.",
+        "points": [
+          "不用",
+          "买一张票"
+        ],
+        "alternatives": [
+          "You don't have to get another ticket."
+        ],
+        "keywords": [
+          [
+            "don't need to",
+            "don't have to"
+          ],
+          [
+            "buy another ticket",
+            "get another ticket"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "come-from",
+    "target": "come from",
+    "topic": "本地农产",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "想想“来”和表示来源的介词。",
+    "items": [
+      {
+        "zh": "这些鸡蛋来自我叔叔的农场。",
+        "en": "These eggs come from my uncle's farm.",
+        "points": [
+          "鸡蛋",
+          "来自我叔叔的农场"
+        ],
+        "alternatives": [
+          "These eggs are from my uncle's farm."
+        ],
+        "keywords": [
+          [
+            "eggs",
+            "farm eggs"
+          ],
+          [
+            "come from my uncle's farm",
+            "are from my uncle's farm"
+          ]
+        ]
+      },
+      {
+        "zh": "市场上大部分蔬菜都来自附近的村庄。",
+        "en": "Most vegetables at the market come from nearby villages.",
+        "points": [
+          "大部分蔬菜",
+          "来自附近的村庄"
+        ],
+        "alternatives": [
+          "Most of the vegetables in the market are from villages nearby."
+        ],
+        "keywords": [
+          [
+            "most vegetables",
+            "most of the vegetables"
+          ],
+          [
+            "come from nearby villages",
+            "are from villages nearby"
+          ]
+        ]
+      },
+      {
+        "zh": "这个名字来自一个古老的故事。",
+        "en": "The name comes from an old story.",
+        "points": [
+          "这个名字",
+          "一个古老的故事"
+        ],
+        "alternatives": [
+          "This name has its roots in an old tale."
+        ],
+        "keywords": [
+          [
+            "the name",
+            "this name"
+          ],
+          [
+            "an old story",
+            "an old tale"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "try-on",
+    "target": "try on",
+    "topic": "衣着习俗",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "“试穿”的动作是 t 开头，加一个表示穿在身上的介词。",
+    "items": [
+      {
+        "zh": "我能试穿这件蓝外套吗？",
+        "en": "Can I try on this blue coat?",
+        "points": [
+          "试穿",
+          "蓝外套"
+        ],
+        "alternatives": [
+          "Could I try this blue jacket on?"
+        ],
+        "keywords": [
+          [
+            "try on",
+            "try"
+          ],
+          [
+            "blue coat",
+            "blue jacket"
+          ]
+        ]
+      },
+      {
+        "zh": "游客可以在展馆里试穿传统服装。",
+        "en": "Visitors can try on traditional clothes in the exhibition hall.",
+        "points": [
+          "展馆",
+          "试穿传统服装"
+        ],
+        "alternatives": [
+          "In the exhibition space, visitors can try on traditional clothing."
+        ],
+        "keywords": [
+          [
+            "the exhibition hall",
+            "the exhibition space"
+          ],
+          [
+            "try on traditional clothes",
+            "try on traditional clothing"
+          ]
+        ]
+      },
+      {
+        "zh": "我想先试穿这双靴子。",
+        "en": "I'd like to try on these boots first.",
+        "points": [
+          "试穿",
+          "靴子",
+          "想先试"
+        ],
+        "alternatives": [
+          "I want to try this pair of boots on first."
+        ],
+        "keywords": [
+          [
+            "try on",
+            "try"
+          ],
+          [
+            "boots",
+            "pair of boots"
+          ],
+          [
+            "first",
+            "before deciding"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "listen-to",
+    "target": "listen to",
+    "topic": "音乐文化",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "表示有意识地听，用 l 开头的动词。",
+    "items": [
+      {
+        "zh": "我喜欢在做饭时听音乐。",
+        "en": "I like to listen to music while I cook.",
+        "points": [
+          "做饭时",
+          "听音乐"
+        ],
+        "alternatives": [
+          "I enjoy listening to music while cooking."
+        ],
+        "keywords": [
+          [
+            "while i cook",
+            "while cooking"
+          ],
+          [
+            "listen to music",
+            "listening to music"
+          ]
+        ]
+      },
+      {
+        "zh": "游客可以坐在院子里听民歌。",
+        "en": "Visitors can sit in the courtyard and listen to folk songs.",
+        "points": [
+          "院子里",
+          "听民歌"
+        ],
+        "alternatives": [
+          "Tourists can sit in the yard and listen to folk music."
+        ],
+        "keywords": [
+          [
+            "the courtyard",
+            "the yard"
+          ],
+          [
+            "listen to folk songs",
+            "listen to folk music"
+          ]
+        ]
+      },
+      {
+        "zh": "请仔细听站台广播。",
+        "en": "Please listen carefully to the platform announcement.",
+        "points": [
+          "仔细听",
+          "站台广播"
+        ],
+        "alternatives": [
+          "Please listen closely to the announcement on the platform."
+        ],
+        "keywords": [
+          [
+            "listen carefully",
+            "listen closely"
+          ],
+          [
+            "the platform announcement",
+            "the announcement on the platform"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "line-up",
+    "target": "line up",
+    "topic": "公共秩序",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "表示排队，可以用 l 开头的两个词。",
+    "items": [
+      {
+        "zh": "我们在食堂门外排队。",
+        "en": "We line up outside the canteen.",
+        "points": [
+          "食堂门外",
+          "排队"
+        ],
+        "alternatives": [
+          "We queue outside the cafeteria."
+        ],
+        "keywords": [
+          [
+            "outside the canteen",
+            "outside the cafeteria"
+          ],
+          [
+            "line up",
+            "queue"
+          ]
+        ]
+      },
+      {
+        "zh": "节日期间，参观者在博物馆入口排队。",
+        "en": "During the festival, visitors line up at the museum entrance.",
+        "points": [
+          "博物馆入口",
+          "排队",
+          "节日期间"
+        ],
+        "alternatives": [
+          "During the festival, visitors queue at the entrance to the museum."
+        ],
+        "keywords": [
+          [
+            "at the museum entrance",
+            "at the entrance to the museum"
+          ],
+          [
+            "line up",
+            "queue"
+          ],
+          [
+            "during the festival",
+            "at the festival"
+          ]
+        ]
+      },
+      {
+        "zh": "请在蓝线后面排队。",
+        "en": "Please line up behind the blue line.",
+        "points": [
+          "蓝线后面",
+          "排队"
+        ],
+        "alternatives": [
+          "Please queue behind the blue line."
+        ],
+        "keywords": [
+          [
+            "behind the blue line",
+            "on this side of the blue line"
+          ],
+          [
+            "line up",
+            "queue"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "walk-across",
+    "target": "walk across",
+    "topic": "桥梁建筑",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "要从一边走到另一边，可在 walk 后加 a 开头的词。",
+    "items": [
+      {
+        "zh": "我每天走过那座桥去上课。",
+        "en": "I walk across the bridge to get to class every day.",
+        "points": [
+          "走过那座桥",
+          "去上课",
+          "每天"
+        ],
+        "alternatives": [
+          "Every day I cross the bridge on foot on my way to class."
+        ],
+        "keywords": [
+          [
+            "walk across the bridge",
+            "cross the bridge on foot"
+          ],
+          [
+            "to get to class",
+            "on my way to class"
+          ],
+          [
+            "every day",
+            "each day"
+          ]
+        ]
+      },
+      {
+        "zh": "游客可以步行穿过老城区的广场。",
+        "en": "Visitors can walk across the square in the old town.",
+        "points": [
+          "步行穿过",
+          "老城区的广场"
+        ],
+        "alternatives": [
+          "Tourists can cross the old town square on foot."
+        ],
+        "keywords": [
+          [
+            "walk across",
+            "cross"
+          ],
+          [
+            "the square in the old town",
+            "the old town square"
+          ]
+        ]
+      },
+      {
+        "zh": "我们走过马路去买水果。",
+        "en": "We walked across the street to buy fruit.",
+        "points": [
+          "走过马路",
+          "去买水果"
+        ],
+        "alternatives": [
+          "We crossed the road on foot to get some fruit."
+        ],
+        "keywords": [
+          [
+            "walked across the street",
+            "crossed the road on foot"
+          ],
+          [
+            "to buy fruit",
+            "to get some fruit"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "less-than",
+    "target": "less than",
+    "topic": "行程时间",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "数量不到某个数时，用 l 开头的比较说法。",
+    "items": [
+      {
+        "zh": "我不到十分钟就做好了早餐。",
+        "en": "I made breakfast in less than ten minutes.",
+        "points": [
+          "不到十分钟",
+          "做好了早餐"
+        ],
+        "alternatives": [
+          "I got breakfast ready in under ten minutes."
+        ],
+        "keywords": [
+          [
+            "less than ten minutes",
+            "under ten minutes"
+          ],
+          [
+            "made breakfast",
+            "got breakfast ready"
+          ]
+        ]
+      },
+      {
+        "zh": "从这个村子到县城坐车要不到一小时。",
+        "en": "The drive from this village to the county town takes less than an hour.",
+        "points": [
+          "到县城",
+          "不到一小时",
+          "从这个村子坐车"
+        ],
+        "alternatives": [
+          "From this village you can drive to the county town in under an hour."
+        ],
+        "keywords": [
+          [
+            "to the county town",
+            "to the county seat"
+          ],
+          [
+            "less than an hour",
+            "under an hour"
+          ],
+          [
+            "drive from this village",
+            "from this village you can drive"
+          ]
+        ]
+      },
+      {
+        "zh": "这本二手书花了我不到二十元。",
+        "en": "This used book cost me less than twenty yuan.",
+        "points": [
+          "买二手书",
+          "不到二十元"
+        ],
+        "alternatives": [
+          "I paid under twenty yuan for this secondhand book."
+        ],
+        "keywords": [
+          [
+            "used book",
+            "secondhand book"
+          ],
+          [
+            "less than twenty yuan",
+            "under twenty yuan"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wait-for",
+    "target": "wait for",
+    "topic": "公共出行",
+    "kind": "sentence",
+    "difficulty": 1,
+    "hint": "等人或等车时，动词 w 开头，后面要加介词。",
+    "items": [
+      {
+        "zh": "请在校门口等我。",
+        "en": "Please wait for me at the school gate.",
+        "points": [
+          "校门口",
+          "等我"
+        ],
+        "alternatives": [
+          "Please wait for me by the school entrance."
+        ],
+        "keywords": [
+          [
+            "at the school gate",
+            "by the school entrance"
+          ],
+          [
+            "wait for me",
+            "wait until I get there"
+          ]
+        ]
+      },
+      {
+        "zh": "乘客可以在站内等下一班车。",
+        "en": "Passengers can wait for the next bus inside the station.",
+        "points": [
+          "站内",
+          "等下一班车"
+        ],
+        "alternatives": [
+          "Riders can wait for the following bus in the station."
+        ],
+        "keywords": [
+          [
+            "inside the station",
+            "in the station"
+          ],
+          [
+            "wait for the next bus",
+            "wait for the following bus"
+          ]
+        ]
+      },
+      {
+        "zh": "我们在桥边等导游。",
+        "en": "We waited for the guide beside the bridge.",
+        "points": [
+          "桥边",
+          "等导游"
+        ],
+        "alternatives": [
+          "We waited for our guide by the bridge."
+        ],
+        "keywords": [
+          [
+            "beside the bridge",
+            "by the bridge"
+          ],
+          [
+            "waited for the guide",
+            "waited for our guide"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-able-to",
+    "target": "be able to",
+    "topic": "生活便利",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "表示有能力做到，可试 a 开头的形容词。",
+    "items": [
+      {
+        "zh": "练了一个月，我现在能独自游到对岸再游回来。",
+        "en": "After a month of practice, I'm now able to swim there and back on my own.",
+        "points": [
+          "能",
+          "独自游到对岸再游回来",
+          "练了一个月"
+        ],
+        "alternatives": [
+          "After a month of practice, I can now swim to the other side and back without help."
+        ],
+        "keywords": [
+          [
+            "able to",
+            "can now"
+          ],
+          [
+            "swim there and back on my own",
+            "swim to the other side and back without help"
+          ],
+          [
+            "after a month of practice",
+            "after practicing for a month"
+          ]
+        ]
+      },
+      {
+        "zh": "修好新路后，村民就能更快地到达医院。",
+        "en": "Once the new road is finished, villagers will be able to reach the hospital sooner.",
+        "points": [
+          "村民",
+          "能更快地到达医院",
+          "新路修好后"
+        ],
+        "alternatives": [
+          "When the new road is ready, local residents will be able to get to the hospital faster."
+        ],
+        "keywords": [
+          [
+            "villagers",
+            "local residents"
+          ],
+          [
+            "be able to reach the hospital sooner",
+            "be able to get to the hospital faster"
+          ],
+          [
+            "once the new road is finished",
+            "when the new road is ready"
+          ]
+        ]
+      },
+      {
+        "zh": "有了这张地图，我能找到最近的出口。",
+        "en": "With this map, I am able to find the nearest exit.",
+        "points": [
+          "能找到",
+          "最近的出口",
+          "借助这张地图"
+        ],
+        "alternatives": [
+          "This map means I can find the closest exit."
+        ],
+        "keywords": [
+          [
+            "am able to find",
+            "can find"
+          ],
+          [
+            "the nearest exit",
+            "the closest exit"
+          ],
+          [
+            "with this map",
+            "this map means"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-suitable",
+    "target": "be suitable for",
+    "topic": "民居建筑",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "合适用 s 开头的形容词，接表示对象的介词。",
+    "items": [
+      {
+        "zh": "这个安静的房间很适合学习。",
+        "en": "This quiet room is suitable for studying.",
+        "points": [
+          "安静的房间",
+          "适合学习"
+        ],
+        "alternatives": [
+          "This peaceful room is a good place to study."
+        ],
+        "keywords": [
+          [
+            "quiet room",
+            "peaceful room"
+          ],
+          [
+            "suitable for studying",
+            "a good place to study"
+          ]
+        ]
+      },
+      {
+        "zh": "围着院子建的房子很适合大家庭。",
+        "en": "These houses built around a courtyard are suitable for large families.",
+        "points": [
+          "房子",
+          "适合大家庭",
+          "围绕院子而建"
+        ],
+        "alternatives": [
+          "These courtyard homes are well suited to big families."
+        ],
+        "keywords": [
+          [
+            "houses",
+            "homes"
+          ],
+          [
+            "suitable for large families",
+            "well suited to big families"
+          ],
+          [
+            "built around a courtyard",
+            "courtyard homes"
+          ]
+        ]
+      },
+      {
+        "zh": "这条平坦的小路很适合初学者。",
+        "en": "This flat trail is suitable for beginners.",
+        "points": [
+          "平坦的小路",
+          "适合初学者"
+        ],
+        "alternatives": [
+          "This level path is a good choice for beginners."
+        ],
+        "keywords": [
+          [
+            "flat trail",
+            "level path"
+          ],
+          [
+            "suitable for beginners",
+            "a good choice for beginners"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "allow",
+    "target": "allow",
+    "topic": "设施开放",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“允许某人做”用 a 开头的动词。",
+    "items": [
+      {
+        "zh": "这个应用允许我离线看地图。",
+        "en": "The app allows me to view maps offline.",
+        "points": [
+          "允许我",
+          "离线看地图"
+        ],
+        "alternatives": [
+          "This app lets me look at maps without internet access."
+        ],
+        "keywords": [
+          [
+            "allows me",
+            "lets me"
+          ],
+          [
+            "view maps offline",
+            "look at maps without internet access"
+          ]
+        ]
+      },
+      {
+        "zh": "电子票让游客不用排队就能入馆。",
+        "en": "Digital tickets allow visitors to enter the museum without queuing.",
+        "points": [
+          "让游客",
+          "不用排队就能入馆",
+          "借助电子票"
+        ],
+        "alternatives": [
+          "Electronic tickets let visitors get into the museum without waiting in line."
+        ],
+        "keywords": [
+          [
+            "allow visitors",
+            "let visitors"
+          ],
+          [
+            "enter the museum without queuing",
+            "get into the museum without waiting in line"
+          ],
+          [
+            "digital tickets",
+            "electronic tickets"
+          ]
+        ]
+      },
+      {
+        "zh": "新窗户让更多阳光照进教室。",
+        "en": "The new windows allow more sunlight into the classroom.",
+        "points": [
+          "让更多阳光",
+          "照进教室",
+          "新换的窗户"
+        ],
+        "alternatives": [
+          "The new windows let more light into our classroom."
+        ],
+        "keywords": [
+          [
+            "allow more sunlight",
+            "let more light"
+          ],
+          [
+            "into the classroom",
+            "into our classroom"
+          ],
+          [
+            "the new windows",
+            "new windows"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "have-in-common",
+    "target": "have something in common",
+    "topic": "文化交流",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "说共同点，可以用 c 开头的形容词。",
+    "items": [
+      {
+        "zh": "我和新室友有很多共同点。",
+        "en": "My new roommate and I have a lot in common.",
+        "points": [
+          "新室友",
+          "很多共同点"
+        ],
+        "alternatives": [
+          "There are plenty of similarities between me and my new flatmate."
+        ],
+        "keywords": [
+          [
+            "new roommate",
+            "new flatmate"
+          ],
+          [
+            "a lot in common",
+            "plenty of similarities"
+          ]
+        ]
+      },
+      {
+        "zh": "两地的节日习俗有一些共同之处。",
+        "en": "The festival customs of the two places have something in common.",
+        "points": [
+          "节日习俗",
+          "一些共同之处"
+        ],
+        "alternatives": [
+          "There are some similarities between the festival traditions of the two places."
+        ],
+        "keywords": [
+          [
+            "festival customs",
+            "festival traditions"
+          ],
+          [
+            "something in common",
+            "some similarities"
+          ]
+        ]
+      },
+      {
+        "zh": "这两种地方戏有什么共同之处？",
+        "en": "What do these two forms of local opera have in common?",
+        "points": [
+          "地方戏",
+          "共同之处"
+        ],
+        "alternatives": [
+          "What similarities are there between these two kinds of regional opera?"
+        ],
+        "keywords": [
+          [
+            "local opera",
+            "regional opera"
+          ],
+          [
+            "have in common",
+            "similarities"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "take-up",
+    "target": "take up",
+    "topic": "空间利用",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "说“占用”空间或时间，用 t 开头的短语。",
+    "items": [
+      {
+        "zh": "那张旧桌子占了太多地方。",
+        "en": "That old desk takes up too much space.",
+        "points": [
+          "旧桌子",
+          "占了太多地方"
+        ],
+        "alternatives": [
+          "That old table uses too much room."
+        ],
+        "keywords": [
+          [
+            "old desk",
+            "old table"
+          ],
+          [
+            "takes up too much space",
+            "uses too much room"
+          ]
+        ]
+      },
+      {
+        "zh": "地下车库节省了地面空间，因为车位不再占用街道。",
+        "en": "Underground garages save space above ground because parking spaces no longer take up street space.",
+        "points": [
+          "节省了地面空间",
+          "车位不再占用街道",
+          "采用地下车库"
+        ],
+        "alternatives": [
+          "Underground garages free up space at ground level because parking spots no longer use space on the street."
+        ],
+        "keywords": [
+          [
+            "save space above ground",
+            "free up space at ground level"
+          ],
+          [
+            "no longer take up street space",
+            "no longer use space on the street"
+          ],
+          [
+            "underground garages",
+            "underground parking"
+          ]
+        ]
+      },
+      {
+        "zh": "通勤每天占我两个小时。",
+        "en": "My commute takes up two hours of my day.",
+        "points": [
+          "通勤",
+          "占我两个小时",
+          "每日耗时"
+        ],
+        "alternatives": [
+          "I spend two hours commuting every day."
+        ],
+        "keywords": [
+          [
+            "commute",
+            "commuting"
+          ],
+          [
+            "takes up two hours",
+            "two hours"
+          ],
+          [
+            "of my day",
+            "every day"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "keep-track",
+    "target": "keep track of",
+    "topic": "数字服务",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "想想“追踪”，用 k 开头的动词短语。",
+    "items": [
+      {
+        "zh": "我用小本子记录日常开支。",
+        "en": "I use a small notebook to keep track of my daily spending.",
+        "points": [
+          "小本子",
+          "记录日常开支"
+        ],
+        "alternatives": [
+          "I record my everyday expenses in a little notebook."
+        ],
+        "keywords": [
+          [
+            "a small notebook",
+            "a little notebook"
+          ],
+          [
+            "keep track of my daily spending",
+            "record my everyday expenses"
+          ]
+        ]
+      },
+      {
+        "zh": "数字系统帮助图书馆跟踪借出的书。",
+        "en": "The digital system helps the library keep track of books on loan.",
+        "points": [
+          "图书馆",
+          "跟踪借出的书",
+          "通过数字系统"
+        ],
+        "alternatives": [
+          "With the digital system, librarians can track books people have borrowed."
+        ],
+        "keywords": [
+          [
+            "the library",
+            "librarians"
+          ],
+          [
+            "keep track of books on loan",
+            "track books people have borrowed"
+          ],
+          [
+            "the digital system",
+            "a digital system"
+          ]
+        ]
+      },
+      {
+        "zh": "请记录每批种子的播种日期。",
+        "en": "Please keep track of the planting date for each batch of seeds.",
+        "points": [
+          "记录",
+          "播种日期",
+          "每批种子"
+        ],
+        "alternatives": [
+          "Please record the date when you plant each batch of seeds."
+        ],
+        "keywords": [
+          [
+            "keep track of",
+            "record"
+          ],
+          [
+            "planting date",
+            "date when you plant"
+          ],
+          [
+            "each batch of seeds",
+            "every batch of seeds"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "double",
+    "target": "double",
+    "topic": "数量变化",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "数量变成原来的两倍，可以用一个 d 开头的动词。",
+    "items": [
+      {
+        "zh": "报名人数在一天内翻了一番。",
+        "en": "The number of people who signed up doubled in one day.",
+        "points": [
+          "报名人数",
+          "翻了一番",
+          "一天之内"
+        ],
+        "alternatives": [
+          "In a single day, registration numbers rose to twice their previous level."
+        ],
+        "keywords": [
+          [
+            "number of people who signed up",
+            "registration numbers"
+          ],
+          [
+            "doubled",
+            "rose to twice their previous level"
+          ],
+          [
+            "in one day",
+            "in a single day"
+          ]
+        ]
+      },
+      {
+        "zh": "新车厢投入使用后，座位数增加了一倍。",
+        "en": "The number of seats doubled after the new carriages went into service.",
+        "points": [
+          "座位数",
+          "增加了一倍",
+          "新车厢投入使用后"
+        ],
+        "alternatives": [
+          "Once the new train cars entered service, there were twice as many seats."
+        ],
+        "keywords": [
+          [
+            "number of seats",
+            "seats"
+          ],
+          [
+            "doubled",
+            "twice as many"
+          ],
+          [
+            "after the new carriages went into service",
+            "once the new train cars entered service"
+          ]
+        ]
+      },
+      {
+        "zh": "如果把食谱的用量加倍，就能做出十二个面包卷。",
+        "en": "If you double the ingredients, you'll get twelve rolls.",
+        "points": [
+          "把食谱的用量加倍",
+          "十二个面包卷"
+        ],
+        "alternatives": [
+          "Use twice the amount of each ingredient to make a dozen bread rolls."
+        ],
+        "keywords": [
+          [
+            "double the ingredients",
+            "twice the amount of each ingredient"
+          ],
+          [
+            "twelve rolls",
+            "a dozen bread rolls"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bring-back",
+    "target": "bring back",
+    "topic": "地方记忆",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "恢复或让事物重现，用 b 开头的短语。",
+    "items": [
+      {
+        "zh": "我们想恢复每周五的电影之夜。",
+        "en": "We want to bring back our Friday movie nights.",
+        "points": [
+          "恢复",
+          "电影之夜",
+          "每周五"
+        ],
+        "alternatives": [
+          "We'd like to restart our Friday film nights."
+        ],
+        "keywords": [
+          [
+            "bring back",
+            "restart"
+          ],
+          [
+            "movie nights",
+            "film nights"
+          ],
+          [
+            "friday movie nights",
+            "friday film nights"
+          ]
+        ]
+      },
+      {
+        "zh": "社区想通过老照片唤起人们对这条街的记忆。",
+        "en": "The community wants old photos to bring back people's memories of this street.",
+        "points": [
+          "唤起",
+          "这条街的记忆",
+          "用老照片"
+        ],
+        "alternatives": [
+          "The neighborhood hopes old pictures will revive residents' memories of the street."
+        ],
+        "keywords": [
+          [
+            "bring back",
+            "revive"
+          ],
+          [
+            "memories of this street",
+            "memories of the street"
+          ],
+          [
+            "old photos",
+            "old pictures"
+          ]
+        ]
+      },
+      {
+        "zh": "这个食堂决定重新供应早餐粥。",
+        "en": "The canteen decided to bring back porridge for breakfast.",
+        "points": [
+          "重新供应",
+          "早餐粥"
+        ],
+        "alternatives": [
+          "The cafeteria decided to serve breakfast porridge again."
+        ],
+        "keywords": [
+          [
+            "bring back",
+            "serve"
+          ],
+          [
+            "porridge for breakfast",
+            "breakfast porridge"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "pay-attention",
+    "target": "pay attention to",
+    "topic": "食品营养",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“留意”的名词以 a 开头，前面常配 p 开头的动词。",
+    "items": [
+      {
+        "zh": "我买饮料前会留意含糖量。",
+        "en": "I pay attention to the sugar content before buying a drink.",
+        "points": [
+          "留意",
+          "含糖量",
+          "购买饮料前"
+        ],
+        "alternatives": [
+          "Before buying a drink, I check how much sugar it contains."
+        ],
+        "keywords": [
+          [
+            "pay attention to",
+            "check"
+          ],
+          [
+            "sugar content",
+            "how much sugar it contains"
+          ],
+          [
+            "before buying a drink",
+            "before getting a drink"
+          ]
+        ]
+      },
+      {
+        "zh": "选购农产品时，人们也关注食品安全。",
+        "en": "When buying farm produce, people also pay attention to food safety.",
+        "points": [
+          "关注",
+          "食品安全",
+          "选购农产品时"
+        ],
+        "alternatives": [
+          "People also consider whether the food is safe when they buy farm products."
+        ],
+        "keywords": [
+          [
+            "pay attention to",
+            "consider"
+          ],
+          [
+            "food safety",
+            "whether the food is safe"
+          ],
+          [
+            "when buying farm produce",
+            "when they buy farm products"
+          ]
+        ]
+      },
+      {
+        "zh": "骑车时要留意路上的行人。",
+        "en": "When cycling, pay attention to pedestrians on the road.",
+        "points": [
+          "留意",
+          "路上的行人",
+          "骑车时"
+        ],
+        "alternatives": [
+          "As you ride, watch out for people walking in the street."
+        ],
+        "keywords": [
+          [
+            "pay attention to",
+            "watch out for"
+          ],
+          [
+            "pedestrians on the road",
+            "people walking in the street"
+          ],
+          [
+            "when cycling",
+            "as you ride"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-close-to",
+    "target": "be close to",
+    "topic": "便利生活",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "表示靠得近，可用 c 开头的形容词。",
+    "items": [
+      {
+        "zh": "我想租一间离地铁站近的房子。",
+        "en": "I want to rent a place close to a subway station.",
+        "points": [
+          "离地铁站近",
+          "房子",
+          "希望租住"
+        ],
+        "alternatives": [
+          "I'd like to rent a home near a metro station."
+        ],
+        "keywords": [
+          [
+            "close to a subway station",
+            "near a metro station"
+          ],
+          [
+            "a place",
+            "a home"
+          ],
+          [
+            "want to rent",
+            "like to rent"
+          ]
+        ]
+      },
+      {
+        "zh": "把诊所设在居民家附近，看病就会方便些。",
+        "en": "Putting a clinic close to residents' homes makes it easier to see a doctor.",
+        "points": [
+          "诊所",
+          "居民家附近",
+          "看病更容易"
+        ],
+        "alternatives": [
+          "It is easier to see a doctor when the clinic is near people's homes."
+        ],
+        "keywords": [
+          [
+            "a clinic",
+            "the clinic"
+          ],
+          [
+            "close to residents' homes",
+            "near people's homes"
+          ],
+          [
+            "easier to see a doctor",
+            "easier to visit the doctor"
+          ]
+        ]
+      },
+      {
+        "zh": "新展厅靠近无障碍入口。",
+        "en": "The new exhibition hall is close to the accessible entrance.",
+        "points": [
+          "靠近",
+          "无障碍入口"
+        ],
+        "alternatives": [
+          "The new gallery is near the step-free entrance."
+        ],
+        "keywords": [
+          [
+            "close to",
+            "near"
+          ],
+          [
+            "the accessible entrance",
+            "the step-free entrance"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "run-out",
+    "target": "run out of",
+    "topic": "资源使用",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "用 r 开头的动词短语说“某物用完了”。",
+    "items": [
+      {
+        "zh": "我没纸了，可以借一张吗？",
+        "en": "I've run out of paper. Could I borrow a sheet?",
+        "points": [
+          "没纸了",
+          "借一张"
+        ],
+        "alternatives": [
+          "I have no paper left. Could you lend me a sheet?"
+        ],
+        "keywords": [
+          [
+            "run out of paper",
+            "have no paper left"
+          ],
+          [
+            "borrow a sheet",
+            "lend me a sheet"
+          ]
+        ]
+      },
+      {
+        "zh": "储水池快没水时，村里会收到提醒。",
+        "en": "When the tank is nearly out of water, the village gets an alert.",
+        "points": [
+          "水快用光时",
+          "村里会收到提醒",
+          "储水池"
+        ],
+        "alternatives": [
+          "The village is notified when the tank is nearly empty."
+        ],
+        "keywords": [
+          [
+            "nearly out of water",
+            "is nearly empty"
+          ],
+          [
+            "the village gets an alert",
+            "the village is notified"
+          ],
+          [
+            "the tank",
+            "water tank"
+          ]
+        ]
+      },
+      {
+        "zh": "演出前我们把零钱用光了，只好用手机付款。",
+        "en": "Before the show, we ran out of change and had to pay by phone.",
+        "points": [
+          "把零钱用光了",
+          "用手机付款",
+          "演出前"
+        ],
+        "alternatives": [
+          "We had no change left before the performance, so we had to pay with our phones."
+        ],
+        "keywords": [
+          [
+            "ran out of change",
+            "had no change left"
+          ],
+          [
+            "pay by phone",
+            "pay with our phones"
+          ],
+          [
+            "before the show",
+            "before the performance"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-surrounded",
+    "target": "be surrounded by",
+    "topic": "自然地理",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "从四面围着，用 s 开头的过去分词。",
+    "items": [
+      {
+        "zh": "我们宿舍四周都是树。",
+        "en": "Our dorm is surrounded by trees.",
+        "points": [
+          "宿舍",
+          "树",
+          "被围绕"
+        ],
+        "alternatives": [
+          "There are trees all around our dormitory."
+        ],
+        "keywords": [
+          [
+            "dorm",
+            "dormitory"
+          ],
+          [
+            "trees",
+            "woodland"
+          ],
+          [
+            "surrounded by",
+            "all around"
+          ]
+        ]
+      },
+      {
+        "zh": "这座村庄三面环绕着群山。",
+        "en": "The village is surrounded by mountains on three sides.",
+        "points": [
+          "村庄",
+          "群山",
+          "三面环绕"
+        ],
+        "alternatives": [
+          "Mountains border the village on three sides."
+        ],
+        "keywords": [
+          [
+            "village",
+            "settlement"
+          ],
+          [
+            "mountains",
+            "peaks"
+          ],
+          [
+            "on three sides",
+            "on three of its sides"
+          ]
+        ]
+      },
+      {
+        "zh": "在地图上，这片湿地被农田包围着。",
+        "en": "On the map, this wetland is surrounded by farmland.",
+        "points": [
+          "地图",
+          "湿地",
+          "湿地周围是农田"
+        ],
+        "alternatives": [
+          "The map shows fields all around this wetland."
+        ],
+        "keywords": [
+          [
+            "map",
+            "chart"
+          ],
+          [
+            "wetland",
+            "marsh"
+          ],
+          [
+            "surrounded by farmland",
+            "fields all around"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "play-a-role",
+    "target": "play a role in",
+    "topic": "文化传承",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "把“作用”想成一个 r 开头的名词。",
+    "items": [
+      {
+        "zh": "睡眠对我的学习起着重要作用。",
+        "en": "Sleep plays an important role in my learning.",
+        "points": [
+          "学习",
+          "重要作用",
+          "睡眠的作用"
+        ],
+        "alternatives": [
+          "Sleep is important for my studies."
+        ],
+        "keywords": [
+          [
+            "learning",
+            "studies"
+          ],
+          [
+            "an important role",
+            "important"
+          ],
+          [
+            "sleep plays",
+            "sleep is important"
+          ]
+        ]
+      },
+      {
+        "zh": "家庭在传承方言方面发挥着重要作用。",
+        "en": "Families play an important role in passing on local dialects.",
+        "points": [
+          "家庭",
+          "发挥着重要作用",
+          "传承方言"
+        ],
+        "alternatives": [
+          "Households are important in keeping dialects alive."
+        ],
+        "keywords": [
+          [
+            "families",
+            "households"
+          ],
+          [
+            "play an important role",
+            "are important"
+          ],
+          [
+            "passing on local dialects",
+            "keeping dialects alive"
+          ]
+        ]
+      },
+      {
+        "zh": "志愿者在筹备演出时发挥了重要作用。",
+        "en": "Volunteers played an important role in preparing for the performance.",
+        "points": [
+          "志愿者",
+          "发挥了重要作用",
+          "筹备演出"
+        ],
+        "alternatives": [
+          "Volunteer helpers played a big part in getting the show ready."
+        ],
+        "keywords": [
+          [
+            "volunteers",
+            "volunteer helpers"
+          ],
+          [
+            "played an important role",
+            "played a big part"
+          ],
+          [
+            "preparing for the performance",
+            "getting the show ready"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-based",
+    "target": "be based on",
+    "topic": "民俗历法",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“以什么为基础”可以用 b 开头的过去分词。",
+    "items": [
+      {
+        "zh": "我的预算是按上个月的开销定的。",
+        "en": "My budget is based on last month's spending.",
+        "points": [
+          "预算",
+          "上个月的开销"
+        ],
+        "alternatives": [
+          "I worked out my budget using my expenses from last month."
+        ],
+        "keywords": [
+          [
+            "budget",
+            "spending plan"
+          ],
+          [
+            "last month's spending",
+            "my expenses from last month"
+          ]
+        ]
+      },
+      {
+        "zh": "一些传统节日的日期是根据农历确定的。",
+        "en": "The dates of some traditional festivals are based on the lunar calendar.",
+        "points": [
+          "传统节日",
+          "农历",
+          "节日日期依据历法"
+        ],
+        "alternatives": [
+          "Some traditional celebrations are scheduled according to the lunar calendar."
+        ],
+        "keywords": [
+          [
+            "traditional festivals",
+            "traditional celebrations"
+          ],
+          [
+            "the lunar calendar",
+            "traditional Chinese calendar"
+          ],
+          [
+            "dates of some",
+            "scheduled according to"
+          ]
+        ]
+      },
+      {
+        "zh": "这份报告以对居民的访谈为依据。",
+        "en": "The report is based on interviews with residents.",
+        "points": [
+          "报告",
+          "对居民的访谈"
+        ],
+        "alternatives": [
+          "Interviews with local residents form the basis of this report."
+        ],
+        "keywords": [
+          [
+            "report",
+            "written report"
+          ],
+          [
+            "interviews with residents",
+            "interviews with local residents"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "more-likely",
+    "target": "more likely to",
+    "topic": "行为选择",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“可能性更大”的形容词以 l 开头。",
+    "items": [
+      {
+        "zh": "有提醒时，我更容易记得带钥匙。",
+        "en": "With a reminder, I'm more likely to remember my keys.",
+        "points": [
+          "更容易",
+          "记得带钥匙",
+          "有提醒时"
+        ],
+        "alternatives": [
+          "A reminder makes it more likely that I'll remember to bring my keys."
+        ],
+        "keywords": [
+          [
+            "more likely to",
+            "makes it more likely"
+          ],
+          [
+            "remember my keys",
+            "remember to bring my keys"
+          ],
+          [
+            "with a reminder",
+            "a reminder makes"
+          ]
+        ]
+      },
+      {
+        "zh": "有自行车道的地方，居民更可能骑车上班。",
+        "en": "Where there are bike lanes, residents are more likely to cycle to work.",
+        "points": [
+          "有自行车道",
+          "居民更可能",
+          "骑车上班"
+        ],
+        "alternatives": [
+          "Bike lanes make it more likely that people in the area will ride to work."
+        ],
+        "keywords": [
+          [
+            "where there are bike lanes",
+            "bike lanes make"
+          ],
+          [
+            "residents are more likely",
+            "more likely that people in the area"
+          ],
+          [
+            "cycle to work",
+            "ride to work"
+          ]
+        ]
+      },
+      {
+        "zh": "包裹有清楚的地址就更可能按时送到。",
+        "en": "A parcel with a clear address is more likely to arrive on time.",
+        "points": [
+          "包裹",
+          "更可能按时送到",
+          "地址清楚"
+        ],
+        "alternatives": [
+          "A clear address improves the chance that a package will arrive on schedule."
+        ],
+        "keywords": [
+          [
+            "parcel",
+            "package"
+          ],
+          [
+            "more likely to arrive on time",
+            "will arrive on schedule"
+          ],
+          [
+            "clear address",
+            "address is clear"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "be-different",
+    "target": "differ from",
+    "topic": "地区差异",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“与……不同”可以用一个 d 开头的动词加 from。",
+    "items": [
+      {
+        "zh": "我的作息和室友的作息不一样。",
+        "en": "My daily routine differs from my roommate's.",
+        "points": [
+          "作息",
+          "与室友作息不同"
+        ],
+        "alternatives": [
+          "My schedule is different from my flatmate's."
+        ],
+        "keywords": [
+          [
+            "daily routine",
+            "schedule"
+          ],
+          [
+            "differs from my roommate's",
+            "different from my flatmate's"
+          ]
+        ]
+      },
+      {
+        "zh": "北方的面食在做法上和南方的面食不同。",
+        "en": "Northern noodle dishes differ from southern ones in how they're made.",
+        "points": [
+          "北方的面食",
+          "南方的面食",
+          "做法上不同"
+        ],
+        "alternatives": [
+          "Noodle dishes in the north are made differently from those in the south."
+        ],
+        "keywords": [
+          [
+            "northern noodle dishes",
+            "noodle dishes in the north"
+          ],
+          [
+            "southern ones",
+            "those in the south"
+          ],
+          [
+            "differ from",
+            "made differently"
+          ]
+        ]
+      },
+      {
+        "zh": "这张新地图和旧地图有两处不同。",
+        "en": "This new map differs from the old one in two places.",
+        "points": [
+          "新地图",
+          "旧地图",
+          "两处差别"
+        ],
+        "alternatives": [
+          "There are two differences between this new map and the old map."
+        ],
+        "keywords": [
+          [
+            "new map",
+            "updated map"
+          ],
+          [
+            "the old one",
+            "the old map"
+          ],
+          [
+            "in two places",
+            "two differences"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "replace",
+    "target": "replace",
+    "topic": "物品更新",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "用 r 开头的动词说“取代旧的”。",
+    "items": [
+      {
+        "zh": "我用保温杯换掉了一次性杯子。",
+        "en": "I replaced my disposable cup with a travel mug.",
+        "points": [
+          "保温杯",
+          "一次性杯子"
+        ],
+        "alternatives": [
+          "I switched from a single-use cup to an insulated mug."
+        ],
+        "keywords": [
+          [
+            "a travel mug",
+            "an insulated mug"
+          ],
+          [
+            "disposable cup",
+            "a single-use cup"
+          ]
+        ]
+      },
+      {
+        "zh": "部分线路用电动巴士替换了柴油车。",
+        "en": "Some routes have replaced diesel buses with electric buses.",
+        "points": [
+          "电动巴士",
+          "柴油车",
+          "部分线路"
+        ],
+        "alternatives": [
+          "On some routes, battery-powered buses have taken the place of diesel vehicles."
+        ],
+        "keywords": [
+          [
+            "electric buses",
+            "battery-powered buses"
+          ],
+          [
+            "diesel buses",
+            "diesel vehicles"
+          ],
+          [
+            "some routes",
+            "on some routes"
+          ]
+        ]
+      },
+      {
+        "zh": "我们只需换损坏的零件，不用换整台机器。",
+        "en": "We only need to replace the damaged part, not the whole machine.",
+        "points": [
+          "只需更换损坏的零件",
+          "不必替换整台机器"
+        ],
+        "alternatives": [
+          "Only the broken component needs replacing, rather than the entire machine."
+        ],
+        "keywords": [
+          [
+            "the damaged part",
+            "the broken component"
+          ],
+          [
+            "the whole machine",
+            "the entire machine"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "attract",
+    "target": "attract",
+    "topic": "地方旅游",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "“吸引”这个动作的第一个字母是 a。",
+    "items": [
+      {
+        "zh": "窗边的花招来了几只蝴蝶。",
+        "en": "The flowers by the window attracted a few butterflies.",
+        "points": [
+          "窗边的花",
+          "几只蝴蝶",
+          "花招来蝴蝶"
+        ],
+        "alternatives": [
+          "The blooms at the window drew several butterflies."
+        ],
+        "keywords": [
+          [
+            "the flowers by the window",
+            "the blooms at the window"
+          ],
+          [
+            "a few butterflies",
+            "several butterflies"
+          ],
+          [
+            "attracted",
+            "drew"
+          ]
+        ]
+      },
+      {
+        "zh": "这个冰雪节每年都吸引外地游客。",
+        "en": "This ice festival attracts visitors from other places each year.",
+        "points": [
+          "冰雪节",
+          "外地游客",
+          "每年都吸引来人"
+        ],
+        "alternatives": [
+          "Every year, this snow and ice festival draws out-of-town tourists."
+        ],
+        "keywords": [
+          [
+            "ice festival",
+            "snow and ice festival"
+          ],
+          [
+            "visitors from other places",
+            "out-of-town tourists"
+          ],
+          [
+            "each year",
+            "every year"
+          ]
+        ]
+      },
+      {
+        "zh": "彩色海报吸引了路过学校的人，他们停下来看演出时间。",
+        "en": "The colorful posters attracted people passing the school, who stopped to check the show times.",
+        "points": [
+          "路过学校的人",
+          "演出时间",
+          "彩色海报吸引人"
+        ],
+        "alternatives": [
+          "The bright posters drew passersby outside the school. They stopped to read the performance times."
+        ],
+        "keywords": [
+          [
+            "people passing the school",
+            "passersby outside the school"
+          ],
+          [
+            "the show times",
+            "the performance times"
+          ],
+          [
+            "colorful posters attracted",
+            "bright posters drew"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "make-use",
+    "target": "make use of",
+    "topic": "资源利用",
+    "kind": "sentence",
+    "difficulty": 2,
+    "hint": "在“使用”的名词前放一个 m 开头的动词。",
+    "items": [
+      {
+        "zh": "我利用等车的时间复习单词。",
+        "en": "I make use of the wait for the bus to review vocabulary.",
+        "points": [
+          "等车的时间",
+          "复习单词"
+        ],
+        "alternatives": [
+          "I review words while waiting for the bus."
+        ],
+        "keywords": [
+          [
+            "the wait for the bus",
+            "while waiting for the bus"
+          ],
+          [
+            "review vocabulary",
+            "review words"
+          ]
+        ]
+      },
+      {
+        "zh": "图书馆利用屋顶的空间开辟了一个小花园。",
+        "en": "The library made use of its roof space to create a small garden.",
+        "points": [
+          "屋顶的空间",
+          "小花园",
+          "图书馆开辟空间"
+        ],
+        "alternatives": [
+          "The library turned space on its roof into a little garden."
+        ],
+        "keywords": [
+          [
+            "its roof space",
+            "space on its roof"
+          ],
+          [
+            "a small garden",
+            "a little garden"
+          ],
+          [
+            "the library made use of",
+            "the library turned"
+          ]
+        ]
+      },
+      {
+        "zh": "我们可以利用现有的设备录制口述故事。",
+        "en": "We can make use of the equipment we already have to record spoken stories.",
+        "points": [
+          "现有的设备",
+          "录制口述故事"
+        ],
+        "alternatives": [
+          "We can record oral accounts with our existing equipment."
+        ],
+        "keywords": [
+          [
+            "the equipment we already have",
+            "our existing equipment"
+          ],
+          [
+            "record spoken stories",
+            "record oral accounts"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "as-a-result",
+    "target": "as a result",
+    "topic": "因果表达",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "先说原因，再用一个含 r 开头名词的短语引出结果。",
+    "items": [
+      {
+        "zh": "我忘了设闹钟，结果错过了早班车。",
+        "en": "I forgot to set my alarm. As a result, I missed the early bus.",
+        "points": [
+          "忘记设闹钟",
+          "错过了早班车"
+        ],
+        "alternatives": [
+          "I missed the first bus because I forgot to set the alarm."
+        ],
+        "keywords": [
+          [
+            "forgot to set my alarm",
+            "forgot to set the alarm"
+          ],
+          [
+            "missed the early bus",
+            "missed the first bus"
+          ]
+        ]
+      },
+      {
+        "zh": "村里修好了灌溉渠道，因此农田能在旱季得到供水。",
+        "en": "The village repaired its irrigation channels. As a result, the fields can get water in the dry season.",
+        "points": [
+          "村里修好了灌溉渠道",
+          "能在旱季得到供水"
+        ],
+        "alternatives": [
+          "Fixing the village's irrigation canals means farms can receive water during the dry season."
+        ],
+        "keywords": [
+          [
+            "the village repaired its irrigation channels",
+            "fixing the village's irrigation canals"
+          ],
+          [
+            "can get water in the dry season",
+            "can receive water during the dry season"
+          ]
+        ]
+      },
+      {
+        "zh": "这批展品需要避光，因此展厅调暗了灯光。",
+        "en": "These exhibits need protection from light. As a result, the gallery dimmed the lights.",
+        "points": [
+          "展品需要避光",
+          "调暗了灯光",
+          "展厅作出调整"
+        ],
+        "alternatives": [
+          "The gallery lowered the lights because these objects must be kept out of bright light."
+        ],
+        "keywords": [
+          [
+            "need protection from light",
+            "must be kept out of bright light"
+          ],
+          [
+            "dimmed the lights",
+            "lowered the lights"
+          ],
+          [
+            "the gallery dimmed",
+            "the gallery lowered"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "account-for",
+    "target": "account for",
+    "topic": "数据描述",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "描述比例时，用 a 开头的动词和介词。",
+    "items": [
+      {
+        "zh": "房租占我每月开支的一半。",
+        "en": "Rent accounts for half of my monthly expenses.",
+        "points": [
+          "房租",
+          "一半",
+          "每月开支"
+        ],
+        "alternatives": [
+          "Half of what I spend each month goes on rent."
+        ],
+        "keywords": [
+          [
+            "rent",
+            "rental payments"
+          ],
+          [
+            "half",
+            "fifty percent"
+          ],
+          [
+            "monthly expenses",
+            "spend each month"
+          ]
+        ]
+      },
+      {
+        "zh": "这张图显示，公交出行占所有出行的三分之一。",
+        "en": "The chart shows that bus journeys account for one third of all trips.",
+        "points": [
+          "公交出行",
+          "三分之一",
+          "图表展示出行比例"
+        ],
+        "alternatives": [
+          "According to the chart, one in three journeys is by bus."
+        ],
+        "keywords": [
+          [
+            "bus journeys",
+            "by bus"
+          ],
+          [
+            "one third",
+            "one in three"
+          ],
+          [
+            "the chart shows",
+            "according to the chart"
+          ]
+        ]
+      },
+      {
+        "zh": "在这次调查里，学生占参与者的四分之三。",
+        "en": "In this survey, students account for three quarters of the participants.",
+        "points": [
+          "学生",
+          "四分之三",
+          "调查参与者"
+        ],
+        "alternatives": [
+          "Seventy-five percent of the people in the survey were students."
+        ],
+        "keywords": [
+          [
+            "students",
+            "pupils"
+          ],
+          [
+            "three quarters",
+            "seventy-five percent"
+          ],
+          [
+            "participants",
+            "people in the survey"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "compared-with",
+    "target": "compared with",
+    "topic": "比较变化",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "用 c 开头的过去分词引出比较对象。",
+    "items": [
+      {
+        "zh": "和上个月相比，我花在外卖上的钱少了。",
+        "en": "Compared with last month, I've spent less on takeout.",
+        "points": [
+          "和上个月相比",
+          "花在外卖上的钱少了"
+        ],
+        "alternatives": [
+          "I spent less on takeaway food than I did last month."
+        ],
+        "keywords": [
+          [
+            "compared with last month",
+            "than i did last month"
+          ],
+          [
+            "spent less on takeout",
+            "spent less on takeaway food"
+          ]
+        ]
+      },
+      {
+        "zh": "与旧路线相比，新路线让偏远村庄也有了公交服务。",
+        "en": "Compared with the old route, the new route also serves remote villages.",
+        "points": [
+          "与旧路线相比",
+          "偏远村庄",
+          "新公交路线覆盖到村庄"
+        ],
+        "alternatives": [
+          "Unlike the old route, the new bus service reaches outlying villages as well."
+        ],
+        "keywords": [
+          [
+            "compared with the old route",
+            "unlike the old route"
+          ],
+          [
+            "remote villages",
+            "outlying villages"
+          ],
+          [
+            "new route also serves",
+            "new bus service reaches"
+          ]
+        ]
+      },
+      {
+        "zh": "与纸质档案相比，电子档案更容易检索。",
+        "en": "Compared with paper records, digital files are easier to search.",
+        "points": [
+          "与纸质档案相比",
+          "更容易检索",
+          "更易检索的是电子档案"
+        ],
+        "alternatives": [
+          "It is easier to search digital files than paper records."
+        ],
+        "keywords": [
+          [
+            "compared with paper records",
+            "than paper records"
+          ],
+          [
+            "are easier to search",
+            "easier to search"
+          ],
+          [
+            "digital files",
+            "electronic records"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rather-than",
+    "target": "rather than",
+    "topic": "选择取舍",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "把偏好的做法放在前面，再用 r 开头的短语引出另一种做法。",
+    "items": [
+      {
+        "zh": "我们决定先修椅子，而不是直接扔掉它。",
+        "en": "We decided to repair the chair first rather than throw it away.",
+        "points": [
+          "先修椅子",
+          "直接扔掉它"
+        ],
+        "alternatives": [
+          "We chose to fix the chair first instead of throwing it out."
+        ],
+        "keywords": [
+          [
+            "repair the chair first",
+            "fix the chair first"
+          ],
+          [
+            "throw it away",
+            "throwing it out"
+          ]
+        ]
+      },
+      {
+        "zh": "为了保护壁画，展馆采用数字复制品向观众展示细节，而不增加入洞人数。",
+        "en": "To protect the murals, the center uses digital copies to show details rather than admitting more people to the caves.",
+        "points": [
+          "数字复制品",
+          "不增加入洞人数",
+          "为保护壁画"
+        ],
+        "alternatives": [
+          "To protect the wall paintings, the center shows details using digital reproductions instead of letting more visitors into the caves."
+        ],
+        "keywords": [
+          [
+            "digital copies",
+            "digital reproductions"
+          ],
+          [
+            "admitting more people to the caves",
+            "letting more visitors into the caves"
+          ],
+          [
+            "to protect the murals",
+            "to protect the wall paintings"
+          ]
+        ]
+      },
+      {
+        "zh": "我们选择向当地人学做菜，而不是只拍成品的照片。",
+        "en": "We chose to learn to cook from local people rather than just take pictures of the finished dishes.",
+        "points": [
+          "向当地人学做菜",
+          "不打算只拍菜品照片",
+          "作出选择"
+        ],
+        "alternatives": [
+          "Instead of just photographing the finished food, we learned the recipes from local cooks."
+        ],
+        "keywords": [
+          [
+            "learn to cook from local people",
+            "learned the recipes from local cooks"
+          ],
+          [
+            "take pictures of the finished dishes",
+            "photographing the finished food"
+          ],
+          [
+            "chose to",
+            "instead of"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "even-though",
+    "target": "even though",
+    "topic": "让步表达",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "先承认一种情况，再说明出乎意料的结果；可用 e 开头。",
+    "items": [
+      {
+        "zh": "尽管下着雨，我们还是步行回了家。",
+        "en": "Even though it was raining, we still walked home.",
+        "points": [
+          "下着雨",
+          "步行回了家"
+        ],
+        "alternatives": [
+          "Despite the rain, we went home on foot."
+        ],
+        "keywords": [
+          [
+            "it was raining",
+            "the rain"
+          ],
+          [
+            "walked home",
+            "went home on foot"
+          ]
+        ]
+      },
+      {
+        "zh": "尽管传统住宅数量减少了，人们仍在研究它们如何适应当地气候。",
+        "en": "Even though there are fewer traditional houses, people still study how they suit the local climate.",
+        "points": [
+          "传统住宅数量减少了",
+          "如何适应当地气候",
+          "人们仍在研究"
+        ],
+        "alternatives": [
+          "Although the number of traditional homes has fallen, researchers still explore how they fit the local climate."
+        ],
+        "keywords": [
+          [
+            "there are fewer traditional houses",
+            "the number of traditional homes has fallen"
+          ],
+          [
+            "how they suit the local climate",
+            "how they fit the local climate"
+          ],
+          [
+            "people still study",
+            "researchers still explore"
+          ]
+        ]
+      },
+      {
+        "zh": "虽然样本很小，这次调查仍帮我们发现了一个问题。",
+        "en": "Even though the sample was small, the survey helped us spot a problem.",
+        "points": [
+          "样本很小",
+          "发现了一个问题",
+          "调查发挥了作用"
+        ],
+        "alternatives": [
+          "Despite the small sample, the survey helped us identify an issue."
+        ],
+        "keywords": [
+          [
+            "the sample was small",
+            "the small sample"
+          ],
+          [
+            "spot a problem",
+            "identify an issue"
+          ],
+          [
+            "the survey helped us",
+            "the study helped"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "not-until",
+    "target": "not until",
+    "topic": "时间关系",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "强调“直到某时才”，想想一个 u 开头的时间词。",
+    "items": [
+      {
+        "zh": "直到车开了，我才发现包不在身边。",
+        "en": "It wasn't until the bus left that I realized my bag was missing.",
+        "points": [
+          "车开了",
+          "包不在身边"
+        ],
+        "alternatives": [
+          "I didn't notice my bag was gone until the bus had set off."
+        ],
+        "keywords": [
+          [
+            "the bus left",
+            "the bus had set off"
+          ],
+          [
+            "my bag was missing",
+            "my bag was gone"
+          ]
+        ]
+      },
+      {
+        "zh": "直到新桥通车，两个村子的孩子才能在同一所学校上课。",
+        "en": "It was not until the new bridge opened that children from both villages could attend the same school.",
+        "points": [
+          "新桥通车",
+          "能在同一所学校上课",
+          "两个村子的孩子"
+        ],
+        "alternatives": [
+          "The children in the two villages couldn't go to the same school until the new bridge came into use."
+        ],
+        "keywords": [
+          [
+            "the new bridge opened",
+            "the new bridge came into use"
+          ],
+          [
+            "could attend the same school",
+            "couldn't go to the same school"
+          ],
+          [
+            "children from both villages",
+            "children in the two villages"
+          ]
+        ]
+      },
+      {
+        "zh": "我们直到对比了两张旧地图才明白河道变了。",
+        "en": "It wasn't until we compared two old maps that we understood the river had changed course.",
+        "points": [
+          "对比了两张旧地图",
+          "河道变了"
+        ],
+        "alternatives": [
+          "We didn't realize the river's course had shifted until we put two old maps side by side."
+        ],
+        "keywords": [
+          [
+            "we compared two old maps",
+            "we put two old maps side by side"
+          ],
+          [
+            "the river had changed course",
+            "the river's course had shifted"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "the-more",
+    "target": "the more ... the more",
+    "topic": "关联变化",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "两个比较结构并排，说明一边变，另一边也跟着变。",
+    "items": [
+      {
+        "zh": "我练得越多，在课堂上说英语就越自信。",
+        "en": "The more I practice, the more confidently I speak English in class.",
+        "points": [
+          "练得越多",
+          "说英语就越自信"
+        ],
+        "alternatives": [
+          "As I practice more, I feel more confident speaking English in class."
+        ],
+        "keywords": [
+          [
+            "the more i practice",
+            "practice more"
+          ],
+          [
+            "more confidently i speak english in class",
+            "feel more confident speaking english in class"
+          ]
+        ]
+      },
+      {
+        "zh": "公共交通越可靠，就有越多的人愿意把车留在家里。",
+        "en": "The more reliable public transport is, the more people are willing to leave their cars at home.",
+        "points": [
+          "公共交通越可靠",
+          "越多的人愿意把车留在家里"
+        ],
+        "alternatives": [
+          "As public transit becomes more dependable, more people are willing to leave their cars at home."
+        ],
+        "keywords": [
+          [
+            "the more reliable public transport is",
+            "public transit becomes more dependable"
+          ],
+          [
+            "more people are willing to leave their cars at home",
+            "more people will leave their cars at home"
+          ]
+        ]
+      },
+      {
+        "zh": "读到的口述记录越多，我越能理解这个村子的变化。",
+        "en": "The more oral accounts I read, the better I understand how the village has changed.",
+        "points": [
+          "读到的口述记录越多",
+          "越能理解这个村子的变化"
+        ],
+        "alternatives": [
+          "As I read more firsthand accounts, I understand the changes in the village better."
+        ],
+        "keywords": [
+          [
+            "the more oral accounts i read",
+            "i read more firsthand accounts"
+          ],
+          [
+            "better i understand how the village has changed",
+            "i understand the changes in the village better"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "benefit-from",
+    "target": "benefit from",
+    "topic": "公共服务",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "表示“从中受益”，动词以 b 开头。",
+    "items": [
+      {
+        "zh": "我可以从这门免费课程中受益，因为它正好适合我的水平。",
+        "en": "I can benefit from this free course because it suits my level.",
+        "points": [
+          "免费课程",
+          "正好适合我的水平"
+        ],
+        "alternatives": [
+          "This course costs nothing and can help me because it matches my level."
+        ],
+        "keywords": [
+          [
+            "free course",
+            "course costs nothing"
+          ],
+          [
+            "suits my level",
+            "matches my level"
+          ]
+        ]
+      },
+      {
+        "zh": "服务范围扩大后，更多独居老人能从送餐服务中受益。",
+        "en": "As coverage expands, more older people who live alone can benefit from meal deliveries.",
+        "points": [
+          "独居老人",
+          "送餐服务",
+          "服务覆盖面扩大"
+        ],
+        "alternatives": [
+          "With wider coverage, the meal delivery service can help more seniors living alone."
+        ],
+        "keywords": [
+          [
+            "older people who live alone",
+            "seniors living alone"
+          ],
+          [
+            "meal deliveries",
+            "the meal delivery service"
+          ],
+          [
+            "as coverage expands",
+            "with wider coverage"
+          ]
+        ]
+      },
+      {
+        "zh": "读者可以从图书馆延长的开放时间中受益，尤其是下班后才有空的人。",
+        "en": "Readers can benefit from longer library hours, especially those who are only free after work.",
+        "points": [
+          "读者",
+          "下班后才有空的人",
+          "图书馆延长了开放时间"
+        ],
+        "alternatives": [
+          "Longer library hours help readers, particularly people who only have time after work."
+        ],
+        "keywords": [
+          [
+            "readers",
+            "library users"
+          ],
+          [
+            "those who are only free after work",
+            "people who only have time after work"
+          ],
+          [
+            "longer library hours",
+            "longer opening hours"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "as-long-as",
+    "target": "as long as",
+    "topic": "条件表达",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "“只要”可以用三个常见词，中间那个表示“长”。",
+    "items": [
+      {
+        "zh": "只要还有座位，你就可以和我们一起去。",
+        "en": "As long as there's a seat left, you can come with us.",
+        "points": [
+          "条件是还有座位",
+          "和我们一起去"
+        ],
+        "alternatives": [
+          "You can join us provided a seat is still available."
+        ],
+        "keywords": [
+          [
+            "there's a seat left",
+            "a seat is still available"
+          ],
+          [
+            "come with us",
+            "join us"
+          ]
+        ]
+      },
+      {
+        "zh": "只要保留原有的结构，这些老房子就能改作新的用途。",
+        "en": "As long as their original structure is preserved, these old houses can be put to new uses.",
+        "points": [
+          "前提是保留原有结构",
+          "改作新的用途",
+          "老房子"
+        ],
+        "alternatives": [
+          "These old homes can serve new purposes provided their original structure is kept."
+        ],
+        "keywords": [
+          [
+            "their original structure is preserved",
+            "their original structure is kept"
+          ],
+          [
+            "be put to new uses",
+            "serve new purposes"
+          ],
+          [
+            "these old houses",
+            "these old homes"
+          ]
+        ]
+      },
+      {
+        "zh": "只要把收据留好，我们就能核对实际花费。",
+        "en": "As long as we keep the receipts, we can check what we actually spent.",
+        "points": [
+          "前提是留好收据",
+          "核对实际花费"
+        ],
+        "alternatives": [
+          "If we save our receipts, we can verify our actual spending."
+        ],
+        "keywords": [
+          [
+            "keep the receipts",
+            "save our receipts"
+          ],
+          [
+            "check what we actually spent",
+            "verify our actual spending"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "balance",
+    "target": "balance",
+    "topic": "发展与保护",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "两种需求都要兼顾，可以用 b 开头的动词。",
+    "items": [
+      {
+        "zh": "考试周，我尽量兼顾复习和足够的睡眠。",
+        "en": "During exam week, I try to balance revision with enough sleep.",
+        "points": [
+          "复习",
+          "足够的睡眠",
+          "考试周"
+        ],
+        "alternatives": [
+          "In exam week I try to make time for both studying and getting enough sleep."
+        ],
+        "keywords": [
+          [
+            "revision",
+            "studying"
+          ],
+          [
+            "enough sleep",
+            "getting enough sleep"
+          ],
+          [
+            "during exam week",
+            "in exam week"
+          ]
+        ]
+      },
+      {
+        "zh": "管理者需要平衡游客的需求与保护文物的需要。",
+        "en": "Managers must balance visitors' needs with the need to protect cultural objects.",
+        "points": [
+          "游客的需求",
+          "保护文物的需要",
+          "由管理者兼顾两方面"
+        ],
+        "alternatives": [
+          "Managers must meet the needs of visitors while preserving cultural artifacts."
+        ],
+        "keywords": [
+          [
+            "visitors' needs",
+            "the needs of visitors"
+          ],
+          [
+            "the need to protect cultural objects",
+            "preserving cultural artifacts"
+          ],
+          [
+            "managers must balance",
+            "managers must meet"
+          ]
+        ]
+      },
+      {
+        "zh": "排班时，我们要兼顾周末的客流和员工的休息时间。",
+        "en": "When scheduling shifts, we must balance weekend customer traffic with staff time off.",
+        "points": [
+          "周末的客流",
+          "员工的休息时间",
+          "排班时兼顾两方面"
+        ],
+        "alternatives": [
+          "The shift plan must consider both the flow of weekend customers and employees' need for rest."
+        ],
+        "keywords": [
+          [
+            "weekend customer traffic",
+            "the flow of weekend customers"
+          ],
+          [
+            "staff time off",
+            "employees' need for rest"
+          ],
+          [
+            "when scheduling shifts",
+            "the shift plan"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "in-response",
+    "target": "in response to",
+    "topic": "公共治理",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "回应一种需求或反馈时，可用以 r 开头的名词。",
+    "items": [
+      {
+        "zh": "应同学的请求，老师多给了一个例子。",
+        "en": "In response to students' requests, the teacher gave one more example.",
+        "points": [
+          "同学的请求",
+          "多给了一个例子",
+          "老师回应请求"
+        ],
+        "alternatives": [
+          "The teacher provided another example because the students asked for one."
+        ],
+        "keywords": [
+          [
+            "students' requests",
+            "the students asked for one"
+          ],
+          [
+            "gave one more example",
+            "provided another example"
+          ],
+          [
+            "the teacher gave",
+            "the teacher provided"
+          ]
+        ]
+      },
+      {
+        "zh": "为回应居民的意见，社区把服务时间延长到了晚上。",
+        "en": "In response to residents' feedback, the community extended service hours into the evening.",
+        "points": [
+          "居民的意见",
+          "延长到了晚上",
+          "社区调整安排"
+        ],
+        "alternatives": [
+          "After hearing local people's suggestions, the center kept its services open in the evening."
+        ],
+        "keywords": [
+          [
+            "residents' feedback",
+            "local people's suggestions"
+          ],
+          [
+            "extended service hours into the evening",
+            "kept its services open in the evening"
+          ],
+          [
+            "the community extended",
+            "the center kept"
+          ]
+        ]
+      },
+      {
+        "zh": "我们根据第一次试演的反馈，缩短了开场部分。",
+        "en": "In response to feedback on our first rehearsal, we shortened the opening.",
+        "points": [
+          "第一次试演的反馈",
+          "缩短了开场部分"
+        ],
+        "alternatives": [
+          "We cut the length of the opening after getting comments on our first rehearsal."
+        ],
+        "keywords": [
+          [
+            "feedback on our first rehearsal",
+            "comments on our first rehearsal"
+          ],
+          [
+            "shortened the opening",
+            "cut the length of the opening"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "regardless-of",
+    "target": "regardless of",
+    "topic": "公平服务",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "一种条件怎样都不影响结果，可以用 r 开头的词加 of。",
+    "items": [
+      {
+        "zh": "无论水平如何，每个人都可以参加我们的练习。",
+        "en": "Regardless of skill level, everyone can join our practice session.",
+        "points": [
+          "水平如何",
+          "参加我们的练习",
+          "每个人都能参加"
+        ],
+        "alternatives": [
+          "Everyone can take part in practice, whatever their level."
+        ],
+        "keywords": [
+          [
+            "skill level",
+            "their level"
+          ],
+          [
+            "join our practice session",
+            "take part in practice"
+          ],
+          [
+            "everyone can",
+            "anyone can"
+          ]
+        ]
+      },
+      {
+        "zh": "这个活动欢迎所有居民，不论他们住在本地多久。",
+        "en": "The event welcomes all residents, regardless of how long they have lived here.",
+        "points": [
+          "所有居民",
+          "住在本地多久"
+        ],
+        "alternatives": [
+          "Every resident is welcome, no matter how long they've lived in the area."
+        ],
+        "keywords": [
+          [
+            "all residents",
+            "every resident"
+          ],
+          [
+            "how long they have lived here",
+            "how long they've lived in the area"
+          ]
+        ]
+      },
+      {
+        "zh": "不管天气怎样，工作人员都会检查这座桥。",
+        "en": "Regardless of the weather, staff will inspect the bridge.",
+        "points": [
+          "天气怎样",
+          "检查这座桥",
+          "由工作人员执行"
+        ],
+        "alternatives": [
+          "Whatever the weather is like, the team will check the bridge."
+        ],
+        "keywords": [
+          [
+            "the weather",
+            "the weather is like"
+          ],
+          [
+            "inspect the bridge",
+            "check the bridge"
+          ],
+          [
+            "staff will",
+            "the team will"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "by-the-time",
+    "target": "by the time",
+    "topic": "先后关系",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "说明某个时点到来时，另一件事已经完成。",
+    "items": [
+      {
+        "zh": "等我赶到车站时，末班车已经走了。",
+        "en": "By the time I reached the station, the last bus had left.",
+        "points": [
+          "赶到车站",
+          "末班车已经走了"
+        ],
+        "alternatives": [
+          "The final bus had already gone when I got to the station."
+        ],
+        "keywords": [
+          [
+            "i reached the station",
+            "i got to the station"
+          ],
+          [
+            "the last bus had left",
+            "the final bus had already gone"
+          ]
+        ]
+      },
+      {
+        "zh": "等到展馆重新开放时，工作人员已经给每件展品拍了照。",
+        "en": "By the time the gallery reopened, the staff had photographed every exhibit.",
+        "points": [
+          "展馆重新开放",
+          "给每件展品拍了照",
+          "工作人员已完成"
+        ],
+        "alternatives": [
+          "When the exhibition hall opened again, the team had already taken photos of all the exhibits."
+        ],
+        "keywords": [
+          [
+            "the gallery reopened",
+            "the exhibition hall opened again"
+          ],
+          [
+            "photographed every exhibit",
+            "taken photos of all the exhibits"
+          ],
+          [
+            "the staff had",
+            "the team had already"
+          ]
+        ]
+      },
+      {
+        "zh": "等到稻谷成熟时，这条水渠就已经修好了。",
+        "en": "By the time the rice ripens, the canal will have been repaired.",
+        "points": [
+          "稻谷成熟",
+          "到那时维修已完成",
+          "水渠将被修好"
+        ],
+        "alternatives": [
+          "The canal will already be fixed when the rice is ripe."
+        ],
+        "keywords": [
+          [
+            "the rice ripens",
+            "the rice is ripe"
+          ],
+          [
+            "been repaired",
+            "be fixed"
+          ],
+          [
+            "the canal will have",
+            "the canal will already"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "make-possible",
+    "target": "make it possible",
+    "topic": "发展变化",
+    "kind": "sentence",
+    "difficulty": 3,
+    "hint": "先用 make 和形式宾语 it，再说明变得可行的事。",
+    "items": [
+      {
+        "zh": "早班车让我能赶上第一节课。",
+        "en": "The early bus makes it possible for me to get to my first class on time.",
+        "points": [
+          "早班车",
+          "能赶上第一节课"
+        ],
+        "alternatives": [
+          "Thanks to the early bus, I can make it to my first class on time."
+        ],
+        "keywords": [
+          [
+            "the early bus",
+            "early bus service"
+          ],
+          [
+            "get to my first class on time",
+            "make it to my first class on time"
+          ]
+        ]
+      },
+      {
+        "zh": "数字扫描让研究人员无需触碰原件也能查看古籍的细节。",
+        "en": "Digital scanning makes it possible for researchers to study details of old books without touching the originals.",
+        "points": [
+          "数字扫描",
+          "查看古籍的细节",
+          "研究人员无需接触原件"
+        ],
+        "alternatives": [
+          "Using digital scans, researchers can examine the fine details of ancient books without handling the originals."
+        ],
+        "keywords": [
+          [
+            "digital scanning",
+            "digital scans"
+          ],
+          [
+            "study details of old books",
+            "examine the fine details of ancient books"
+          ],
+          [
+            "without touching the originals",
+            "without handling the originals"
+          ]
+        ]
+      },
+      {
+        "zh": "有了改进的灌溉系统，农民就有可能在旱季再种一季作物。",
+        "en": "Better irrigation makes it possible for farmers to grow another crop in the dry season.",
+        "points": [
+          "改进的灌溉系统",
+          "再种一季作物",
+          "在旱季"
+        ],
+        "alternatives": [
+          "With an improved irrigation system, farmers can plant a second crop during the dry season."
+        ],
+        "keywords": [
+          [
+            "better irrigation",
+            "an improved irrigation system"
+          ],
+          [
+            "grow another crop",
+            "plant a second crop"
+          ],
+          [
+            "in the dry season",
+            "during the dry season"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-diet",
+    "topic": "食品营养",
+    "target": "diet",
+    "hint": "这个名词以 d 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "谈一个人平时如何吃饭，表达「日常饮食」这个名词。",
+        "en": "diet",
+        "points": [
+          "日常饮食"
+        ],
+        "alternatives": [
+          "everyday eating habits",
+          "usual diet"
+        ],
+        "keywords": [
+          [
+            "diet",
+            "everyday eating habits",
+            "usual diet"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-low-in-sugar",
+    "topic": "食品营养",
+    "target": "low in sugar",
+    "hint": "想想“低”和“糖”两个词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍食品特点时，怎样说「低糖的」？",
+        "en": "low in sugar",
+        "points": [
+          "低糖的"
+        ],
+        "alternatives": [
+          "low-sugar",
+          "containing little sugar"
+        ],
+        "keywords": [
+          [
+            "low in sugar",
+            "low-sugar",
+            "containing little sugar"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-low-in-fat",
+    "topic": "食品营养",
+    "target": "low in fat",
+    "hint": "表示脂肪的词以 f 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "用食品标签上的词说「低脂的」。",
+        "en": "low in fat",
+        "points": [
+          "低脂的"
+        ],
+        "alternatives": [
+          "low-fat",
+          "containing little fat"
+        ],
+        "keywords": [
+          [
+            "low in fat",
+            "low-fat",
+            "containing little fat"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-healthy-eating",
+    "topic": "食品营养",
+    "target": "healthy eating",
+    "hint": "用 h 开头的词修饰吃或饮食。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "表达「健康饮食」这一做法。",
+        "en": "healthy eating",
+        "points": [
+          "健康饮食"
+        ],
+        "alternatives": [
+          "eating healthily",
+          "eating well"
+        ],
+        "keywords": [
+          [
+            "healthy eating",
+            "eating healthily",
+            "eating well"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-healthy",
+    "topic": "食品营养",
+    "target": "healthy",
+    "hint": "与“健康”的名词同根，结尾是 y。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说一种食物对身体有益，用形容词表达「健康的」。",
+        "en": "healthy",
+        "points": [
+          "健康的"
+        ],
+        "alternatives": [
+          "good for your health",
+          "healthful"
+        ],
+        "keywords": [
+          [
+            "healthy",
+            "good for your health",
+            "healthful"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-local-specialty",
+    "topic": "食品营养",
+    "target": "local specialty",
+    "hint": "先说来自当地，再说特色产品。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍地域美食时，怎样说「当地特产」？",
+        "en": "local specialty",
+        "points": [
+          "当地特产"
+        ],
+        "alternatives": [
+          "regional specialty",
+          "local speciality"
+        ],
+        "keywords": [
+          [
+            "local specialty",
+            "regional specialty",
+            "local speciality"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-farm-products",
+    "topic": "食物来源",
+    "target": "farm products",
+    "hint": "第一个词可以用“农场”。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指从田里或农场生产出来的「农产品」。",
+        "en": "farm products",
+        "points": [
+          "农产品"
+        ],
+        "alternatives": [
+          "agricultural products",
+          "farm produce"
+        ],
+        "keywords": [
+          [
+            "farm products",
+            "agricultural products",
+            "farm produce"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-without-added-sugar",
+    "topic": "饮食选择",
+    "target": "without added sugar",
+    "hint": "用“没有”引出额外加入的糖。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "订饮料时想说「不加糖」，请用短语表达。",
+        "en": "without added sugar",
+        "points": [
+          "不加糖"
+        ],
+        "alternatives": [
+          "with no added sugar",
+          "no added sugar"
+        ],
+        "keywords": [
+          [
+            "without added sugar",
+            "with no added sugar",
+            "no added sugar"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-a-bowl-of-rice",
+    "topic": "饮食选择",
+    "target": "a bowl of rice",
+    "hint": "容器在前，中间加介词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "菜谱中计量用的「一碗米饭」，怎样说？",
+        "en": "a bowl of rice",
+        "points": [
+          "一碗米饭"
+        ],
+        "alternatives": [
+          "one bowl of rice"
+        ],
+        "keywords": [
+          [
+            "a bowl of rice",
+            "one bowl of rice"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-courtyard",
+    "topic": "民居建筑",
+    "target": "courtyard",
+    "hint": "复合名词后半部分表示院子。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说被几幢房屋围在中间的「院子」。",
+        "en": "courtyard",
+        "points": [
+          "院子"
+        ],
+        "alternatives": [
+          "inner yard",
+          "an enclosed yard"
+        ],
+        "keywords": [
+          [
+            "courtyard",
+            "inner yard",
+            "an enclosed yard"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-spring-festival",
+    "topic": "节日习俗",
+    "target": "Spring Festival",
+    "hint": "可以从季节名称或“中国新年”想起。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍家家户户过年的节日，用英文说「春节」。",
+        "en": "Spring Festival",
+        "points": [
+          "春节"
+        ],
+        "alternatives": [
+          "Chinese New Year",
+          "the Spring Festival"
+        ],
+        "keywords": [
+          [
+            "Spring Festival",
+            "Chinese New Year",
+            "the Spring Festival"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-good-luck",
+    "topic": "节日习俗",
+    "target": "good luck",
+    "hint": "第二个词可以以 l 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说节日里送给别人的「好运」。",
+        "en": "good luck",
+        "points": [
+          "好运"
+        ],
+        "alternatives": [
+          "good fortune"
+        ],
+        "keywords": [
+          [
+            "good luck",
+            "good fortune"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-chinese-character",
+    "topic": "节日习俗",
+    "target": "Chinese character",
+    "hint": "第二个词指书写系统里的一个符号。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "组成书面汉语的单个「汉字」，怎样说？",
+        "en": "Chinese character",
+        "points": [
+          "汉字"
+        ],
+        "alternatives": [
+          "a character in Chinese",
+          "a Chinese character"
+        ],
+        "keywords": [
+          [
+            "Chinese character",
+            "a character in Chinese",
+            "a Chinese character"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-upside-down",
+    "topic": "节日习俗",
+    "target": "upside down",
+    "hint": "把原本在上面的一侧翻到下面。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "门上贴的福字有时「上下颠倒」，怎样说这种方向？",
+        "en": "upside down",
+        "points": [
+          "上下颠倒"
+        ],
+        "alternatives": [
+          "the wrong way up",
+          "with the top at the bottom"
+        ],
+        "keywords": [
+          [
+            "upside down",
+            "the wrong way up",
+            "with the top at the bottom"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-visitors",
+    "topic": "地方旅游",
+    "target": "visitors",
+    "hint": "可从“拜访”这个动词想起。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍旅行时遇到的「游客」，用复数。",
+        "en": "visitors",
+        "points": [
+          "游客"
+        ],
+        "alternatives": [
+          "tourists",
+          "travelers"
+        ],
+        "keywords": [
+          [
+            "visitors",
+            "tourists",
+            "travelers"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-local-snacks",
+    "topic": "地方旅游",
+    "target": "local snacks",
+    "hint": "第二个词表示正餐以外的小份食物。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指走街串巷时尝到的「当地小吃」。",
+        "en": "local snacks",
+        "points": [
+          "当地小吃"
+        ],
+        "alternatives": [
+          "regional snacks",
+          "local snack foods"
+        ],
+        "keywords": [
+          [
+            "local snacks",
+            "regional snacks",
+            "local snack foods"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-take-photos",
+    "topic": "地方旅游",
+    "target": "take photos",
+    "hint": "搭配照片的动词以 t 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "谈城市风景时说「拍照」，表达动作。",
+        "en": "take photos",
+        "points": [
+          "拍照"
+        ],
+        "alternatives": [
+          "take pictures",
+          "take photographs"
+        ],
+        "keywords": [
+          [
+            "take photos",
+            "take pictures",
+            "take photographs"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-clinic",
+    "topic": "公共服务",
+    "target": "clinic",
+    "hint": "以 c 开头，规模通常比医院小。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "社区里看普通门诊的「诊所」。",
+        "en": "clinic",
+        "points": [
+          "诊所"
+        ],
+        "alternatives": [
+          "health clinic",
+          "medical clinic"
+        ],
+        "keywords": [
+          [
+            "clinic",
+            "health clinic",
+            "medical clinic"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-convenience-store",
+    "topic": "公共服务",
+    "target": "convenience store",
+    "hint": "第一个词与方便有关。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "可以买牛奶、纸巾的社区「便利店」。",
+        "en": "convenience store",
+        "points": [
+          "便利店"
+        ],
+        "alternatives": [
+          "convenience shop",
+          "a convenience store"
+        ],
+        "keywords": [
+          [
+            "convenience store",
+            "convenience shop",
+            "a convenience store"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-library",
+    "topic": "公共服务",
+    "target": "library",
+    "hint": "注意与卖书的商店区分。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述城里让人借书的「图书馆」。",
+        "en": "library",
+        "points": [
+          "图书馆"
+        ],
+        "alternatives": [
+          "public library",
+          "a library"
+        ],
+        "keywords": [
+          [
+            "library",
+            "public library",
+            "a library"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-residents",
+    "topic": "公共服务",
+    "target": "residents",
+    "hint": "可以用 r 开头的复数名词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指住在某地的一群「居民」。",
+        "en": "residents",
+        "points": [
+          "居民"
+        ],
+        "alternatives": [
+          "people who live there",
+          "local inhabitants"
+        ],
+        "keywords": [
+          [
+            "residents",
+            "people who live there",
+            "local inhabitants"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-commute",
+    "topic": "交通出行",
+    "target": "commute",
+    "hint": "以 c 开头，一个动词就够。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "每天往返于家与工作地点，表达「通勤」这个动作。",
+        "en": "commute",
+        "points": [
+          "通勤"
+        ],
+        "alternatives": [
+          "travel to and from work",
+          "make the journey to work"
+        ],
+        "keywords": [
+          [
+            "commute",
+            "travel to and from work",
+            "make the journey to work"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-on-time",
+    "topic": "交通出行",
+    "target": "on time",
+    "hint": "可以用表示时间的名词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说一趟车「准时」抵达。",
+        "en": "on time",
+        "points": [
+          "准时"
+        ],
+        "alternatives": [
+          "on schedule",
+          "punctually"
+        ],
+        "keywords": [
+          [
+            "on time",
+            "on schedule",
+            "punctually"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-high-speed-train",
+    "topic": "交通出行",
+    "target": "high-speed train",
+    "hint": "用速度的高低修饰列车。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "一列速度很高的客运列车，即「高铁列车」。",
+        "en": "high-speed train",
+        "points": [
+          "高铁列车"
+        ],
+        "alternatives": [
+          "bullet train",
+          "high-speed passenger train"
+        ],
+        "keywords": [
+          [
+            "high-speed train",
+            "bullet train",
+            "high-speed passenger train"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-bike-lane",
+    "topic": "交通出行",
+    "target": "bike lane",
+    "hint": "第二个词可以指一条车道。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说专供骑车人使用的「自行车道」。",
+        "en": "bike lane",
+        "points": [
+          "自行车道"
+        ],
+        "alternatives": [
+          "cycle lane",
+          "bicycle lane"
+        ],
+        "keywords": [
+          [
+            "bike lane",
+            "cycle lane",
+            "bicycle lane"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-means-of-transport",
+    "topic": "交通出行",
+    "target": "means of transport",
+    "hint": "用表示方式、手段的名词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说火车、汽车等「交通工具」的总称。",
+        "en": "means of transport",
+        "points": [
+          "交通工具"
+        ],
+        "alternatives": [
+          "mode of transportation",
+          "form of transport"
+        ],
+        "keywords": [
+          [
+            "means of transport",
+            "mode of transportation",
+            "form of transport"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-fare",
+    "topic": "交通出行",
+    "target": "fare",
+    "hint": "以 f 开头，与费用有关。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "搭车出行时所付的「车费」。",
+        "en": "fare",
+        "points": [
+          "车费"
+        ],
+        "alternatives": [
+          "travel fare",
+          "transport fare"
+        ],
+        "keywords": [
+          [
+            "fare",
+            "travel fare",
+            "transport fare"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-destination",
+    "topic": "交通出行",
+    "target": "destination",
+    "hint": "名词以 d 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "旅客一程结束时的「目的地」。",
+        "en": "destination",
+        "points": [
+          "目的地"
+        ],
+        "alternatives": [
+          "final destination",
+          "place you're going to"
+        ],
+        "keywords": [
+          [
+            "destination",
+            "final destination",
+            "place you're going to"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-change-buses",
+    "topic": "交通出行",
+    "target": "change buses",
+    "hint": "可以用日常动词“更换”。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "从这趟公交车换乘另一趟，表达「换车」。",
+        "en": "change buses",
+        "points": [
+          "换车"
+        ],
+        "alternatives": [
+          "switch buses",
+          "transfer to another bus"
+        ],
+        "keywords": [
+          [
+            "change buses",
+            "switch buses",
+            "transfer to another bus"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-air-pollution",
+    "topic": "环境保护",
+    "target": "air pollution",
+    "hint": "从空气开始，再接污染。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C",
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述雾霾话题中的「空气污染」。",
+        "en": "air pollution",
+        "points": [
+          "空气污染"
+        ],
+        "alternatives": [
+          "pollution of the air",
+          "polluted air"
+        ],
+        "keywords": [
+          [
+            "air pollution",
+            "pollution of the air",
+            "polluted air"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-older-people",
+    "topic": "社区生活",
+    "target": "older people",
+    "hint": "可以用表示年纪较大的形容词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指社区服务照顾的「老年人」，用复数。",
+        "en": "older people",
+        "points": [
+          "老年人"
+        ],
+        "alternatives": [
+          "older adults",
+          "seniors"
+        ],
+        "keywords": [
+          [
+            "older people",
+            "older adults",
+            "seniors"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-volunteer-to-help",
+    "topic": "社区服务",
+    "target": "volunteer to help",
+    "hint": "可以用志愿者这个词的动词形式。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "在公益项目中「主动帮忙」这个动作。",
+        "en": "volunteer to help",
+        "points": [
+          "主动帮忙"
+        ],
+        "alternatives": [
+          "offer to help",
+          "give help voluntarily"
+        ],
+        "keywords": [
+          [
+            "volunteer to help",
+            "offer to help",
+            "give help voluntarily"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-celebrate",
+    "topic": "节日活动",
+    "target": "celebrate",
+    "hint": "常见动词以 c 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "用动词说「庆祝」一个节日。",
+        "en": "celebrate",
+        "points": [
+          "庆祝"
+        ],
+        "alternatives": [
+          "mark the occasion",
+          "observe a festival"
+        ],
+        "keywords": [
+          [
+            "celebrate",
+            "mark the occasion",
+            "observe a festival"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-of-good-quality",
+    "topic": "饮食变化",
+    "target": "of good quality",
+    "hint": "名词以 q 开头。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "形容产品「质量好」，请给短语。",
+        "en": "of good quality",
+        "points": [
+          "质量好"
+        ],
+        "alternatives": [
+          "high-quality",
+          "of high quality"
+        ],
+        "keywords": [
+          [
+            "of good quality",
+            "high-quality",
+            "of high quality"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-in-the-past",
+    "topic": "生活变化",
+    "target": "in the past",
+    "hint": "介词后加一个指过去的名词。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "谈今昔变化时说「在过去」，给时间短语。",
+        "en": "in the past",
+        "points": [
+          "在过去"
+        ],
+        "alternatives": [
+          "in earlier times",
+          "formerly"
+        ],
+        "keywords": [
+          [
+            "in the past",
+            "in earlier times",
+            "formerly"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-on-foot",
+    "topic": "公共服务",
+    "target": "on foot",
+    "hint": "介词后面的身体部位用单数。",
+    "kind": "word",
+    "difficulty": 1,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "去公共设施时说「步行」，给表示出行方式的短语。",
+        "en": "on foot",
+        "points": [
+          "步行"
+        ],
+        "alternatives": [
+          "by walking"
+        ],
+        "keywords": [
+          [
+            "on foot",
+            "by walking"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-nutritious",
+    "topic": "食品营养",
+    "target": "nutritious",
+    "hint": "可以从名词“营养”构词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "夸一道菜能提供身体需要的营养，用形容词说「有营养的」。",
+        "en": "nutritious",
+        "points": [
+          "有营养的"
+        ],
+        "alternatives": [
+          "rich in nutrients",
+          "nourishing"
+        ],
+        "keywords": [
+          [
+            "nutritious",
+            "rich in nutrients",
+            "nourishing"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-food-safety",
+    "topic": "食品营养",
+    "target": "food safety",
+    "hint": "说食物本身是否安全，不是粮食供应多少。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "谈保障饮食健康时说「食品安全」。",
+        "en": "food safety",
+        "points": [
+          "食品安全"
+        ],
+        "alternatives": [
+          "the safety of food"
+        ],
+        "keywords": [
+          [
+            "food safety",
+            "the safety of food"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-organic-food",
+    "topic": "食品营养",
+    "target": "organic food",
+    "hint": "形容词以 o 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "包装上说「有机食品」，不是指食品里的碳元素。",
+        "en": "organic food",
+        "points": [
+          "有机食品"
+        ],
+        "alternatives": [
+          "organically produced food",
+          "organic foods"
+        ],
+        "keywords": [
+          [
+            "organic food",
+            "organically produced food",
+            "organic foods"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-a-wide-variety",
+    "topic": "食品营养",
+    "target": "a wide variety",
+    "hint": "表示种类的名词以 v 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述许多品种时说「种类繁多」。",
+        "en": "a wide variety",
+        "points": [
+          "种类繁多"
+        ],
+        "alternatives": [
+          "a great variety",
+          "a wide range"
+        ],
+        "keywords": [
+          [
+            "a wide variety",
+            "a great variety",
+            "a wide range"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-standard-of-living",
+    "topic": "日常生活",
+    "target": "standard of living",
+    "hint": "用 s 开头的名词表达“水平”。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "比较过去和现在的「生活水平」。",
+        "en": "standard of living",
+        "points": [
+          "生活水平"
+        ],
+        "alternatives": [
+          "living standards",
+          "living standard"
+        ],
+        "keywords": [
+          [
+            "standard of living",
+            "living standards",
+            "living standard"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-logistics-industry",
+    "topic": "农产品流通",
+    "target": "logistics industry",
+    "hint": "第一个词以 l 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "F"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指把货物储存、运输、送达的「物流业」。",
+        "en": "logistics industry",
+        "points": [
+          "物流业"
+        ],
+        "alternatives": [
+          "logistics sector",
+          "the logistics industry"
+        ],
+        "keywords": [
+          [
+            "logistics industry",
+            "logistics sector",
+            "the logistics industry"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-crops",
+    "topic": "农村生产",
+    "target": "crops",
+    "hint": "用 c 开头的复数名词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指种植、收割的「农作物」。",
+        "en": "crops",
+        "points": [
+          "农作物"
+        ],
+        "alternatives": [
+          "agricultural crops",
+          "farm crops"
+        ],
+        "keywords": [
+          [
+            "crops",
+            "agricultural crops",
+            "farm crops"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-higher-yields",
+    "topic": "农村生产",
+    "target": "higher yields",
+    "hint": "名词可从 y 开头的产出量想起。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说农田条件好带来的「产量提高」这一变化。",
+        "en": "higher yields",
+        "points": [
+          "产量提高"
+        ],
+        "alternatives": [
+          "increased yields",
+          "a rise in output"
+        ],
+        "keywords": [
+          [
+            "higher yields",
+            "increased yields",
+            "a rise in output"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-natural-resources",
+    "topic": "农村生产",
+    "target": "natural resources",
+    "hint": "第二个词用复数形式。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "表达土壤、水、森林等「自然资源」。",
+        "en": "natural resources",
+        "points": [
+          "自然资源"
+        ],
+        "alternatives": [
+          "resources found in nature",
+          "nature's resources"
+        ],
+        "keywords": [
+          [
+            "natural resources",
+            "resources found in nature",
+            "nature's resources"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-lunar-calendar",
+    "topic": "农业历法",
+    "target": "lunar calendar",
+    "hint": "可从形容月亮的词想起。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "传统节日日期所依据的「农历」。",
+        "en": "lunar calendar",
+        "points": [
+          "农历"
+        ],
+        "alternatives": [
+          "traditional Chinese calendar",
+          "Chinese lunisolar calendar"
+        ],
+        "keywords": [
+          [
+            "lunar calendar",
+            "traditional Chinese calendar",
+            "Chinese lunisolar calendar"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-folk-custom",
+    "topic": "节日习俗",
+    "target": "folk custom",
+    "hint": "可以用 f 开头的词表示民间的。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍某个地方流传已久的「民间习俗」。",
+        "en": "folk custom",
+        "points": [
+          "民间习俗"
+        ],
+        "alternatives": [
+          "traditional local custom",
+          "folk tradition"
+        ],
+        "keywords": [
+          [
+            "folk custom",
+            "traditional local custom",
+            "folk tradition"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-mid-autumn-festival",
+    "topic": "节日习俗",
+    "target": "Mid-Autumn Festival",
+    "hint": "节日名中包含秋天。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说中秋赏月的节日名「中秋节」。",
+        "en": "Mid-Autumn Festival",
+        "points": [
+          "中秋节"
+        ],
+        "alternatives": [
+          "Moon Festival",
+          "the Mid-Autumn Festival"
+        ],
+        "keywords": [
+          [
+            "Mid-Autumn Festival",
+            "Moon Festival",
+            "the Mid-Autumn Festival"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-architectural-style",
+    "topic": "民居建筑",
+    "target": "architectural style",
+    "hint": "用建筑的形容词修饰“风格”。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "不同地区的房屋外形与设计，即「建筑风格」。",
+        "en": "architectural style",
+        "points": [
+          "建筑风格"
+        ],
+        "alternatives": [
+          "style of architecture",
+          "building style"
+        ],
+        "keywords": [
+          [
+            "architectural style",
+            "style of architecture",
+            "building style"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-residential-architecture",
+    "topic": "民居建筑",
+    "target": "residential architecture",
+    "hint": "用途可以用 r 开头的形容词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述居住房屋这一类建筑，即「住宅建筑」。",
+        "en": "residential architecture",
+        "points": [
+          "住宅建筑"
+        ],
+        "alternatives": [
+          "residential buildings",
+          "housing architecture"
+        ],
+        "keywords": [
+          [
+            "residential architecture",
+            "residential buildings",
+            "housing architecture"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-cultural-heritage",
+    "topic": "文化遗产",
+    "target": "cultural heritage",
+    "hint": "第二个词表示传下来的遗产。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说古建筑或艺术品所承载的「文化遗产」。",
+        "en": "cultural heritage",
+        "points": [
+          "文化遗产"
+        ],
+        "alternatives": [
+          "cultural legacy",
+          "inherited cultural treasures"
+        ],
+        "keywords": [
+          [
+            "cultural heritage",
+            "cultural legacy",
+            "inherited cultural treasures"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-digital-technology",
+    "topic": "文化展示",
+    "target": "digital technology",
+    "hint": "表示数字形式的形容词以 d 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指图像、影像等「数字技术」。",
+        "en": "digital technology",
+        "points": [
+          "数字技术"
+        ],
+        "alternatives": [
+          "digital technologies",
+          "technology using digital data"
+        ],
+        "keywords": [
+          [
+            "digital technology",
+            "digital technologies",
+            "technology using digital data"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-tourism-industry",
+    "topic": "地方旅游",
+    "target": "tourism industry",
+    "hint": "名词表示旅行观光这一行业。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说为观光者提供服务的「旅游业」。",
+        "en": "tourism industry",
+        "points": [
+          "旅游业"
+        ],
+        "alternatives": [
+          "tourist industry",
+          "tourism sector"
+        ],
+        "keywords": [
+          [
+            "tourism industry",
+            "tourist industry",
+            "tourism sector"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-tourist-attraction",
+    "topic": "地方旅游",
+    "target": "tourist attraction",
+    "hint": "被参观的地方可用 a 开头的名词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "地图上标出的「旅游景点」。",
+        "en": "tourist attraction",
+        "points": [
+          "旅游景点"
+        ],
+        "alternatives": [
+          "tourist site",
+          "place of interest"
+        ],
+        "keywords": [
+          [
+            "tourist attraction",
+            "tourist site",
+            "place of interest"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-local-culture",
+    "topic": "地方旅游",
+    "target": "local culture",
+    "hint": "先说明地域，再说文化。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍地方民俗时说「当地文化」。",
+        "en": "local culture",
+        "points": [
+          "当地文化"
+        ],
+        "alternatives": [
+          "culture of the area",
+          "regional culture"
+        ],
+        "keywords": [
+          [
+            "local culture",
+            "culture of the area",
+            "regional culture"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-public-transport",
+    "topic": "交通出行",
+    "target": "public transport",
+    "hint": "第一个词说明公众可用。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C",
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说由公共汽车、地铁等构成的「公共交通」。",
+        "en": "public transport",
+        "points": [
+          "公共交通"
+        ],
+        "alternatives": [
+          "public transportation",
+          "public transit"
+        ],
+        "keywords": [
+          [
+            "public transport",
+            "public transportation",
+            "public transit"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-traffic-congestion",
+    "topic": "交通出行",
+    "target": "traffic congestion",
+    "hint": "交通后可接 c 开头的名词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "道路堵车时的「交通拥堵」。",
+        "en": "traffic congestion",
+        "points": [
+          "交通拥堵"
+        ],
+        "alternatives": [
+          "traffic jams",
+          "congested traffic"
+        ],
+        "keywords": [
+          [
+            "traffic congestion",
+            "traffic jams",
+            "congested traffic"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-shared-bikes",
+    "topic": "交通出行",
+    "target": "shared bikes",
+    "hint": "名词用复数，前面的词表示共享。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C",
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "扫码租还的「共享单车」，说这些车本身。",
+        "en": "shared bikes",
+        "points": [
+          "共享单车"
+        ],
+        "alternatives": [
+          "shared bicycles",
+          "bike-share bicycles"
+        ],
+        "keywords": [
+          [
+            "shared bikes",
+            "shared bicycles",
+            "bike-share bicycles"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-railway-network",
+    "topic": "交通出行",
+    "target": "railway network",
+    "hint": "网络在后，是名词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述不同城市之间的「铁路网」。",
+        "en": "railway network",
+        "points": [
+          "铁路网"
+        ],
+        "alternatives": [
+          "rail network",
+          "railroad network"
+        ],
+        "keywords": [
+          [
+            "railway network",
+            "rail network",
+            "railroad network"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-business-travel",
+    "topic": "交通出行",
+    "target": "business travel",
+    "hint": "工作上的用途可用 b 开头名词修饰。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说因工作需要外出的「商务旅行」。",
+        "en": "business travel",
+        "points": [
+          "商务旅行"
+        ],
+        "alternatives": [
+          "business trips",
+          "travel for work"
+        ],
+        "keywords": [
+          [
+            "business travel",
+            "business trips",
+            "travel for work"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-compared-with",
+    "topic": "交通出行",
+    "target": "compared with",
+    "hint": "可以用比较这个动词的过去分词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "T"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "与私家车对比时，表达「相较于」。",
+        "en": "compared with",
+        "points": [
+          "相较于"
+        ],
+        "alternatives": [
+          "compared to",
+          "in comparison with"
+        ],
+        "keywords": [
+          [
+            "compared with",
+            "compared to",
+            "in comparison with"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-clean-energy",
+    "topic": "空气与能源",
+    "target": "clean energy",
+    "hint": "用“洁净的”修饰能源。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "风电、太阳能等「清洁能源」。",
+        "en": "clean energy",
+        "points": [
+          "清洁能源"
+        ],
+        "alternatives": [
+          "clean sources of energy",
+          "clean power"
+        ],
+        "keywords": [
+          [
+            "clean energy",
+            "clean sources of energy",
+            "clean power"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-waste-sorting",
+    "topic": "绿色生活",
+    "target": "waste sorting",
+    "hint": "可以用分类的动名词。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "按材料把废弃物分开放置，即「垃圾分类」。",
+        "en": "waste sorting",
+        "points": [
+          "垃圾分类"
+        ],
+        "alternatives": [
+          "sorting waste",
+          "garbage separation"
+        ],
+        "keywords": [
+          [
+            "waste sorting",
+            "sorting waste",
+            "garbage separation"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-take-measures",
+    "topic": "社会服务",
+    "target": "take measures",
+    "hint": "措施也可以说成步骤。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "政府或社区「采取措施」，表达这个动作。",
+        "en": "take measures",
+        "points": [
+          "采取措施"
+        ],
+        "alternatives": [
+          "take action",
+          "take steps"
+        ],
+        "keywords": [
+          [
+            "take measures",
+            "take action",
+            "take steps"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-social-security",
+    "topic": "社会服务",
+    "target": "social security",
+    "hint": "第一个词说这属于社会层面。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说养老、失业等方面的「社会保障」。",
+        "en": "social security",
+        "points": [
+          "社会保障"
+        ],
+        "alternatives": [
+          "social protection",
+          "social safety net"
+        ],
+        "keywords": [
+          [
+            "social security",
+            "social protection",
+            "social safety net"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-coverage",
+    "topic": "社会服务",
+    "target": "coverage",
+    "hint": "名词以 c 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说某项公共服务能惠及多少人的「覆盖范围」。",
+        "en": "coverage",
+        "points": [
+          "覆盖范围"
+        ],
+        "alternatives": [
+          "scope of coverage",
+          "reach of a service"
+        ],
+        "keywords": [
+          [
+            "coverage",
+            "scope of coverage",
+            "reach of a service"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-population-aging",
+    "topic": "社会服务",
+    "target": "population aging",
+    "hint": "注意英美拼写均可。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述人口趋势时所说的「人口老龄化」。",
+        "en": "population aging",
+        "points": [
+          "人口老龄化"
+        ],
+        "alternatives": [
+          "population ageing",
+          "aging of the population"
+        ],
+        "keywords": [
+          [
+            "population aging",
+            "population ageing",
+            "aging of the population"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-social-organizations",
+    "topic": "社区生活",
+    "target": "social organizations",
+    "hint": "指由人组成的团体，可用复数。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "支持社区活动的「社会团体」。",
+        "en": "social organizations",
+        "points": [
+          "社会团体"
+        ],
+        "alternatives": [
+          "community organizations",
+          "social groups"
+        ],
+        "keywords": [
+          [
+            "social organizations",
+            "community organizations",
+            "social groups"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-public-services",
+    "topic": "公共设施",
+    "target": "public services",
+    "hint": "服务用复数。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指交通、卫生、教育等「公共服务」。",
+        "en": "public services",
+        "points": [
+          "公共服务"
+        ],
+        "alternatives": [
+          "publicly provided services",
+          "services for the public"
+        ],
+        "keywords": [
+          [
+            "public services",
+            "publicly provided services",
+            "services for the public"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-quality-of-life",
+    "topic": "社区生活",
+    "target": "quality of life",
+    "hint": "先说质量，再说明是哪方面的质量。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述出行与居住条件时说「生活质量」。",
+        "en": "quality of life",
+        "points": [
+          "生活质量"
+        ],
+        "alternatives": [
+          "how good people's lives are",
+          "the quality of people's lives"
+        ],
+        "keywords": [
+          [
+            "quality of life",
+            "how good people's lives are",
+            "the quality of people's lives"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-plateau",
+    "topic": "地形地貌",
+    "target": "plateau",
+    "hint": "名词以 p 开头。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "G"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "高于周围地形、顶部相对平坦的「高原」。",
+        "en": "plateau",
+        "points": [
+          "高原"
+        ],
+        "alternatives": [
+          "high plateau",
+          "tableland"
+        ],
+        "keywords": [
+          [
+            "plateau",
+            "high plateau",
+            "tableland"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-altitude",
+    "topic": "地形地貌",
+    "target": "altitude",
+    "hint": "a 或 e 开头的名词都可以。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "G"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说山地距海平面的「海拔」。",
+        "en": "altitude",
+        "points": [
+          "海拔"
+        ],
+        "alternatives": [
+          "elevation",
+          "height above sea level"
+        ],
+        "keywords": [
+          [
+            "altitude",
+            "elevation",
+            "height above sea level"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-drought",
+    "topic": "农业气候",
+    "target": "drought",
+    "hint": "名词是 d 开头的一个音节。",
+    "kind": "word",
+    "difficulty": 2,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "作物经过较长时间少雨时遭遇的「干旱」。",
+        "en": "drought",
+        "points": [
+          "干旱"
+        ],
+        "alternatives": [
+          "a prolonged dry spell",
+          "a long period without enough rain"
+        ],
+        "keywords": [
+          [
+            "drought",
+            "a prolonged dry spell",
+            "a long period without enough rain"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-population-structure",
+    "topic": "社会发展",
+    "target": "population structure",
+    "hint": "第二个词可以直译“结构”。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "谈人口的年龄、家庭组成等总体特征，用名词短语说「人口结构」。",
+        "en": "population structure",
+        "points": [
+          "人口结构"
+        ],
+        "alternatives": [
+          "demographic structure",
+          "composition of the population"
+        ],
+        "keywords": [
+          [
+            "population structure",
+            "demographic structure",
+            "composition of the population"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-aging-society",
+    "topic": "社会服务",
+    "target": "aging society",
+    "hint": "注意描述社会状态与描述人口变化过程的区别。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "指社会中老年人占比日益增大的「老龄化社会」。",
+        "en": "aging society",
+        "points": [
+          "老龄化社会"
+        ],
+        "alternatives": [
+          "ageing society",
+          "a society with an aging population"
+        ],
+        "keywords": [
+          [
+            "aging society",
+            "ageing society",
+            "a society with an aging population"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-increase-funding",
+    "topic": "社区服务",
+    "target": "increase funding",
+    "hint": "第二个词常用不可数名词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "政府增加服务预算时，怎样表达「增加经费」这个动作？",
+        "en": "increase funding",
+        "points": [
+          "增加经费"
+        ],
+        "alternatives": [
+          "raise funding levels",
+          "boost funding"
+        ],
+        "keywords": [
+          [
+            "increase funding",
+            "raise funding levels",
+            "boost funding"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-expand-coverage",
+    "topic": "社会服务",
+    "target": "expand coverage",
+    "hint": "动词以 e 开头，说范围变大。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "让公共项目惠及更多人，即「扩大覆盖范围」。",
+        "en": "expand coverage",
+        "points": [
+          "扩大覆盖范围"
+        ],
+        "alternatives": [
+          "extend coverage",
+          "broaden the reach of a service"
+        ],
+        "keywords": [
+          [
+            "expand coverage",
+            "extend coverage",
+            "broaden the reach of a service"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-benefit-from-it",
+    "topic": "社会服务",
+    "target": "benefit from it",
+    "hint": "可以从益处这个词的动词用法入手。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述服务对某类人的益处，用动词短语表达「从中受益」。",
+        "en": "benefit from it",
+        "points": [
+          "从中受益"
+        ],
+        "alternatives": [
+          "gain from it",
+          "get something out of it"
+        ],
+        "keywords": [
+          [
+            "benefit from it",
+            "gain from it",
+            "get something out of it"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-address-challenges",
+    "topic": "社会服务",
+    "target": "address challenges",
+    "hint": "第一个动词也有着手处理的意思。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "开展项目时要「应对挑战」，用动词短语。",
+        "en": "address challenges",
+        "points": [
+          "应对挑战"
+        ],
+        "alternatives": [
+          "deal with challenges",
+          "respond to challenges"
+        ],
+        "keywords": [
+          [
+            "address challenges",
+            "deal with challenges",
+            "respond to challenges"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-significantly",
+    "topic": "社会发展",
+    "target": "significantly",
+    "hint": "可用 s 开头的副词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "形容变化十分明显，用副词表达「显著地」。",
+        "en": "significantly",
+        "points": [
+          "显著地"
+        ],
+        "alternatives": [
+          "markedly",
+          "noticeably"
+        ],
+        "keywords": [
+          [
+            "significantly",
+            "markedly",
+            "noticeably"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-gradually",
+    "topic": "社会发展",
+    "target": "gradually",
+    "hint": "可用 g 开头的副词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说公共服务分阶段扩展，用副词表达「逐步地」。",
+        "en": "gradually",
+        "points": [
+          "逐步地"
+        ],
+        "alternatives": [
+          "step by step",
+          "in stages"
+        ],
+        "keywords": [
+          [
+            "gradually",
+            "step by step",
+            "in stages"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-market-share",
+    "topic": "经济发展",
+    "target": "market share",
+    "hint": "第二个词指所占的一份。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述市场中一家公司的销售份额，即「市场份额」。",
+        "en": "market share",
+        "points": [
+          "市场份额"
+        ],
+        "alternatives": [
+          "share of the market",
+          "proportion of the market"
+        ],
+        "keywords": [
+          [
+            "market share",
+            "share of the market",
+            "proportion of the market"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-account-for",
+    "topic": "经济发展",
+    "target": "account for",
+    "hint": "以 a 开头的动词搭配一个介词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "用动词短语说「占……比例」，例如占总数的一半。",
+        "en": "account for",
+        "points": [
+          "占……比例"
+        ],
+        "alternatives": [
+          "make up",
+          "constitute"
+        ],
+        "keywords": [
+          [
+            "account for",
+            "make up",
+            "constitute"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-reach-a-new-high",
+    "topic": "经济发展",
+    "target": "reach a new high",
+    "hint": "从达到某个新高度想起。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述销售总量刷新原来的纪录，用短语说「创下新高」。",
+        "en": "reach a new high",
+        "points": [
+          "创下新高"
+        ],
+        "alternatives": [
+          "hit a new high",
+          "set a new record"
+        ],
+        "keywords": [
+          [
+            "reach a new high",
+            "hit a new high",
+            "set a new record"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-competitiveness",
+    "topic": "经济发展",
+    "target": "competitiveness",
+    "hint": "名词与“竞争”同根。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说产品或企业在市场上的「竞争力」。",
+        "en": "competitiveness",
+        "points": [
+          "竞争力"
+        ],
+        "alternatives": [
+          "ability to compete",
+          "competitive strength"
+        ],
+        "keywords": [
+          [
+            "competitiveness",
+            "ability to compete",
+            "competitive strength"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-technological-innovation",
+    "topic": "科技发展",
+    "target": "technological innovation",
+    "hint": "第二个词以 i 开头。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "把新技术或新方法应用到产品上，即「技术创新」。",
+        "en": "technological innovation",
+        "points": [
+          "技术创新"
+        ],
+        "alternatives": [
+          "innovation in technology",
+          "technical innovation"
+        ],
+        "keywords": [
+          [
+            "technological innovation",
+            "innovation in technology",
+            "technical innovation"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-research-and-development",
+    "topic": "科技发展",
+    "target": "research and development",
+    "hint": "一个词表示研究，一个词表示开发。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "企业为研究和开发投入资金的活动，表达「研发」。",
+        "en": "research and development",
+        "points": [
+          "研发"
+        ],
+        "alternatives": [
+          "R and D",
+          "R&D"
+        ],
+        "keywords": [
+          [
+            "research and development",
+            "R and D",
+            "R&D"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-financial-investment",
+    "topic": "经济发展",
+    "target": "financial investment",
+    "hint": "先限定钱，再说投资。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说一项工程需要的「资金投入」。",
+        "en": "financial investment",
+        "points": [
+          "资金投入"
+        ],
+        "alternatives": [
+          "investment of funds",
+          "capital investment"
+        ],
+        "keywords": [
+          [
+            "financial investment",
+            "investment of funds",
+            "capital investment"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-private-enterprises",
+    "topic": "经济发展",
+    "target": "private enterprises",
+    "hint": "根据所有权区分企业类型。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "介绍企业时怎样说「民营企业」，用复数。",
+        "en": "private enterprises",
+        "points": [
+          "民营企业"
+        ],
+        "alternatives": [
+          "privately owned companies",
+          "private firms"
+        ],
+        "keywords": [
+          [
+            "private enterprises",
+            "privately owned companies",
+            "private firms"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-hybrid-rice",
+    "topic": "农业与科技",
+    "target": "hybrid rice",
+    "hint": "第一个词是 h 开头的形容词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "不同稻种杂交育出的「杂交水稻」。",
+        "en": "hybrid rice",
+        "points": [
+          "杂交水稻"
+        ],
+        "alternatives": [
+          "hybrid varieties of rice",
+          "hybrid rice varieties"
+        ],
+        "keywords": [
+          [
+            "hybrid rice",
+            "hybrid varieties of rice",
+            "hybrid rice varieties"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-adapt-to-different-climates",
+    "topic": "农业与科技",
+    "target": "adapt to different climates",
+    "hint": "适应的动词以 a 开头，后面跟介词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述植物「适应不同气候」，表达这个动作。",
+        "en": "adapt to different climates",
+        "points": [
+          "适应不同气候"
+        ],
+        "alternatives": [
+          "adjust to different climates",
+          "adapt to various climatic conditions"
+        ],
+        "keywords": [
+          [
+            "adapt to different climates",
+            "adjust to different climates",
+            "adapt to various climatic conditions"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-resist-disease",
+    "topic": "农业与科技",
+    "target": "resist disease",
+    "hint": "可以用 r 开头的动词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述作物的抗病能力，表达「抵抗病害」。",
+        "en": "resist disease",
+        "points": [
+          "抵抗病害"
+        ],
+        "alternatives": [
+          "withstand disease",
+          "fight off disease"
+        ],
+        "keywords": [
+          [
+            "resist disease",
+            "withstand disease",
+            "fight off disease"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-food-security",
+    "topic": "农业与社会",
+    "target": "food security",
+    "hint": "第二个词表示供应得到保障。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说人们能稳定获得足够食物的「粮食安全」。",
+        "en": "food security",
+        "points": [
+          "粮食安全"
+        ],
+        "alternatives": [
+          "security of the food supply",
+          "a secure food supply"
+        ],
+        "keywords": [
+          [
+            "food security",
+            "security of the food supply",
+            "a secure food supply"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-world-cultural-heritage",
+    "topic": "文化遗产",
+    "target": "world cultural heritage",
+    "hint": "从 worldwide 的名词部分想起。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "全球文化共同传承的「世界文化遗产」。",
+        "en": "world cultural heritage",
+        "points": [
+          "世界文化遗产"
+        ],
+        "alternatives": [
+          "the world's cultural heritage",
+          "global cultural heritage"
+        ],
+        "keywords": [
+          [
+            "world cultural heritage",
+            "the world's cultural heritage",
+            "global cultural heritage"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-reduce-the-impact-on",
+    "topic": "文化遗产",
+    "target": "reduce the impact on",
+    "hint": "可以用“减少”加上表示影响的名词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "保护展品时，怎样说「减少对……的影响」？",
+        "en": "reduce the impact on",
+        "points": [
+          "减少对……的影响"
+        ],
+        "alternatives": [
+          "lessen the impact on",
+          "minimize the effect on"
+        ],
+        "keywords": [
+          [
+            "reduce the impact on",
+            "lessen the impact on",
+            "minimize the effect on"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-widely-used",
+    "topic": "传统文化",
+    "target": "widely used",
+    "hint": "“广泛”常用副词修饰过去分词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "强调某项习俗今天仍然使用，用短语表达「广为使用」。",
+        "en": "widely used",
+        "points": [
+          "广为使用"
+        ],
+        "alternatives": [
+          "in widespread use",
+          "commonly used"
+        ],
+        "keywords": [
+          [
+            "widely used",
+            "in widespread use",
+            "commonly used"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-originate-in",
+    "topic": "历史叙述",
+    "target": "originate in",
+    "hint": "动词与“起源”的名词同根。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "描述一种习俗的最早来源，怎样说「起源于」某地？",
+        "en": "originate in",
+        "points": [
+          "起源于"
+        ],
+        "alternatives": [
+          "have its origins in",
+          "have its roots in"
+        ],
+        "keywords": [
+          [
+            "originate in",
+            "have its origins in",
+            "have its roots in"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-meet-diverse-needs",
+    "topic": "城市生活",
+    "target": "meet diverse needs",
+    "hint": "可以用常见动词搭配需求。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "社区设施要「满足多样化的需求」，表达这个动作。",
+        "en": "meet diverse needs",
+        "points": [
+          "满足多样化的需求"
+        ],
+        "alternatives": [
+          "satisfy a range of needs",
+          "meet varied needs"
+        ],
+        "keywords": [
+          [
+            "meet diverse needs",
+            "satisfy a range of needs",
+            "meet varied needs"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-economic-benefits",
+    "topic": "地方旅游",
+    "target": "economic benefits",
+    "hint": "注意描述受益和只描述收入的区别。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说旅游业给本地带来的「经济效益」。",
+        "en": "economic benefits",
+        "points": [
+          "经济效益"
+        ],
+        "alternatives": [
+          "economic gains",
+          "benefits to the economy"
+        ],
+        "keywords": [
+          [
+            "economic benefits",
+            "economic gains",
+            "benefits to the economy"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-sustainable-development",
+    "topic": "生态环境",
+    "target": "sustainable development",
+    "hint": "形容词以 s 开头。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说明兼顾当下与未来的「可持续发展」。",
+        "en": "sustainable development",
+        "points": [
+          "可持续发展"
+        ],
+        "alternatives": [
+          "development that can be sustained",
+          "long-term sustainable development"
+        ],
+        "keywords": [
+          [
+            "sustainable development",
+            "development that can be sustained",
+            "long-term sustainable development"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-green-economy",
+    "topic": "绿色发展",
+    "target": "green economy",
+    "hint": "可直接用一种颜色修饰经济。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "强调保护环境、提高资源利用率的「绿色经济」。",
+        "en": "green economy",
+        "points": [
+          "绿色经济"
+        ],
+        "alternatives": [
+          "environmentally sustainable economy",
+          "an eco-friendly economy"
+        ],
+        "keywords": [
+          [
+            "green economy",
+            "environmentally sustainable economy",
+            "an eco-friendly economy"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-improve-the-ecological-environment",
+    "topic": "生态环境",
+    "target": "improve the ecological environment",
+    "hint": "可先说环境变得更好。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "政策落实后「改善生态环境」，表达这个动作。",
+        "en": "improve the ecological environment",
+        "points": [
+          "改善生态环境"
+        ],
+        "alternatives": [
+          "improve environmental conditions",
+          "enhance the health of ecosystems"
+        ],
+        "keywords": [
+          [
+            "improve the ecological environment",
+            "improve environmental conditions",
+            "enhance the health of ecosystems"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-pollution-control",
+    "topic": "绿色发展",
+    "target": "pollution control",
+    "hint": "用“污染”加治理或控制。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "降低污染、进行治理这一工作，即「污染治理」。",
+        "en": "pollution control",
+        "points": [
+          "污染治理"
+        ],
+        "alternatives": [
+          "pollution management",
+          "controlling pollution"
+        ],
+        "keywords": [
+          [
+            "pollution control",
+            "pollution management",
+            "controlling pollution"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-international-cooperation",
+    "topic": "国际合作",
+    "target": "international cooperation",
+    "hint": "合作可选用 c 开头的两个不同名词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "attested-concept",
+    "items": [
+      {
+        "zh": "说多个国家一起解决问题的「国际合作」。",
+        "en": "international cooperation",
+        "points": [
+          "国际合作"
+        ],
+        "alternatives": [
+          "cooperation between countries",
+          "international collaboration"
+        ],
+        "keywords": [
+          [
+            "international cooperation",
+            "cooperation between countries",
+            "international collaboration"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-reduce-carbon-emissions",
+    "topic": "生态环境",
+    "target": "reduce carbon emissions",
+    "hint": "排放量通常用复数名词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "谈工厂排放时怎样说「减少碳排放」？",
+        "en": "reduce carbon emissions",
+        "points": [
+          "减少碳排放"
+        ],
+        "alternatives": [
+          "cut carbon emissions",
+          "lower carbon emissions"
+        ],
+        "keywords": [
+          [
+            "reduce carbon emissions",
+            "cut carbon emissions",
+            "lower carbon emissions"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-allocate",
+    "topic": "食物生产",
+    "target": "allocate",
+    "hint": "可从 a 开头、表示拨给份额的动词想起。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "F",
+      "C"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "用一个动词表达「分配」资源给不同地区。",
+        "en": "allocate",
+        "points": [
+          "分配"
+        ],
+        "alternatives": [
+          "distribute",
+          "assign"
+        ],
+        "keywords": [
+          [
+            "allocate",
+            "distribute",
+            "assign"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-narrow-the-gap",
+    "topic": "社会服务",
+    "target": "narrow the gap",
+    "hint": "可以把表示窄的形容词当动词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "R"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "用短语说「缩小差距」，例如缩小城乡服务差距。",
+        "en": "narrow the gap",
+        "points": [
+          "缩小差距"
+        ],
+        "alternatives": [
+          "reduce the gap",
+          "close the gap"
+        ],
+        "keywords": [
+          [
+            "narrow the gap",
+            "reduce the gap",
+            "close the gap"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-future-generations",
+    "topic": "文化遗产",
+    "target": "future generations",
+    "hint": "第二个词表示一代代人。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "给后代留下文物时所说的「子孙后代」。",
+        "en": "future generations",
+        "points": [
+          "子孙后代"
+        ],
+        "alternatives": [
+          "generations to come",
+          "later generations"
+        ],
+        "keywords": [
+          [
+            "future generations",
+            "generations to come",
+            "later generations"
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "id": "word-infrastructure",
+    "topic": "城乡发展",
+    "target": "infrastructure",
+    "hint": "常用一个 i 开头的不可数名词。",
+    "kind": "word",
+    "difficulty": 3,
+    "sourceRefs": [
+      "C",
+      "T"
+    ],
+    "evidence": "thematic-extension",
+    "items": [
+      {
+        "zh": "道路、供水、水电网等赖以运转的「基础设施」。",
+        "en": "infrastructure",
+        "points": [
+          "基础设施"
+        ],
+        "alternatives": [
+          "basic infrastructure",
+          "essential public infrastructure"
+        ],
+        "keywords": [
+          [
+            "infrastructure",
+            "basic infrastructure",
+            "essential public infrastructure"
+          ]
+        ]
+      }
+    ]
   }
 ]
