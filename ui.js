@@ -624,9 +624,14 @@ function renderResult() {
     const missing = Array.isArray(f.missing)
       ? f.missing.filter(Boolean).join("；")
       : "";
+    const recallDetail = f.usedTarget
+      ? (s.assisted ? "借助提示用出了 " : "自己用出了 ") + byId.get(s.id).target
+      : (f.complete ? "用其他说法讲清了原意，可继续巩固 " : "可以再练 ") + byId.get(s.id).target;
+    const celebrate = quality && s.finished && !s.celebrated;
+    if (celebrate) s.celebrated = true;
     out =
       '<section class="feedback ' +
-      (quality ? (s.finished ? "quality celebrate" : "quality") : "") +
+      (quality ? (celebrate ? "quality celebrate" : "quality") : "") +
       '"><div class="feedback-head">' +
       (quality ? icon("badge", "stamp") : icon("edit")) +
       "<h3>" +
@@ -636,6 +641,7 @@ function renderResult() {
       esc(f.meaning) +
       "</dd>" +
       (missing ? "<dt>遗漏</dt><dd>" + esc(missing) + "</dd>" : "") +
+      "<dt>找词</dt><dd>" + esc(recallDetail) + "。</dd>" +
       "<dt>自然度</dt><dd>" +
       esc(f.naturalness) +
       '</dd><dt>参考说法</dt><dd class="example" lang="en">' +
@@ -660,6 +666,7 @@ function renderResult() {
             day: "numeric",
             hour: "2-digit",
             minute: "2-digit",
+            timeZone: "Asia/Shanghai",
           }).format(due)
         : "";
     out =
