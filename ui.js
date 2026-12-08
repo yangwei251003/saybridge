@@ -235,7 +235,7 @@ function updateStats() {
   $("home-level").textContent = "当前难度 · " + levelText(level);
   $("plan-heading").textContent = done
     ? "今日计划已完成"
-    : "今天，练 " + goal + " 项表达";
+    : "练 " + goal + " 项表达";
   $("plan-detail").textContent =
     countWords +
     " 项词汇 · " +
@@ -244,7 +244,7 @@ function updateStats() {
     levelText(level);
   const start = $("start-plan");
   start.innerHTML =
-    (done ? "继续自由练习" : completed ? "继续今日训练" : "开始今日训练") +
+    (done ? "继续自由练习" : completed ? "继续今日训练" : "一键开始训练") +
     " " +
     icon("arrow");
   start.disabled = !lessons.length;
@@ -269,7 +269,7 @@ function updateStats() {
   $("focus-summary").textContent = count
     ? "已收录 " + count + " 项，优先巩固"
     : "收集不熟的词和句";
-  $("bank-summary").textContent = lessons.length + " 组词句 · 3 个难度";
+  $("bank-summary").textContent = lessons.reduce((n, l) => n + l.items.length, 0) + " 道词句题 · 3 个难度";
   $("focus-count").textContent = count + " 项重点";
   $("focus-start").disabled = !count;
   renderAgenda();
@@ -452,14 +452,19 @@ function manualQueue(source, list, first, mode) {
   const t = queue[queueAt];
   startItem(t.id, t.index, mode, source);
 }
+function groupItems(groups) {
+  return groups.flatMap((l) => l.items.map((_, index) => ({ id: l.id, index })));
+}
 function beginQuick() {
   const priority = plan?.items?.filter((t) => !t.done) || [];
   const list = [...priority];
   const seen = new Set(list.map((t) => taskKey(t.id, t.index)));
-  for (const l of lessons) {
-    const i = 0,
-      key = taskKey(l.id, i);
-    if (!seen.has(key)) list.push({ id: l.id, index: i });
+  const words = groupItems(lessons.filter((l) => exprType(l) === "word"));
+  const sentences = groupItems(lessons.filter((l) => exprType(l) === "sentence"));
+  for (let i = 0; i < Math.max(words.length, sentences.length); i++) {
+    for (const task of [sentences[i], words[i]]) {
+      if (task && !seen.has(taskKey(task.id, task.index))) list.push(task);
+    }
   }
   manualQueue("quick", list, null, "recall");
 }
@@ -473,16 +478,6 @@ function nextItem() {
     setPage("home");
     toast("今日计划完成。隔天换个句子，再检验这些表达。");
     motion(document.querySelector(".hero"), "reveal");
-    return;
-  }
-  if (
-    flow === "library" &&
-    active.mode === "write" &&
-    exprType(byId.get(active.id)) === "sentence" &&
-    active.index === 0 &&
-    byId.get(active.id).items[1]
-  ) {
-    startItem(active.id, 1, "write", "library");
     return;
   }
   if (flow === "focus") {
@@ -1114,7 +1109,7 @@ document.addEventListener("click", (event) => {
     return;
   }
   if (t.dataset.library) {
-    const list = selectedLessons().map((l) => ({ id: l.id, index: 0 }));
+    const list = groupItems(selectedLessons());
     manualQueue(
       "library",
       list,

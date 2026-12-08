@@ -1,18 +1,17 @@
 import { createHash } from 'node:crypto';
 import { getStore } from '@netlify/blobs';
 import lessons from '../../lessons.json' with { type: 'json' };
-import { recognize, assess } from '../lib/gateway.mjs';
-import { RequestError, appendAttempt, reserveModelCall, validateWave } from '../lib/service.mjs';
+import { assess, knownWordFeedback } from '../lib/gateway.mjs';
+import { RequestError, appendAttempt, reserveModelCall } from '../lib/service.mjs';
 
 const catalog = new Map(lessons.map(lesson => [lesson.id, lesson]));
-const operations = new Map([['state', 'GET'], ['attempt', 'POST'], ['transcribe', 'POST'], ['feedback', 'POST']]);
+const operations = new Map([['state', 'GET'], ['attempt', 'POST'], ['rating', 'POST'], ['feedback', 'POST']]);
 const uuid = /^[\da-f]{8}-[\da-f]{4}-[1-8][\da-f]{3}-[89ab][\da-f]{3}-[\da-f]{12}$/i;
-const maxAudioBytes = 35 * 32000 + 4096;
 
 export const config = { rateLimit: { action: 'rate_limit', windowLimit: 80, windowSize: 60, aggregateBy: ['ip'] } };
 
 function allowOrigin(origin, request) {
-  if (!origin || origin === new URL(request.url).origin || origin === 'https://yangwei251003.github.io') return true;
+  if (!origin || origin === new URL(request.url).origin || origin === 'https://yangwei251003.github.io' || origin === 'https://appassets.androidplatform.net') return true;
   if ((process.env.SAYBRIDGE_ALLOWED_ORIGINS || '').split(',').map(o => o.trim()).includes(origin)) return true;
   try {
     const url = new URL(origin);
@@ -74,32 +73,33 @@ async function run(request, operation, profile) {
   if (operation === 'state') {
     return { events: (await store.get(progressKey, { type: 'json' })) || [] };
   }
-  if (operation === 'transcribe') {
-    if (!['audio/wav', 'audio/x-wav', 'audio/wave'].includes(request.headers.get('content-type')?.split(';')[0])) {
-      throw new RequestError(415, '请用训练页录制英文回答后重试。');
-    }
-    const bytes = await readBytes(request, maxAudioBytes);
-    validateWave(bytes);
-    await reserveModelCall(store, profile);
-    return { text: await recognize(bytes) };
-  }
   const data = await readBody(request);
   const lesson = requireCard(data);
   if (operation === 'feedback') {
     if (typeof data.text !== 'string' || !data.text.trim() || data.text.length > 1600) {
-      throw new RequestError(400, '请确认工具听到的英文，字数需在 1600 个字符以内。');
+      throw new RequestError(400, '请检查输入的英文，字数需在 1600 个字符以内。');
     }
+    const known = knownWordFeedback(lesson, lesson.items[data.index], data.text);
+    if (known) return known;
     await reserveModelCall(store, profile);
     return assess(lesson, lesson.items[data.index], data.text.trim());
   }
-  const { id, index, assisted, complete, usedTarget, eventId } = data;
-  if (typeof eventId !== 'string' || !uuid.test(eventId)
-      || [assisted, complete, usedTarget].some(value => typeof value !== 'boolean')) {
-    throw new RequestError(400, '这次学习记录不完整，请重新提交。');
+  const { id, index, assisted, complete, usedTarget, eventId, qualityOK, rating } = data;
+  if (typeof eventId !== 'string' || !uuid.test(eventId)) {
+    throw new RequestError(400, '这次练习缺少有效编号，请重新提交。');
   }
-  return { event: await appendAttempt(store, progressKey, {
-    id, index, assisted, complete, usedTarget, eventId: eventId.toLowerCase(),
-  }) };
+  const identity = {id, index, eventId:eventId.toLowerCase()};
+  let attempt;
+  if (operation === 'rating') {
+    if (!['again','hard','good'].includes(rating)) throw new RequestError(400, '请选择一档熟悉程度。');
+    attempt = {...identity, mode:'rating', rating};
+  } else {
+    if ([assisted, complete, usedTarget].some(value => typeof value !== 'boolean') ||
+        (qualityOK !== undefined && typeof qualityOK !== 'boolean')) throw new RequestError(400, '这次学习记录不完整。');
+    attempt = {...identity, mode:'attempt', assisted, complete, usedTarget};
+    if (qualityOK !== undefined) attempt.qualityOK = qualityOK;
+  }
+  return {event:await appendAttempt(store, progressKey, attempt)};
 }
 
 export default async function handler(request) {
@@ -113,6 +113,7 @@ export default async function handler(request) {
         'Access-Control-Allow-Headers': 'Authorization, Content-Type', 'Access-Control-Max-Age': '600' } });
     }
     const op = new URL(request.url).searchParams.get('op');
+    if (op === 'transcribe') throw new RequestError(410, '请刷新至新版，直接用输入法听写或键入英文。');
     if (!operations.has(op)) throw new RequestError(404, '未找到该练习操作。');
     if (operations.get(op) !== request.method) throw new RequestError(405, '请求方式不正确。');
     const result = await run(request, op, profileFrom(request));

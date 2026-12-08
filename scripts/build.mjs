@@ -10,5 +10,14 @@ try { await cp(new URL('assets/', root), new URL('assets/', out), {recursive: tr
 catch (error) { if (error.code !== 'ENOENT') throw error; }
 await writeFile(new URL('.nojekyll', out), '');
 const lessons = JSON.parse(await readFile(new URL('lessons.json', out), 'utf8'));
-if (!lessons.length || lessons.some(lesson => lesson.items.length !== 3)) throw Error('Invalid lesson bank');
-console.log('Built ' + lessons.length + ' lesson groups at ' + fileURLToPath(out));
+const ids = new Set();
+for (const lesson of lessons) {
+  const expected = lesson.kind === 'word' ? 1 : 3;
+  if (ids.has(lesson.id) || lesson.items.length !== expected ||
+      !lesson.items.every(item => item.zh && item.en && item.points?.length)) {
+    throw Error('Invalid lesson: ' + lesson.id);
+  }
+  ids.add(lesson.id);
+}
+if (!ids.size) throw Error('Empty lesson bank');
+console.log('Built ' + ids.size + ' sets at ' + fileURLToPath(out));

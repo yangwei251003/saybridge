@@ -38,7 +38,8 @@ test('individual cards keep separate recall histories and require good recalls o
   assert.equal(result['s0:0'].focus, false);
   assert.equal(result['s0:0'].intervalDays, 7);
   assert.equal(result['s0:0'].attempts, 4);
-  assert.equal(result['s0:1'].focus, true);
+  assert.equal(result['s0:1'].focus, false);
+  assert.equal(mem([a,{...e,index:0,eventId:'keep',at:'2026-03-02T08:00:00Z'}])['s0:0'].focus, true);
 });
 
 test('automatic and explicit grades distinguish semantically incomplete, assisted, and independent recall', () => {
@@ -53,7 +54,7 @@ test('automatic and explicit grades distinguish semantically incomplete, assiste
   assert.equal(summarize(bank,[{...base,mode:'rating',rating:'oops'}, {...base,index:1}]).history.length,0);
 });
 
-test('good recalls grow through five interval steps; difficult mature items re-enter focus', () => {
+test('good recalls grow through five interval steps; hard recalls shorten the interval without flagging a new focus item', () => {
   const good = Array.from({length:6}, (_, i) => rating('w0', 0, 'good', '2026-03-0'+(i+1)+'T10:00:00Z'));
   for (let i = 0; i < good.length; i++) {
     assert.equal(summarize(bank,good.slice(0,i+1)).memory['w0:0'].intervalDays, [3,7,14,30,60,60][i]);
@@ -61,7 +62,7 @@ test('good recalls grow through five interval steps; difficult mature items re-e
   const hard = rating('w0',0,'hard','2026-03-08T09:00:00Z');
   const result = summarize(bank,[...good,hard]).memory['w0:0'];
   assert.equal(result.intervalDays,3);
-  assert.equal(result.focus,true);
+  assert.equal(result.focus,false);
   assert.equal(result.streak,0);
 });
 

@@ -17,7 +17,7 @@
   </head>
   <body>
     <a class="skip" href="#main">跳至主要内容</a>
-    <header class="mast">
+    <header class="mast" inert>
       <div class="frame mast-inner">
         <a class="brand" href="#home" aria-label="开口练，返回今日计划"
           ><img src="./mark.svg" alt="" width="37" height="37" /><span
@@ -35,7 +35,7 @@
         </button>
       </div>
     </header>
-    <main class="frame" id="main" tabindex="-1">
+    <main class="frame" id="main" tabindex="-1" inert>
       <div id="notice" class="notice" role="status" hidden></div>
       <section id="page-home" class="page">
         <div class="page-head">
@@ -57,7 +57,7 @@
                 id="start-plan"
                 disabled
               >
-                开始今日训练 <i data-icon="arrow"></i>
+                一键开始训练 <i data-icon="arrow"></i>
               </button>
             </div>
             <div class="hero-art" aria-hidden="true">
@@ -311,6 +311,22 @@
       <p id="pair-msg" role="status" class="muted"></p>
     </dialog>
     <div id="toast" class="toast" role="status" hidden></div>
-    <script type="module" src="./ui.js"></script>
+    <noscript><p>请开启 JavaScript 以使用训练题库。</p></noscript>
+    <script type="module">
+      const regions = document.querySelectorAll(".mast, #main");
+      try {
+        await import("./ui.js");
+      } catch {
+        const notice = document.getElementById("notice");
+        notice.hidden = false;
+        notice.textContent = "题库未能载入。请检查网络和浏览器版本，再刷新页面。";
+        const retry = document.createElement("button");
+        retry.textContent = "重新加载";
+        retry.addEventListener("click", () => location.reload());
+        notice.append(" ", retry);
+      } finally {
+        for (const region of regions) region.removeAttribute("inert");
+      }
+    </script>
   </body>
 </html>

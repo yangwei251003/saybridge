@@ -4,6 +4,7 @@ const legacyIntervals = [1, 3, 7, 14, 30];
 const recallIntervals = [3, 7, 14, 30, 60];
 const dailyMix = { word: 4, sentence: 6 };
 const dailyGoal = dailyMix.word + dailyMix.sentence;
+const weights = {again:3, hard:2, good:1};
 
 function startOfDay(time) {
   return Math.floor((time + SHANGHAI_OFFSET) / DAY) * DAY - SHANGHAI_OFFSET;
@@ -39,10 +40,11 @@ function applyMemory(memory, event, time, rating) {
   const prior = memory[key];
   let streak = 0;
   let lastGoodDay = null;
-  let focus = true;
+  let focus = Boolean(prior?.focus);
   let intervalDays;
   let due;
   if (rating === 'again') {
+    focus = true;
     intervalDays = 10 / 1440;
     due = time + 600_000;
   } else {
@@ -175,7 +177,8 @@ export function buildDailyPlan(lessons, progress, now = new Date()) {
   const level = practiceLevel(prior);
   const ordered = lessonOrder(lessons, level, day);
   const byId = new Map(ordered.map(lesson => [lesson.id, lesson]));
-  const known = Object.values(memory).sort((a,b) => Date.parse(a.due) - Date.parse(b.due)
+  const priority = item => weights[item.lastRating] + Math.min(7, Math.max(0, (start - Date.parse(item.due)) / DAY));
+  const known = Object.values(memory).sort((a,b) => priority(b) - priority(a) || Date.parse(a.due) - Date.parse(b.due)
     || compare(taskKey(a), taskKey(b)));
   const due = known.filter(item => Date.parse(item.due) <= start);
   const planned = [];
