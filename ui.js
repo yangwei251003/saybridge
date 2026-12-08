@@ -90,8 +90,8 @@ el("today-date").textContent = new Intl.DateTimeFormat("zh-CN", {
 
 const groups = new Map();
 for (const lesson of lessons) {
-  if (!groups.has(lesson.topic)) groups.set(lesson.topic, []);
-  groups.get(lesson.topic).push(lesson);
+  if (!groups.has(lesson.category)) groups.set(lesson.category, []);
+  groups.get(lesson.category).push(lesson);
 }
 const titles = {
   practice: "今日训练",
@@ -330,6 +330,9 @@ function renderExercise() {
   } else if (a.stage === "feedback" || a.stage === "saveError") {
     const f = a.feedback;
     const missing = (f.missing || []).filter(Boolean).join("；");
+    const recall = f.usedTarget
+      ? a.assisted ? "借助提示用出了" : "自己用出了"
+      : f.complete ? "你用其他说法讲清了原意。这次可以再练" : "这次可以再练";
     body =
       '<p class="answer-quote">你的回答　<span lang="en">' +
       escape(a.text) +
@@ -341,6 +344,7 @@ function renderExercise() {
       escape(f.meaning) +
       "</dd>" +
       (missing ? "<dt>遗漏</dt><dd>" + escape(missing) + "</dd>" : "") +
+      "<dt>找词</dt><dd>" + recall + ' <span lang="en">' + escape(a.lesson.target) + "</span>。</dd>" +
       "<dt>自然度</dt><dd>" +
       escape(f.naturalness) +
       '</dd><dt>参考说法</dt><dd lang="en">' +
@@ -677,9 +681,9 @@ function renderLibrary() {
   const topic = el("topic-filter").value;
   const filtered = lessons.filter(
     (lesson) =>
-      (!topic || lesson.topic === topic) &&
+      (!topic || lesson.category === topic) &&
       (!search ||
-        [lesson.topic, lesson.target, ...lesson.items.map((item) => item.zh)]
+        [lesson.category, lesson.topic, lesson.target, ...lesson.items.map((item) => item.zh)]
           .join(" ")
           .toLowerCase()
           .includes(search)),
