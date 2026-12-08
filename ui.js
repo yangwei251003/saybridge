@@ -99,6 +99,7 @@ let generation = 0;
 let writes = 0;
 let loaded = false;
 let waitingToStart = false;
+let lastSyncAt = 0;
 let errSync = "";
 let expandedPlan = false;
 let filterKind = "all";
@@ -328,6 +329,7 @@ async function sync() {
     if (seq !== syncId || gen !== generation || writes) return;
     progress = result;
     loaded = true;
+    lastSyncAt = Date.now();
     errSync = "";
     showGlobal();
     updateStats();
@@ -410,7 +412,7 @@ function startItem(id, index, mode = "write", source = "library") {
   renderItem();
 }
 function beginDaily() {
-  if (!loaded) {
+  if (!loaded || Date.now() - lastSyncAt > 15000) {
     waitingToStart = true;
     toast("正在读取今天的学习进度…");
     void sync();
@@ -713,6 +715,7 @@ async function persist(s) {
     ++syncId;
     progress = result;
     loaded = true;
+    lastSyncAt = Date.now();
     errSync = "";
     showGlobal();
     s.pending = null;
@@ -720,12 +723,33 @@ async function persist(s) {
     updateStats();
     if (!wasFocus && progress.memory?.[taskKey(s.id, s.index)]?.focus)
       toast("已加入重点学习库，将优先复习。");
+    else if (
+      s.result?.qualityOK &&
+      s.result.complete &&
+      active === s &&
+      page === "practice"
+    ) {
+      const praise = !s.result.usedTarget
+        ? "换种说法，你也把意思讲清楚了。"
+        : s.assisted
+          ? "这个表达用对了。下次再试着自己想起来。"
+          : exprType(byId.get(s.id)) === "word"
+            ? "词义对上了，这个表达你自己想起来了。"
+            : "你独立用上了目标表达，也讲清了整句意思。";
+      toast(praise);
+    }
   } catch (e) {
     s.error = safeMessage(e, "进度未能保存。请重试。");
   } finally {
     s.busy = false;
     writes--;
-    if (active === s) renderItem();
+    if (active === s) {
+      renderItem();
+      if (page === "practice" && document.activeElement === document.body)
+        $("result")
+          .querySelector('[data-act="next"], [data-act="retry-save"]')
+          ?.focus({ preventScroll: true });
+    }
   }
 }
 function setRating(value) {
@@ -915,6 +939,7 @@ async function onPair(event) {
     ++syncId;
     progress = p;
     loaded = true;
+    lastSyncAt = Date.now();
     errSync = "";
     showGlobal();
     drafts.clear();
@@ -972,6 +997,9 @@ function act(name) {
         s.shown = true;
         s.assisted = true;
         renderRecall();
+        $("recall-answer")
+          .querySelector("[data-rating]")
+          ?.focus({ preventScroll: true });
       }
       break;
     case "assess":
