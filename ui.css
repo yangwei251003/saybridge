@@ -1455,3 +1455,26 @@ code {
     transform: none;
   }
 }
+#trio {margin:22px 0;padding:clamp(16px,3vw,28px);border-radius:22px;background:#213f37;color:#fffdf6;line-height:1.55;scroll-margin:16px}
+#trio:focus-visible,#trio button:focus-visible {outline:3px solid #fa975b;outline-offset:3px}
+#trio p{margin:6px 0 10px}
+#trio small{font-size:14px;color:#d6e9db}
+.convo-top,.convo-intro,.convo-tools{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.convo-top strong{font-size:24px;font-family:var(--serif)}
+.convo-top span{color:#ffd7ae;font-size:14px}
+.convo-intro>div{flex:1 1 230px}
+#trio button{background:#33564c;color:white;padding:9px 14px;border-radius:13px;min-height:44px;font-size:15px;border:1px solid #78998e}
+#trio .speak-main,#trio button:enabled:hover{background:#ffb27d;color:#1e2a24;border-color:transparent}
+.convo-tools{justify-content:flex-start;margin:16px 0}
+.convo-track{display:flex;gap:6px;margin:14px 0}
+.convo-track span{height:5px;background:#53766a;flex:1;border-radius:6px}
+.convo-track span.filled{background:#ffb27d}
+.convo-q,.convo-a{padding:16px 18px;width:92%;border-radius:18px;margin:12px 0;overflow-wrap:anywhere}
+.convo-q{font-size:clamp(20px,2vw,27px);background:#fdf8ec;color:#243730;border-bottom-left-radius:0}
+.convo-a{background:#dcebd9;color:#193b32;margin-left:auto;border-bottom-right-radius:0}
+#trio .convo-a small{color:#366050}
+.convo-a b{display:block;border-top:1px solid #9cba9c;padding-top:10px;font-size:20px}
+.convo-log>div{margin-top:12px;border:1px solid #69847a;border-radius:12px;padding:12px;overflow-wrap:anywhere}
+.convo-log .reading{outline:2px solid #ffb27d;background:#32594d}
+.convo-log b{color:#ffd7ae}
+#trio [role=status]:empty{display:none}

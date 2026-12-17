@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 const root = new URL('../', import.meta.url);
 const out = new URL('dist/', root);
 await mkdir(out, { recursive: true });
-const files = ['index.html', 'ui.js', 'ui.css', 'mark.svg', 'core.js', 'schedule.js', 'lessons.json'];
+const files = ['index.html', 'ui.js', 'ui.css', 'mark.svg', 'core.js', 'schedule.js', 'lessons.json', 'conversation.js', 'cues.js'];
 for (const file of files) await cp(new URL(file, root), new URL(file, out));
 try { await cp(new URL('assets/', root), new URL('assets/', out), {recursive: true}); }
 catch (error) { if (error.code !== 'ENOENT') throw error; }

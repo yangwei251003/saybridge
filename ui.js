@@ -9,6 +9,8 @@ import {
 } from "./core.js";
 import { buildDailyPlan } from "./schedule.js";
 
+import {conversation} from './conversation.js';
+
 const paths = {
   devices:
     '<rect x="2" y="4" width="14" height="11" rx="2"/><path d="M6 19h6m-3-4v4"/><rect x="16" y="8" width="6" height="13" rx="1.5"/>',
@@ -216,7 +218,20 @@ function practiceRow(task, action, i, tail) {
     "</button>"
   );
 }
+const trio=conversation($("trio"),{
+  lessons,esc,ready:()=>loaded&&!pairing&&!errSync,
+  async save(payload){
+    if(writes||pairing)throw Error("已有保存任务");
+    writes++;++syncId;
+    try{
+      const result=await recordRating(payload);
+      ++syncId;progress=result;loaded=true;lastSyncAt=Date.now();errSync="";
+      showGlobal();updateStats();
+    }finally{writes--}
+  }
+});
 function updateStats() {
+  trio.update(progress);
   plan = buildDailyPlan(lessons, progress);
   const completed = Number(plan?.completed) || 0;
   const goal = Number(plan?.goal) || 0;
@@ -346,6 +361,7 @@ async function sync() {
   }
 }
 function setPage(next, changeURL = true) {
+  if(next!=="home")trio.stop();
   if (!rootPages.includes(next)) next = "home";
   if (next === "practice" && !active) {
     beginDaily();
@@ -932,6 +948,7 @@ async function onPair(event) {
     const p = await usePairKey(key);
     generation++;
     ++syncId;
+    trio.reset();
     progress = p;
     loaded = true;
     lastSyncAt = Date.now();
@@ -1173,7 +1190,7 @@ $("sync").addEventListener("close", () => {
 });
 window.addEventListener("popstate", () => setPage(normalizedRoute(), false));
 document.addEventListener("visibilitychange", () => {
-  if (!document.hidden) void sync();
+  if (!document.hidden) void sync(); else trio.stop();
 });
 window.addEventListener("online", () => void sync());
 window.addEventListener("pagehide", () => window.speechSynthesis?.cancel());
